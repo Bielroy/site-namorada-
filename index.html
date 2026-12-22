@@ -302,6 +302,11 @@ label.field-label{font-family:var(--font-title);font-weight:600;font-size:13px;c
 @media (prefers-reduced-motion: reduce){
   *{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;}
 }
+.vilinha{position:relative;padding:0!important;overflow:hidden;border-radius:26px;border:3px solid var(--line-dark,#d9c6a5);cursor:pointer;aspect-ratio:4/3.1;background:#bcd3ac;box-shadow:0 5px 0 rgba(107,84,64,.16);}
+.vilinha canvas{width:100%;height:100%;display:block;}
+.vilinha-txt{position:absolute;left:12px;bottom:12px;background:rgba(251,247,239,.95);border:2px solid #d9c6a5;border-radius:16px;padding:6px 14px;text-align:left;color:#6b5440;}
+.vilinha-txt b{display:block;font-family:'Fredoka',sans-serif;font-size:18px;line-height:1.2;}.vilinha-txt span{font-size:12.5px;font-weight:800;}
+#arcade-basket.gato{width:104px;height:92px;filter:none;}
 </style>
 </head>
 <body>
@@ -371,7 +376,7 @@ label.field-label{font-family:var(--font-title);font-weight:600;font-size:13px;c
 <!-- 6. FEED -->
 <div id="page-feed" class="page" style="justify-content:flex-start;padding:0 16px;">
   <nav id="feed-nav">
-    <a href="#sec-inicio">💗 nós</a><a href="#sec-planos">✈️ sonhos</a><a href="#sec-timeline">🕰️ história</a><a href="#sec-conquistas">🏆 conquistas</a><a href="#sec-lugares">🗺️ lugares</a><a href="#sec-cofre">🐷 cofrinho</a><a href="#sec-album">📸 álbum</a><a href="#sec-musica">🎵 músicas</a><a href="#sec-motivos">🫙 motivos</a><a href="#sec-memes">😂 memes</a><a href="#sec-humor">🌤️ humor</a><a href="#sec-pote">🍯 pote</a><a href="#sec-recados">💌 recados</a><a href="#sec-jogos">🎮 jogos</a>
+    <a href="#sec-inicio">💗 nós</a><a href="#sec-vila">🏡 vila</a><a href="#sec-planos">✈️ sonhos</a><a href="#sec-timeline">🕰️ história</a><a href="#sec-conquistas">🏆 conquistas</a><a href="#sec-lugares">🗺️ lugares</a><a href="#sec-cofre">🐷 cofrinho</a><a href="#sec-album">📸 álbum</a><a href="#sec-musica">🎵 músicas</a><a href="#sec-motivos">🫙 motivos</a><a href="#sec-memes">😂 memes</a><a href="#sec-humor">🌤️ humor</a><a href="#sec-pote">🍯 pote</a><a href="#sec-recados">💌 recados</a><a href="#sec-jogos">🎮 jogos</a>
   </nav>
   <div id="feed-container">
 
@@ -382,6 +387,12 @@ label.field-label{font-family:var(--font-title);font-weight:600;font-size:13px;c
       <p class="muted" style="margin-top:6px;">olha só quanto tempo já passamos juntos:</p>
       <div class="counter-box" id="master-counter"></div>
       <div class="counter-extra" id="counter-extra"></div>
+    </section>
+
+    <!-- janelinha da vila: arte do jogo ao vivo no site -->
+    <section id="sec-vila" class="feed-section reveal vilinha" onclick="abrirCozy()" role="button" aria-label="entrar na vila">
+      <canvas id="vilinha-cv"></canvas>
+      <div class="vilinha-txt"><b>nossa vila</b><span id="vilinha-sub">toque pra entrar</span></div>
     </section>
 
     <section id="sec-planos" class="feed-section paper reveal">
@@ -480,7 +491,7 @@ label.field-label{font-family:var(--font-title);font-weight:600;font-size:13px;c
       <div class="section-head"><span class="eyebrow">pra brincar juntos</span><h2>🎮 joguinhos a dois</h2></div>
       <div class="game-menu">
         <div class="game-tile" onclick="abrirCozy()">
-          <img src="gatos/sopa.webp" alt="">
+          <img src="arte/b_sopa2.webp" alt="" style="object-fit:contain">
           <div><div class="game-tile-title">vila dos gatinhos</div><div class="game-tile-desc">dois gatos alienígenas disfarçados, cada um com a sua vila no meio da floresta... até o dia em que se encontram</div><span class="tag" id="cozy-tag">☁️ progresso compartilhado</span></div>
         </div>
         <div class="game-tile" onclick="abrirArcade()">
@@ -699,6 +710,7 @@ const uploadCache={};
 const MOOD_SET=[{e:"🥰",l:"apaixonada"},{e:"😄",l:"feliz"},{e:"😴",l:"cansada"},{e:"🥺",l:"carente"},{e:"😤",l:"estressada"},{e:"😢",l:"triste"}];
 
 window.addEventListener('load',()=>{
+  iniciarVilinha();
   spawnBg();
   setInterval(atualizarContadores,1000);
   setTimeout(()=>falarPet(true),2600);
@@ -707,6 +719,29 @@ window.addEventListener('load',()=>{
   bootstrap();
 });
 
+/* vilinha animada na página inicial (só desenha quando está na tela) */
+function iniciarVilinha(){
+  const cv=$('vilinha-cv'), A=window.Arte3; if(!cv||!A) return; const c=cv.getContext('2d'); let vis=false, raf=0, ult=0;
+  const d0=new Date(), nat=(d0.getMonth()===11||(d0.getMonth()===0&&d0.getDate()<=6))&&LS.get('vilaNeve',true);
+  const CX=[-104,-130,208,180], CA=[-104,-190,208,232], CC=[-150,-236,300,306], T=[-30,-76,60,86];
+  const p=(n,b,x,y,e)=>{ const s=A.img(n); if(s.ok) c.drawImage(s.img,x+b[0]*e,y+b[1]*e,b[2]*e,b[3]*e); };
+  const arv=(k,i,x,y,e)=>{ const s=A.img(nat?'arv_natal':'arv_'+(m=>m===12||m<=2?'verao':m<=5?'outono':m<=8?'inverno':'primavera')(d0.getMonth()+1)); if(!s.ok) return; const w=s.img.naturalWidth/5,h=s.img.naturalHeight/5; c.drawImage(s.img,i*w,k*h,w,h,x+T[0]*e,y+T[1]*e,T[2]*e,T[3]*e); };
+  const andar=[{id:'g',v:17,o:0,y:264},{id:'n',v:17,o:-30,y:268},{id:'casinha',v:26,o:150,y:281,e:.7}];
+  function quadro(ts){ raf=vis?requestAnimationFrame(quadro):0; if(ts-ult<40) return; ult=ts; const t=ts/1000, W=cv.clientWidth, H=cv.clientHeight; if(!W) return; const D=Math.min(2,devicePixelRatio||1); if(cv.width!==Math.round(W*D)){ cv.width=Math.round(W*D); cv.height=Math.round(H*D); }
+    const h=d0.getHours(), noite=h>=19||h<6, k=W*D/400; c.setTransform(k,0,0,k,0,0); const alt=cv.height/k; c.translate(0,alt-310);
+    const g=c.createLinearGradient(0,-10,0,170); g.addColorStop(0,noite?'#2b2f63':nat?'#bcd6e8':'#aed9ec'); g.addColorStop(1,noite?'#8a7fb0':'#f6ead2'); c.fillStyle=g; c.fillRect(0,-40,400,360);
+    c.fillStyle=nat?'#dfe9ea':'#a9c98a'; c.beginPath(); c.ellipse(200,300,330,150,0,0,6.283); c.fill();
+    [[14,168,1,1],[52,160,0,0],[92,158,4,2],[318,158,1,4],[352,162,0,3],[392,168,3,1],[128,152,0,4],[284,152,0,2]].forEach(a=>arv(a[2],a[3],a[0],a[1],1.1));
+    const cas=typeof LS!=='undefined'&&LS.get('vilaPerfil',null)?((LS.get('vilaCats_'+LS.get('vilaPerfil',''),{})||{}).castelo||0):5;
+    p('cas'+cas,CC,206,156,.62); if(nat) p('s_cas'+cas,CC,206,156,.62);
+    c.fillStyle=nat?'#f1f6f6':'#c5dc9d'; c.beginPath(); c.ellipse(200,318,300,122,0,0,6.283); c.fill(); c.strokeStyle='#ead8b0'; c.lineWidth=22; c.lineCap='round'; c.beginPath(); c.moveTo(206,196); c.quadraticCurveTo(196,250,220,330); c.stroke();
+    [['b_cafe1',CX,72,226,.74,'s_cafe1','n_cafe1'],['b_sopa1',CX,330,232,.78,'s_sopa1','n_sopa1']].forEach(a=>{ p(a[0],a[1],a[2],a[3],a[4]); if(nat) p(a[5],a[1],a[2],a[3],a[4]); if(noite){ c.globalCompositeOperation='lighter'; p(a[6],a[1],a[2],a[3],a[4]); c.globalCompositeOperation='source-over'; } });
+    if(nat) p('natal_arv',[-60,-160,120,186],176,246,.62);
+    A.trabalho(c,'violao',t,268,268,{esc:.86}); andar.forEach(q=>{ const tot=520, u=((t*q.v+q.o)%(tot*2)+tot*2)%(tot*2), ida=u<tot, x=(ida?u:tot*2-u)-60; A.gato(c,q.id,A.quadro('anda',t+q.o,q.v/26),x,q.y,{esc:q.e||.9,dir:ida?1:-1}); });
+    if(noite){ c.fillStyle='rgba(40,46,110,.24)'; c.fillRect(0,-40,400,360); }
+    if(nat){ c.fillStyle='rgba(255,255,255,.92)'; for(let i=0;i<44;i++){ const x=(i*67+Math.sin(t*.7+i)*9)%400, y=((i*41+t*(16+i%4*6))%330)-20; c.beginPath(); c.arc(x,y,1+i%3*.6,0,6.283); c.fill(); } } }
+  new IntersectionObserver(e=>{ vis=e[0].isIntersecting; if(vis&&!raf) raf=requestAnimationFrame(quadro); }).observe(cv);
+}
 function esconderSplash(){
   const s=$('splash-screen'); if(s.style.display==='none') return;
   s.style.opacity='0';
@@ -1184,10 +1219,13 @@ function observarReveal(){
 }
 document.addEventListener('keydown',e=>{ if(e.key==='Escape'){ $('lightbox').classList.remove('show'); fecharModal(); } });
 </script>
+<script src="arte/cabecas.js"></script>
+<script src="vila-arte.js"></script>
 <script src="vila-herois.js"></script>
 <script src="vila.js"></script>
 <script src="vila-cenas.js"></script>
 <script src="vila-mini.js"></script>
+<script src="vila-mini2.js"></script>
 <script>
 /* app instalável + funciona sem internet (service worker) */
 if('serviceWorker' in navigator && location.protocol!=='file:'){

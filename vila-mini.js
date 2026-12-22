@@ -15,9 +15,12 @@ const IMG=new Map();
 function spr(key,box,build){ let s=IMG.get(key); if(s) return s; const [x,y,w,h]=box, R=3;
   const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="${x} ${y} ${w} ${h}" width="${Math.ceil(w*R)}" height="${Math.ceil(h*R)}">${build()}</svg>`;
   const img=new Image(); s={img,x,y,w,h,ok:false}; img.onload=()=>{ s.ok=true; }; img.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg); IMG.set(key,s); return s; }
-const gato=(o,f)=>spr('g'+JSON.stringify(o)+(f?'z':''),[-28,-62,56,68],()=>window.VilaArte.gatoSVG(o,1,f,true));
-const heroi=(q,f)=>spr('h'+q+(f?'z':''),window.ALIEN_BOX,()=>window.alienSVG(q,false,f,true));
+const gato=(o,f)=>{ const s=gatoV(o,f); s.id3=window.Arte3&&Arte3.idDe(o); s.fz=f; return s; };
+const heroi=(q,f)=>{ const s=heroiV(q,f); s.id3=q; s.fz=f; return s; };
+const gatoV=(o,f)=>spr('g'+JSON.stringify(o)+(f?'z':''),[-28,-62,56,68],()=>window.VilaArte.gatoSVG(o,1,f,true));
+const heroiV=(q,f)=>spr('h'+q+(f?'z':''),window.ALIEN_BOX,()=>window.alienSVG(q,false,f,true));
 function ator(c,s,x,y,e,dir,cor,alien,t,extra){
+  if(s&&s.id3&&Arte3.gato(c,s.id3,Arte3.quadro(s.fz?'pula':'senta',tempo+x*.01),x,y,{dir,esc:e*1.02,rot:extra&&extra.rot||0,sy:extra&&extra.sy||1})) return;
   if(!s||!s.ok) return; c.save(); c.translate(x,y); c.rotate(extra&&extra.rot||0); c.scale(e*(dir||1),e*(extra&&extra.sy||1));
   window.VilaArte.rabo(c,cor,Math.sin(t)*.25,alien); c.drawImage(s.img,s.x,s.y,s.w,s.h); c.restore(); }
 const PACOCA={cor:'#f1d6ae',det:'#c9a072',listras:1}, LARANJA={cor:'#f4a35c',det:'#d9793a',listras:1,chapeuVerde:1}, RAINHA={cor:'#fffdf8',det:'#efe2d4',coroa:1,capa:1}, MELODIA={cor:'#cfcfcf',det:'#9a9a9a',listras:1};
@@ -265,6 +268,7 @@ function montar(){
   raiz.appendChild(ov); cv=ov.querySelector('canvas'); ctx=cv.getContext('2d');
   const pos=e=>{ const r=cv.getBoundingClientRect(), k=cv.width/Math.max(1,r.width); return {x:((e.clientX-r.left)*k-ox)/esc, y:((e.clientY-r.top)*k-oy)/esc}; };
   cv.addEventListener('pointerdown',e=>{ e.preventDefault(); if(!J||!J.rodando) return; const p=pos(e); J.def.toque(p.x,p.y,'down'); });
+  cv.addEventListener('pointermove',e=>{ if(!J||!J.rodando||!J.def.move) return; const p=pos(e); J.def.move(p.x,p.y); });
   const up=e=>{ if(!J||!J.rodando||!J.def.solta) return; const p=pos(e); J.def.solta(p.x,p.y); };
   cv.addEventListener('pointerup',up); cv.addEventListener('pointercancel',up); cv.addEventListener('pointerleave',up);
   ov.querySelector('.sair').addEventListener('click',e=>{ e.stopPropagation(); if(J&&J.rodando) acabar(true); });
@@ -326,7 +330,7 @@ window.VilaMini={
     last=0; raf=requestAnimationFrame(loop);
   },
   ativo:()=>!!J,
-  _J:()=>J,
+  _J:()=>J, fx:{pop,faisca,coracoes,coracao,rr,blip,chime,mix},
   JOGOS
 };
 })();
