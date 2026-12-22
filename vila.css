@@ -277,3 +277,32 @@
 .vl-config button .vl-ic{width:20px;height:20px;}
 .vl-config button small{font-family:inherit;font-weight:800;color:var(--ink-soft);font-size:12.5px;}
 .vl-config button.perigo{border-color:var(--rose);}
+
+/* =============== arte nova (gatinhos e construções) =============== */
+button *{pointer-events:none;} /* o toque é sempre do botão, mesmo se o conteúdo mudar com o dedo em cima (Android) */
+#cozy-wrap button,.vl-sheet button,.vl-modal button{touch-action:manipulation;-webkit-tap-highlight-color:transparent;}
+.g3{display:inline-block;background-size:900% 400%;background-repeat:no-repeat;background-position:0 0;animation:g3respira 2.2s steps(8) infinite;flex-shrink:0;}
+@keyframes g3respira{from{background-position:0 0}to{background-position:100% 0}}
+.fig3{display:inline-block;max-width:100%;object-fit:contain;}
+.vl-item .ic .g3{margin-top:4px;}
+.vl-album div.lock .g3{filter:brightness(0) opacity(.15);animation:none;}
+.vl-herois .g3{margin:-6px -10px -2px -10px;}
+.castelo3{text-align:center;background:radial-gradient(ellipse at 50% 80%,#dfeac4 0,transparent 70%);margin-bottom:4px;}
+/* cena da estação: construção ao fundo, gatinho trabalhando na frente */
+.cena3{position:absolute;inset:0;overflow:hidden;background:linear-gradient(#cfe8f2 0,#eaf3ea 46%,#c9dfa4 46.5%,#b4d08c 100%);}
+.cena3 .fig3{position:absolute;left:50%;bottom:21%;width:92%;transform:translateX(-58%);}
+.cena3.c-balao .fig3,.cena3.c-casinha .fig3{width:74%;bottom:12%;transform:translateX(-62%);}
+.t3{position:absolute;right:1%;bottom:-1%;width:62%;aspect-ratio:108/86;background-size:500% 200%,500% 200%;background-repeat:no-repeat;animation:t3x .625s steps(5) infinite,t3y 1.25s steps(2) infinite;}
+.c-soneca .t3{animation-duration:1.8s,3.6s;}
+@keyframes t3x{from{background-position-x:0}to{background-position-x:125%}}
+@keyframes t3y{from{background-position-y:0}to{background-position-y:200%}}
+.vl-galeria{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:4px 0 12px;}
+.vl-galeria figure{margin:0;background:#fffdf8;border:2px solid var(--line-dark);border-radius:6px;padding:5px 5px 3px;box-shadow:0 2px 0 rgba(107,84,64,.2);}
+.vl-galeria figure:nth-child(2n){transform:rotate(1.6deg);} .vl-galeria figure:nth-child(3n){transform:rotate(-1.8deg);}
+.vl-galeria img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:3px;} .vl-galeria figcaption{font-size:11px;font-weight:800;text-align:center;color:var(--ink-soft);padding-top:3px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+.vl-nav button{padding-left:4px;padding-right:4px;}
+@media (max-width:430px){.vl-nav{gap:5px;padding-left:6px;padding-right:6px;}.vl-nav button{font-size:12px;}}
+@media (prefers-reduced-motion:reduce){.g3,.t3{animation:none;}}
+.vl-item .ic .fig3{transform:scale(1.75) translateY(-16%);}
+.cena3.c-cinema .fig3{width:88%;bottom:17%;transform:translateX(-52%);}
+.cena3.c-cinema .t3{width:52%;}

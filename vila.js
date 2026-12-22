@@ -62,6 +62,11 @@ const PROD={
   observatorio:'<svg viewBox="0 0 32 32"><path d="M5 22 L22 8 L26 12 L9 26 Z" fill="#86afcf" stroke="#4e6f8c" stroke-width="2" stroke-linejoin="round"/><path d="M14 22 L11 30 M15 22 L19 30" stroke="#6b5440" stroke-width="2" stroke-linecap="round"/><path d="M26 2 l1 3 3 1 -3 1 -1 3 -1 -3 -3 -1 3 -1 Z" fill="#f2c14e"/></svg>',
   biblioteca:'<svg viewBox="0 0 32 32"><rect x="5" y="6" width="6" height="21" rx="1" fill="#e3798a" stroke="#6b5440" stroke-width="1.8"/><rect x="11" y="9" width="6" height="18" rx="1" fill="#86afcf" stroke="#6b5440" stroke-width="1.8"/><rect x="18" y="7" width="6" height="20" rx="1" fill="#f2c14e" stroke="#6b5440" stroke-width="1.8" transform="rotate(10 21 17)"/><path d="M4 28 H28" stroke="#6b5440" stroke-width="2"/></svg>',
   pomar:'<svg viewBox="0 0 32 32"><circle cx="11" cy="18" r="7" fill="#c9a2d6" stroke="#6b5440" stroke-width="2"/><circle cx="9" cy="16" r="1.3" fill="#fff" opacity=".7"/><path d="M22 12 C28 12 28 22 22 27 C16 22 16 12 22 12 Z" fill="#e3606e" stroke="#6b5440" stroke-width="2"/><path d="M19 12 l3 -3 l3 3" fill="#86a86b" stroke="#5f824b" stroke-width="1.4"/><circle cx="21" cy="17" r=".9" fill="#fff4b0"/><circle cx="23.5" cy="20" r=".9" fill="#fff4b0"/></svg>',
+  sorvete:'<svg viewBox="0 0 32 32"><path d="M9 15 L16 30 L23 15 Z" fill="#e6b36a" stroke="#6b5440" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="12" r="5.5" fill="#f7a9bd" stroke="#6b5440" stroke-width="2"/><circle cx="20" cy="12" r="5.5" fill="#fff1cf" stroke="#6b5440" stroke-width="2"/><circle cx="16" cy="7" r="5" fill="#a9dcc4" stroke="#6b5440" stroke-width="2"/></svg>',
+  flor:'<svg viewBox="0 0 32 32"><path d="M16 30 V16" stroke="#5f824b" stroke-width="3"/><path d="M16 24 C10 24 8 20 8 18 C13 18 16 20 16 24Z" fill="#86a86b" stroke="#5f824b" stroke-width="1.6"/><g fill="#c9a7e0" stroke="#6b5440" stroke-width="1.6"><circle cx="16" cy="5.5" r="4"/><circle cx="21.5" cy="9.5" r="4"/><circle cx="19.5" cy="15.5" r="4"/><circle cx="12.5" cy="15.5" r="4"/><circle cx="10.5" cy="9.5" r="4"/></g><circle cx="16" cy="11" r="3.2" fill="#f2c14e" stroke="#6b5440" stroke-width="1.4"/></svg>',
+  carta:'<svg viewBox="0 0 32 32"><rect x="3" y="7" width="26" height="19" rx="3" fill="#fffaf0" stroke="#6b5440" stroke-width="2"/><path d="M4 9 L16 19 L28 9" fill="none" stroke="#6b5440" stroke-width="2"/><circle cx="16" cy="19" r="3.4" fill="#d9485a" stroke="#6b5440" stroke-width="1.4"/></svg>',
+  arte:'<svg viewBox="0 0 32 32"><path d="M16 5 C25 5 29 11 28 17 C27 22 22 19 20 22 C18 26 17 28 13 27 C6 26 3 20 4 14 C5 9 10 5 16 5Z" fill="#e0b98a" stroke="#6b5440" stroke-width="2"/><circle cx="11" cy="12" r="2.4" fill="#e3606e"/><circle cx="18" cy="10" r="2.4" fill="#f2c14e"/><circle cx="23" cy="14" r="2.4" fill="#86afcf"/><circle cx="9.5" cy="18.5" r="2.4" fill="#86a86b"/></svg>',
+  termas:'<svg viewBox="0 0 32 32"><path d="M10 14c0-4 4-4 4-9M17 14c0-4 4-4 4-9M4 20 H28 C28 26 23 29 16 29 C9 29 4 26 4 20Z" fill="#a5dbe4" stroke="#6b5440" stroke-width="2" stroke-linecap="round"/></svg>',
   casinha:'<svg viewBox="0 0 32 32"><path d="M5 15 L16 5 L27 15" fill="#c25a6c" stroke="#6b5440" stroke-width="2" stroke-linejoin="round"/><path d="M8 14 V27 H24 V14" fill="#fbf3e3" stroke="#6b5440" stroke-width="2"/><path d="M16 23 C13 20 11 18 13.5 16.5 C15 15.8 16 17 16 17 C16 17 17 15.8 18.5 16.5 C21 18 19 20 16 23 Z" fill="#e3798a"/></svg>'
 };
 /* cardápio dos pedidos (ícones) */
@@ -75,7 +80,9 @@ const MENU=[
   {id:'maracuja',nome:'suco de maracujá',est:'cafe',svg:'<svg viewBox="0 0 32 32"><path d="M9 9 H23 L21 28 H11 Z" fill="#f2c14e" stroke="#6b5440" stroke-width="2"/><circle cx="14" cy="18" r="1" fill="#3a2a20"/><circle cx="17.5" cy="21" r="1" fill="#3a2a20"/><circle cx="15" cy="24" r="1" fill="#3a2a20"/><path d="M17 9 L21 2" stroke="#86a86b" stroke-width="2.4" stroke-linecap="round"/></svg>'},
   {id:'morango',nome:'suco de morango',est:'cafe',svg:'<svg viewBox="0 0 32 32"><path d="M9 9 H23 L21 28 H11 Z" fill="#f2a7b8" stroke="#6b5440" stroke-width="2"/><path d="M17 9 L21 2" stroke="#e3798a" stroke-width="2.4" stroke-linecap="round"/><path d="M20 6 C24 6 24 12 20 14 C16 12 16 6 20 6 Z" fill="#e3606e" stroke="#6b5440" stroke-width="1.4"/></svg>'},
   {id:'cheesecake',nome:'cheesecake de cereja',est:'cafe',svg:'<svg viewBox="0 0 32 32"><path d="M4 20 L26 12 L28 22 L6 28 Z" fill="#fff4dc" stroke="#6b5440" stroke-width="2" stroke-linejoin="round"/><path d="M4 20 L26 12 L27 15 L5 23 Z" fill="#e3606e" stroke="#6b5440" stroke-width="1.6"/><circle cx="16" cy="12" r="3" fill="#c2185b" stroke="#6b5440" stroke-width="1.2"/><path d="M16 9 q2 -4 5 -4" stroke="#5f824b" stroke-width="1.6" fill="none"/></svg>'},
-  {id:'pipoca',nome:'pipoca',est:'cinema',svg:PROD.cinema}
+  {id:'pipoca',nome:'pipoca',est:'cinema',svg:PROD.cinema},
+  {id:'sorvete',nome:'sorvete de duas bolas',est:'sorvete',svg:PROD.sorvete},
+  {id:'flor',nome:'um buquezinho',est:'flor',svg:PROD.flor}
 ];
 const menuDef=id=>MENU.find(m=>m.id===id);
 
@@ -86,57 +93,74 @@ const K=0.6, CX=500, CY=520;
 const dEl=(x,y)=>Math.hypot(x-CX,(y-CY)/K);
 /* trabalho: onde o gatinho fica (dx,dy em relação à construção) e o que ele faz */
 const ESTACOES=[
-  {id:'sopa',    nome:'cozinha da vovó',    ciclo:3, val:1, abrir:0, up:8,     x:405,y:568, work:{dx:-44,dy:10,acao:'mexer'},  fumaca:[[14,-92],[-52,-14]],
+  {id:'sopa',    nome:'cozinha da vovó',    ciclo:3, val:1, abrir:0, up:8,     x:405,y:568, work:{dx:-50,dy:26,acao:'mexer'},  fumaca:[[14,-92],[-52,-14]],
    gato:{nome:'Nuvem',cor:'#fffaf3',det:'#ecd6c2'}, pers:'gulosa e carinhosa',
    falas:['essa sopa tá quase... *prova* ...só mais uma provadinha','se o dia tá difícil, toma uma sopinha','não fui eu que comi o pão. juro.','o segredo é mexer com amor (e muito queijo)']},
-  {id:'padaria', nome:'barraquinha da feira',ciclo:5, val:2, abrir:100, up:50,     x:610,y:582, work:{dx:2,dy:-4,acao:'cortar'},   fumaca:[],
+  {id:'padaria', nome:'barraquinha da feira',ciclo:5, val:2, abrir:100, up:50,     x:610,y:582, work:{dx:-4,dy:38,acao:'cortar'},   fumaca:[],
    gato:{nome:'Paçoca',cor:'#f1d6ae',det:'#c9a072',listras:1}, pers:'perfeccionista',
    falas:['cenoura cortada torta é crime','47 rodelinhas. todas iguais. perfeito.','não encosta na minha faca!','organizei as caixas por cor. de nada.']},
-  {id:'horta',   nome:'estufa',             ciclo:7, val:3, abrir:220, up:110,    x:372,y:472, work:{dx:46,dy:12,acao:'regar'},    fumaca:[],
+  {id:'horta',   nome:'estufa',             ciclo:7, val:3, abrir:220, up:110,    x:372,y:472, work:{dx:62,dy:20,acao:'regar'},    fumaca:[],
    gato:{nome:'Azulzinho',cor:'#bccbdc',det:'#8ea3bd',listras:1,chapeu:1}, pers:'tímido e sonhador',
    falas:['oi... as plantas gostam quando a gente conversa com elas','esse cogumelo se chama Gérson','*ficou vermelhinho*','um dia quero plantar um jardim que dê pra ver do céu']},
-  {id:'lenha',   nome:'serraria',           ciclo:9, val:5, abrir:480, up:240,   x:650,y:466, work:{dx:-50,dy:12,acao:'machado'},  fumaca:[[22,-96]],
+  {id:'lenha',   nome:'serraria',           ciclo:9, val:5, abrir:480, up:240,   x:650,y:466, work:{dx:-58,dy:20,acao:'machado'},  fumaca:[[22,-96]],
    gato:{nome:'Toco',cor:'#f3dcb8',det:'#d3a878',xadrez:1}, pers:'forte e brincalhão',
    falas:['olha esse muque!','madeiraaaa!','lenha cortada, coração quentinho','aposto que levanto esse tronco com uma pata só']},
-  {id:'pesca',   nome:'cabana do lago',     ciclo:12, val:8, abrir:1100, up:530,  x:318,y:612, work:{dx:-30,dy:-2,acao:'pescar'},  fumaca:[[16,-104]],
+  {id:'pesca',   nome:'cabana do lago',     ciclo:12, val:8, abrir:1100, up:530,  x:318,y:612, work:{dx:-52,dy:16,acao:'pescar'},  fumaca:[[16,-104]],
    gato:{nome:'Laranjinha',cor:'#f4a35c',det:'#d9793a',listras:1,chapeuVerde:1}, pers:'paciente contador de histórias',
    falas:['uma vez pesquei um peixe deste tamanho... ou era uma bota','pescar é 10% isca e 90% esperar','shhh, os peixes estão ouvindo','o lago brilhou verde ontem à noite. estranho, né?']},
   {id:'fogueira',nome:'acampamento',        ciclo:15, val:12, abrir:2300, up:1200, x:500,y:524, work:{dx:-30,dy:20,acao:'tostar'},  fumaca:[],
    gato:{nome:'Carvão',cor:'#57514f',det:'#3a3535'}, pers:'misterioso e noturno',
    falas:['à noite a floresta conta segredos...','vocês viram aquela luz verde no céu?','marshmallow bom é dourado, nem cru nem queimado','tem gente aqui que não é bem o que parece']},
-  {id:'violao',  nome:'coreto da música',   ciclo:18, val:17, abrir:5200, up:2600, x:528,y:656, work:{dx:2,dy:6,acao:'tocar'},     fumaca:[],
+  {id:'violao',  nome:'coreto da música',   ciclo:18, val:17, abrir:5200, up:2600, x:528,y:656, work:{dx:2,dy:4,acao:'tocar'},     fumaca:[],
    gato:{nome:'Melodia',cor:'#cfcfcf',det:'#9a9a9a',listras:1}, pers:'artista dramática',
    falas:['essa se chama "saudade de um lugar que eu nunca fui"','lá-lá-láá~','um dia vou tocar num palco de verdade','aplausos são opcionais. mas bem-vindos.'], extra:'a música anima todo mundo: +3% em tudo por nível'},
-  {id:'soneca',  nome:'casa-cogumelo',      ciclo:22, val:24, abrir:11000, up:5700,  x:702,y:610, work:{dx:-58,dy:6,acao:'dormir'},   fumaca:[[-6,-92]],
+  {id:'soneca',  nome:'casa-cogumelo',      ciclo:22, val:24, abrir:11000, up:5700,  x:702,y:610, work:{dx:-58,dy:26,acao:'dormir'},   fumaca:[[-6,-92]],
    gato:{nome:'Soninho',cor:'#f2dcc0',det:'#d8b48c',listras:1}, pers:'preguiçoso e filósofo',
    falas:['zzz... cinco minutinhos...','descansar também é trabalhar','sonhei que eu era uma nuvem. ou a nuvem sonhou comigo?','por que correr se a rede tá logo ali?'], extra:'gatinhos descansados: +30 min de ganho com o jogo fechado por nível'},
-  {id:'cafe',    nome:'cafeteria da chuva', ciclo:26, val:34, abrir:25000, up:12000, x:272,y:452, work:{dx:40,dy:12,acao:'servir'},  fumaca:[[24,-100]], hist:'chuva',
+  {id:'cafe',    nome:'cafeteria da chuva', ciclo:26, val:34, abrir:25000, up:12000, x:272,y:452, work:{dx:54,dy:24,acao:'servir'},  fumaca:[[24,-100]], hist:'chuva',
    gato:{nome:'Cereja',cor:'#f7dfe3',det:'#e8a9b6',avental:'#c25a6c'}, pers:'doceira apaixonada por cheesecake',
    falas:['cheesecake de cereja saindo!','aqui tudo é vegetariano, viu?','um de maracujá e um de morango, como sempre?','dizem que a chuva daqui revela segredos...']},
-  {id:'cinema',  nome:'cine cultura',       ciclo:30, val:48, abrir:55000, up:27000, x:744,y:452, work:{dx:-50,dy:16,acao:'projetar'}, fumaca:[], hist:'chuva',
+  {id:'cinema',  nome:'cine cultura',       ciclo:30, val:48, abrir:55000, up:27000, x:744,y:452, work:{dx:-62,dy:20,acao:'projetar'}, fumaca:[], hist:'chuva',
    gato:{nome:'Lumi',cor:'#ddd5ec',det:'#a99cc9',listras:1,oculos:1}, pers:'projecionista cinéfila',
    falas:['hoje tem sessão de Amores Expressos','silêncio, o filme vai começar','já fechei o cinema pra uma ocasião especial, sabia?','pipoca vegetariana, claro']},
-  {id:'balao',   nome:'balão dos viajantes',ciclo:40, val:80, abrir:120000, up:60000,   x:420,y:714, work:{dx:44,dy:6,acao:'mapa'},    fumaca:[], hist:'pedido',
+  {id:'balao',   nome:'balão dos viajantes',ciclo:40, val:80, abrir:120000, up:60000,   x:420,y:714, work:{dx:58,dy:16,acao:'mapa'},    fumaca:[], hist:'pedido',
    gato:{nome:'Bússola',cor:'#e8c9a4',det:'#8a6a4e',chapeuVerde:1}, pers:'navegador sonhador',
    falas:['próxima parada: China!','já pensou o Japão na primavera?','no Peru tem montanhas que tocam as nuvens','na Itália tem pizza vegetariana de verdade']},
-  {id:'observatorio',nome:'observatório das estrelas',ciclo:45, val:115, abrir:270000, up:130000,   x:290,y:370, work:{dx:42,dy:12,acao:'olhar'}, fumaca:[], hist:'mundo',
+  {id:'observatorio',nome:'observatório das estrelas',ciclo:45, val:115, abrir:270000, up:130000,   x:290,y:370, work:{dx:56,dy:20,acao:'olhar'}, fumaca:[], hist:'mundo',
    gato:{nome:'Cometa',cor:'#4a4f6e',det:'#33374f',listras:1}, pers:'astrônoma que nunca dorme',
    falas:['achei uma estrela nova! vou chamar de Natalix','aquela luz verde de novo... vem de Veluma?','as estrelas piscam em código, sabia?','shh, a Ursa Menor tá dormindo'], extra:'à noite as estrelas rendem o dobro aqui'},
-  {id:'biblioteca',nome:'biblioteca do bosque',ciclo:50, val:170, abrir:580000, up:290000, x:710,y:370, work:{dx:-48,dy:12,acao:'ler'}, fumaca:[[22,-106]], hist:'baile',
+  {id:'biblioteca',nome:'biblioteca do bosque',ciclo:50, val:170, abrir:580000, up:290000, x:710,y:370, work:{dx:-54,dy:28,acao:'ler'}, fumaca:[[22,-106]], hist:'baile',
    gato:{nome:'Traça',cor:'#d9c8a9',det:'#a8916b',listras:1,oculos:1}, pers:'leitor que sabe de tudo',
    falas:['tem um livro aqui sobre gatos que caíram do céu...','silêncio é o barulho preferido dos livros','já li esse 14 vezes. o final ainda me pega','a Rainha guarda um diário trancado na última estante']},
-  {id:'pomar',   nome:'pomar de maracujá e morango',ciclo:55, val:250, abrir:1300000, up:640000, x:160,y:540, work:{dx:44,dy:10,acao:'colher'}, fumaca:[], hist:'rainha',
+  {id:'pomar',   nome:'pomar de maracujá e morango',ciclo:55, val:250, abrir:1300000, up:640000, x:160,y:540, work:{dx:50,dy:26,acao:'colher'}, fumaca:[], hist:'rainha',
    gato:{nome:'Moranguinho',cor:'#f6c9b8',det:'#e0957e'}, pers:'jardineira animada',
    falas:['um maracujá pra ele, um morango pra ela!','plantei de propósito um do lado do outro','esse aqui tá docinho, prova!','o segredo é cantar pros morangos'], extra:'deixa os sucos da cafeteria 25% mais valiosos'},
-  {id:'casinha', nome:'casa da árvore dos dois',ciclo:60, val:360, abrir:2800000, up:1400000, x:840,y:540, work:{dx:-50,dy:12,acao:'varrer'}, fumaca:[[10,-122]], hist:'medo',
+  {id:'casinha', nome:'casa da árvore dos dois',ciclo:60, val:360, abrir:2800000, up:1400000, x:840,y:540, work:{dx:-52,dy:24,acao:'varrer'}, fumaca:[[10,-122]], hist:'medo',
    gato:{nome:'Dengo',cor:'#fbe9d0',det:'#e8bf8f',listras:1}, pers:'filhotinho adotado pelos dois',
-   falas:['papai Gabrix! mamãe Natalix!','eu varri tudo sozinho, olha!','por que vocês têm antenas e eu não?','posso dormir no meio de vocês hoje?']}
+   falas:['papai Gabrix! mamãe Natalix!','eu varri tudo sozinho, olha!','por que vocês têm antenas e eu não?','posso dormir no meio de vocês hoje?']},
+  {id:'sorvete', nome:'sorveteria da Casquinha',ciclo:62, val:540, abrir:12000000, up:5500000, x:606,y:752, work:{dx:-56,dy:22,acao:'sorvete'}, fumaca:[], hist:'convite',
+   gato:{nome:'Casquinha',cor:'#fdf0e4',det:'#e7b7c4',listras:1}, pers:'animada e geladinha',
+   falas:['uma bola? duas? dezessete?','o segredo é não respirar perto do sorvete','misturei maracujá com morango. chamei de "vocês dois"','derreteu? toma outro, corre!'], extra:'em dia de sol rende +50%'},
+  {id:'flor',    nome:'floricultura da Violeta',ciclo:64, val:800, abrir:40000000, up:17000000, x:214,y:690, work:{dx:56,dy:22,acao:'buque'}, fumaca:[], hist:'calor',
+   gato:{nome:'Violeta',cor:'#cdb79c',det:'#8f7355',listras:1}, pers:'paciente e cheirosa',
+   falas:['planta e espera. e não cava!','essa aqui abre só quando alguém ri perto','flor também gosta de silêncio junto','separei um buquê. você sabe pra quem.'], extra:'cada nível dá +1% em toda a vila'},
+  {id:'carta',   nome:'correio do bosque',  ciclo:66, val:1200, abrir:130000000, up:50000000, x:800,y:668, work:{dx:-58,dy:20,acao:'carta'}, fumaca:[], hist:'semente',
+   gato:{nome:'Selo',cor:'#a9a4a0',det:'#6f6a68',listras:1}, pers:'pontual e curioso',
+   falas:['tem carta pra você! ...não, é minha','eu não leio as cartas. eu só cheiro','vagalume-correio não trabalha com chuva','a mais bonita não tinha selo nenhum'], extra:'toque aqui pra deixar um recado de verdade no site'},
+  {id:'arte',    nome:'ateliê da Aquarela', ciclo:68, val:1800, abrir:400000000, up:150000000, x:880,y:440, work:{dx:-56,dy:22,acao:'pintar'}, fumaca:[], hist:'cartas',
+   gato:{nome:'Aquarela',cor:'#fffaf3',det:'#e6a15c',listras:1}, pers:'distraída e genial',
+   falas:['ficou torto. ficou perfeito.','não é mancha, é o Dengo correndo','fica parado! ...não, assim tava melhor','hoje só tenho verde. adivinha quem eu vou pintar'], extra:'a galeria mostra as fotos do álbum de vocês'},
+  {id:'termas',  nome:'termas do Vapor',    ciclo:70, val:2700, abrir:1200000000, up:420000000, x:120,y:436, work:{dx:22,dy:34,acao:'banho'}, fumaca:[], hist:'retrato',
+   gato:{nome:'Vapor',cor:'#e9b98d',det:'#b9804f',listras:1}, pers:'calmo, calmo, calmo',
+   falas:['dez minutos sem ser útil. consegue?','a água tá no ponto','pressa não entra aqui. fica no cabide','*suspira em gatês*'], extra:'cada nível: +15 min de ganho com o jogo fechado'}
 ];
-ESTACOES.forEach(e=>e.d=dEl(e.x,e.y));
-const MARCOS_NIVEL=[10,25,50];
+/* a arte nova é maior: tudo fica um pouco mais longe do centro */
+const ESP=1.2, longe=o=>{ o.x=CX+(o.x-CX)*ESP; o.y=CY+(o.y-CY)*ESP; return o; };
+ESTACOES.forEach(e=>{ longe(e); e.d=dEl(e.x,e.y); });
+const MARCOS_NIVEL=[10,25,50,75,100,150,200,300];
 const FASES=['simples','caprichada','dos sonhos'];
 const faseDe=l=>l>=25?2:l>=10?1:0;
-const CASTELO_POS={x:500,y:318};
+const CASTELO_POS={x:500,y:272};
 const CASTELO=[
   {nome:'ponte do bosque', art:'a', req:3, custo:500,    desc:'liga a vila ao castelo e espanta um pouco da névoa'},
   {nome:'portão real', art:'o', req:5, custo:2500,   desc:'reconstrói as muralhas e o grande portão'},
@@ -186,10 +210,10 @@ até lá: cuidem um do outro. é a única magia que eu conheço que nunca falha.
 ];
 const CARTA_FINAL_PADRAO='você é a minha pessoa favorita no mundo inteiro.\n\nobrigado por cada dia, cada risada e cada vez que você escolheu ficar.\n\nte amo hoje, amanhã e sempre.';
 const PERKS=[
-  {id:'receita',    ic:'sopa',  nome:'receita secreta',    desc:l=>`+4% moedas em tudo por nível (agora +${l*4}%)`, custo:l=>5*(l+1), max:25},
+  {id:'receita',    ic:'sopa',  nome:'receita secreta',    desc:l=>`+4% moedas em tudo por nível (agora +${l*4}%)`, custo:l=>5*(l+1), max:60},
   {id:'despertador',ic:'soneca',nome:'despertador fofinho',desc:l=>`construções 5% mais rápidas por nível (agora ${l*5}%)`, custo:l=>8*(l+1), max:10},
   {id:'sorte',      ic:'horta', nome:'trevo da sorte',     desc:l=>`2% de chance de produção em dobro por nível (agora ${l*2}%)`, custo:l=>6*(l+1), max:15},
-  {id:'encomenda',  ic:'gift',  nome:'clientes generosos', desc:l=>`visitantes deixam +50% por nível (agora +${l*50}%)`, custo:l=>4*(l+1), max:20}
+  {id:'encomenda',  ic:'gift',  nome:'clientes generosos', desc:l=>`visitantes deixam +50% por nível (agora +${l*50}%)`, custo:l=>4*(l+1), max:40}
 ];
 const DECORS=[
   {id:'lampiao',  nome:'lampião',            x:455,y:500},
@@ -201,12 +225,18 @@ const DECORS=[
   {id:'cerejeira',nome:'cerejeira',          x:282,y:522},
   {id:'balanco',  nome:'balanço',            x:738,y:532},
   {id:'cogumelos',nome:'cogumelos gigantes', x:402,y:654},
-  {id:'fonte',    nome:'fontezinha',         x:622,y:694},
+  {id:'fonte',    nome:'fontezinha',         x:716,y:688},
   {id:'cerca',    nome:'cerca florida',      x:250,y:604},
-  {id:'placa',    nome:'placa da vila',      x:500,y:722}
+  {id:'placa',    nome:'placa da vila',      x:500,y:722},
+  {id:'piquenique',nome:'toalha de piquenique',x:500,y:766},
+  {id:'arco',     nome:'arco de flores',     x:322,y:748},
+  {id:'estatua',  nome:'estátua dos dois',   x:150,y:634},
+  {id:'carrossel',nome:'carrossel',          x:716,y:760},
+  {id:'lagoa',    nome:'lagoa dos patinhos', x:898,y:640},
+  {id:'moinho',   nome:'moinho de vento',    x:70,y:566}
 ];
-DECORS.forEach(d=>d.d=dEl(d.x,d.y));
-const NOMES_GATOS=['Bolinha','Mel','Pipoca','Fubá','Nina','Tico','Amora','Pudim','Chico','Luna','Algodão','Canela','Jujuba','Biscoito','Mingau','Pitoco','Café','Bombom','Tapioca','Brigadeiro','Pamonha','Pequi','Cocada','Paçoquinha','Quindim','Cuscuz'];
+DECORS.forEach(d=>{ longe(d); d.d=dEl(d.x,d.y); });
+const NOMES_GATOS=['Bolinha','Mel','Pipoca','Fubá','Nina','Tico','Amora','Pudim','Chico','Luna','Algodão','Canela','Jujuba','Biscoito','Mingau','Pitoco','Café','Bombom','Tapioca','Brigadeiro','Pamonha','Pequi','Cocada','Paçoquinha','Quindim','Cuscuz','Cajuzinho','Farofa','Pinga','Jabuticaba','Beiju','Mandioca','Goiabada','Rapadura','Sagu','Baunilha','Panqueca','Sushi','Nhoque','Pretzel','Taco','Waffle'];
 const CORES_GATOS=[['#f4a35c','#d9793a',1],['#fffaf3','#e2cdb9',0],['#57514f','#3a3535',0],['#cfcfcf','#9a9a9a',1],['#f1d6ae','#c9a072',1],['#bccbdc','#8ea3bd',1],['#e8c9a4','#8a6a4e',0],['#f6e7d6','#e3a568',1]];
 const JEITOS=[
   {p:'curioso',falas:['o que tem atrás daquela árvore?','posso ver? posso? posso?']},
@@ -243,8 +273,12 @@ function seeded(s){ let x=s%2147483647||1; return ()=>{ x=(x*16807)%2147483647; 
    ESTADO + ECONOMIA
 ------------------------------------------------------------------ */
 function novaVila(ts){ return {v:6,mini:{},moedas:0,coracoes:0,lastTs:ts===undefined?Date.now():ts,est:{sopa:{lvl:1}},decor:0,perks:{},missoes:null,
-  stats:{taps:0,ups:0,encomendas:0,ganhos:0,producoes:0,pedidos:0,erros:0,presentes:0,recebidos:0,visitas:0,cenas:0,chuva:0,noite:0,festa:0,mini:0,castelo:0},castelo:0,cartas:[],adotados:[],cap:[],postais:[],conq:[],tut:0}; }
+  stats:{taps:0,ups:0,encomendas:0,ganhos:0,producoes:0,pedidos:0,erros:0,presentes:0,recebidos:0,visitas:0,cenas:0,chuva:0,noite:0,festa:0,mini:0,castelo:0},castelo:0,ala:0,natal:{dias:[],lido:false},cartas:[],adotados:[],cap:[],postais:[],conq:[],tut:0}; }
 let vila=novaVila(0);
+/* especial de Natal: 1º de dezembro a 6 de janeiro (dá pra desligar a neve nas configurações) */
+const epocaNatal=()=>{ const d=new Date(), m=d.getMonth()+1; return m===12||(m===1&&d.getDate()<=6); };
+let NATAL=epocaNatal()&&LS.get('vilaNeve',true);
+const NATAL_POS={x:584,y:478};
 let CLIMA={tipo:'sol',nome:'sol'}, FESTA=null, ESTACAO='primavera';
 let visitando=false, minhaVila=null;
 let csDirty=false, csAberto=false, csBoas=false, buyMode=1;
@@ -258,13 +292,16 @@ const estLvl=id=>(vila.est[id]&&vila.est[id].lvl)||0;
 const estAberta=id=>estLvl(id)>0;
 const nAbertas=()=>ESTACOES.filter(e=>estAberta(e.id)).length;
 const perkLvl=id=>(vila.perks&&vila.perks[id])||0;
-function marcoMult(l){ return 1+.5*MARCOS_NIVEL.filter(x=>l>=x).length; }
+function marcoMult(l){ const n=MARCOS_NIVEL.filter(x=>l>=x).length; return n<=3?1+.5*n:2.5*Math.pow(1.6,n-3); }
 /* teto de nível: cada parte do castelo restaurada libera +5 níveis em todas as construções */
-const nivelMax=()=>10+5*vila.castelo;
+const nivelMax=()=>10+5*vila.castelo+10*(vila.ala||0);
+/* depois do castelo pronto dá pra construir alas novas, sem limite: +10 níveis em tudo e +5% de produção cada */
+const custoAla=()=>Math.round(1500000*Math.pow(2.8,vila.ala||0));
 const proxMarco=l=>MARCOS_NIVEL.find(x=>l<x);
-function multGlobal(){ return (1+0.03*vila.decor)*(1+0.04*perkLvl('receita'))*(1+0.03*estLvl('violao'))*(1+0.05*vila.adotados.length)*(1+0.05*vila.castelo); }
+function multGlobal(){ return (1+0.03*vila.decor)*(1+0.04*perkLvl('receita'))*(1+0.03*estLvl('violao'))*(1+0.05*(vila.ala||0))*(1+0.01*estLvl('flor'))*(1+0.05*vila.adotados.length)*(1+0.05*vila.castelo); }
 /* bônus do momento: clima, noite, festa e o pomar (mostrados na folha da estação) */
-function bonusEst(id){
+function bonusEst(id){ return bonusBase(id)*(id==='sorvete'&&CLIMA.tipo==='sol'?1.5:1); }
+function bonusBase(id){
   let b=1;
   if(CLIMA.tipo==='chuva'&&(id==='cafe'||id==='pesca')) b*=1.5;
   if(id==='cafe'&&estAberta('pomar')) b*=1.25;
@@ -276,10 +313,10 @@ function estValor(id){ const l=estLvl(id); return l?estDef(id).val*l*marcoMult(l
 function estCiclo(id){ return estDef(id).ciclo/(1+0.05*perkLvl('despertador')); }
 function estRate(id){ return estAberta(id)?estValor(id)/estCiclo(id)*(1+0.02*perkLvl('sorte')):0; }
 function vilaRate(){ return ESTACOES.reduce((s,e)=>s+estRate(e.id),0); }
-const capHoras=()=>Math.min(12,6+.5*estLvl('soneca'));
-const OFFLINE=.3; // longe da vila os gatinhos trabalham mais devagar
-function vilaNivel(){ return ESTACOES.reduce((s,e)=>s+estLvl(e.id),0)+vila.decor+vila.adotados.length+vila.castelo*5; }
-const custoUp=(id,l)=>Math.round(estDef(id).up*Math.pow(1.16,l-1));
+const capHoras=()=>Math.min(24,8+.5*Math.min(16,estLvl('soneca'))+.25*estLvl('termas'));
+const OFFLINE=.5; // longe da vila os gatinhos trabalham mais devagar
+function vilaNivel(){ return ESTACOES.reduce((s,e)=>s+estLvl(e.id),0)+vila.decor+vila.adotados.length+vila.castelo*5+(vila.ala||0)*10; }
+const custoUp=(id,l)=>Math.round(estDef(id).up*Math.pow(1.15,l-1));
 function custoUpN(id,n){
   const l=estLvl(id); let tot=0,k=0; const lim=Math.min(n==='max'?500:n,Math.max(0,nivelMax()-l));
   if(lim<=0) return {n:0,custo:Infinity,teto:true};
@@ -288,7 +325,7 @@ function custoUpN(id,n){
   return {n:k,custo:tot,parcial:k<(n==='max'?k:n)};
 }
 const custoDecor=()=>Math.round(80*Math.pow(2.05,vila.decor));
-const custoAdocao=()=>Math.round(150*Math.pow(2.1,vila.adotados.length));
+const custoAdocao=()=>{ const n=vila.adotados.length; return Math.round(150*Math.pow(2.1,Math.min(14,n))*Math.pow(1.6,Math.max(0,n-14))); };
 function raioAlvo(){ let r=150; ESTACOES.forEach(e=>{ if(estAberta(e.id)||obras[e.id]) r=Math.max(r,e.d+72); }); return r; }
 const liberada=e=>!e.hist||vila.cap.includes(HIST.findIndex(h=>h.id===e.hist));
 const proximaEstacao=()=>ESTACOES.find(e=>!estAberta(e.id)&&liberada(e));
@@ -306,12 +343,14 @@ function normalizar(d){
   v.cartas=Array.isArray(d.cartas)?d.cartas.filter(n=>Number.isInteger(n)):[];
   v.cap=capDeVersao(d.cap,d.v).filter(n=>n>=0&&n<HIST.length);
   v.postais=Array.isArray(d.postais)?d.postais.filter(x=>POSTAIS.some(p=>p.id===x)):[];
-  v.adotados=Array.isArray(d.adotados)?d.adotados.slice(0,20).map(a=>({nome:String(a.nome||'Gatinho').slice(0,20),c:Math.max(0,Math.min(CORES_GATOS.length-1,Number(a.c)||0)),j:Math.max(0,Math.min(JEITOS.length-1,Number(a.j)||0))})):[];
+  v.adotados=Array.isArray(d.adotados)?d.adotados.slice(0,40).map(a=>({nome:String(a.nome||'Gatinho').slice(0,20),c:Math.max(0,Math.min(CORES_GATOS.length-1,Number(a.c)||0)),j:Math.max(0,Math.min(JEITOS.length-1,Number(a.j)||0))})):[];
   v.conq=Array.isArray(d.conq)?d.conq.filter(x=>typeof x==='string').slice(0,200):[];
   v.tut=Math.max(0,Number(d.tut)||0);
   v.cartas=(Number(d.v)||0)<5?[]:v.cartas.filter(n=>n>=0&&n<CARTAS.length);  // cartas da Rainha foram reescritas na v5
   Object.keys(v.stats).forEach(k=>{ v.stats[k]=Math.max(0,Number(v.stats[k])||0); });
-  v.mini={}; if(d.mini&&typeof d.mini==='object') for(const k of ['fornada','pesca','baile']) if(d.mini[k]) v.mini[k]={dia:String(d.mini[k].dia||''),n:Math.max(0,Number(d.mini[k].n)||0),rec:Math.max(0,Number(d.mini[k].rec)||0)};
+  v.mini={}; if(d.mini&&typeof d.mini==='object') for(const k of Object.keys(MINIS)) if(d.mini[k]) v.mini[k]={dia:String(d.mini[k].dia||''),n:Math.max(0,Number(d.mini[k].n)||0),rec:Math.max(0,Number(d.mini[k].rec)||0)};
+  v.ala=Math.max(0,Math.min(200,Number(d.ala)||0));
+  v.natal=d.natal&&typeof d.natal==='object'?{dias:Array.isArray(d.natal.dias)?d.natal.dias.slice(-60).map(String):[],lido:!!d.natal.lido}:{dias:[],lido:false};
   v.castAtiv=d.castAtiv&&typeof d.castAtiv==='object'?{...d.castAtiv}:{};
   if((Number(d.v)||0)<6){
     // economia nova (números menores): mantém a história e as construções, ajusta níveis ao teto e zera as moedas antigas
@@ -718,20 +757,40 @@ function sprite(key,box,build){
 }
 function desenharSprite(ctx,s,x,y,sx,sy){
   if(!s) return;
-  if(sx==null){ ctx.drawImage(s.img,x+s.x,y+s.y,s.w,s.h); return; }
-  ctx.save(); ctx.translate(x,y); ctx.scale(sx,sy); ctx.drawImage(s.img,s.x,s.y,s.w,s.h); ctx.restore();
+  if(sx==null){ dS(ctx,s,x+s.x,y+s.y); return; }
+  ctx.save(); ctx.translate(x,y); ctx.scale(sx,sy); dS(ctx,s,s.x,s.y); ctx.restore();
 }
 const BOX={tree:[-40,-84,80,94],bal:[-104,-170,200,190],cat:[-28,-62,56,68],catLie:[-34,-34,66,40],bld:[-104,-126,200,160],camp:[-96,-60,192,100],castle:[-150,-222,300,292],decor:[-40,-70,80,80],sign:[-30,-54,60,62],scaf:[-50,-72,100,82]};
-function sprArvore(t){ return sprite('t'+t.tipo+t.cor+ESTACAO,BOX.tree,()=>arvoreSVG(t.tipo,t.cor)); }
+const ATL=new Map();
+function sprArvAtlas(est,tipo,cor){
+  const k=est+tipo+cor; let a=ATL.get(k); if(a) return a;
+  const s=A3.img('arv_'+est); if(!s.ok) return s.erro?undefined:null;
+  const w=s.img.naturalWidth/5, h=s.img.naturalHeight/5; a={img:s.img,sx:cor*w,sy:tipo*h,sw:w,sh:h,x:CXT[0],y:CXT[1],w:CXT[2],h:CXT[3]}; ATL.set(k,a); return a;
+}
+const tipoArv=t=>t.tipo===1?(t.fase>3?4:1):t.tipo===2?2:(t.fase>4.2?3:0);
+/* desenha um sprite inteiro ou um pedaço de atlas */
+function dS(c,s,x,y){ if(s.sw) c.drawImage(s.img,s.sx,s.sy,s.sw,s.sh,x,y,s.w,s.h); else c.drawImage(s.img,x,y,s.w,s.h); }
+function sprArvore(t){ return ou(sprArvAtlas(NATAL?'natal':ESTACAO,tipoArv(t),t.cor),()=>sprArvoreV(t)); }
+function sprArvoreV(t){ return sprite('t'+t.tipo+t.cor+ESTACAO,BOX.tree,()=>arvoreSVG(t.tipo,t.cor)); }
 function sprGato(o,fech){ const k='c'+o.cor+o.det+(o.listras?1:0)+(o.chapeu?1:0)+(o.chapeuVerde?1:0)+(o.xadrez?1:0)+(o.coroa?1:0)+(o.capacete?1:0)+(o.bufao?1:0)+(o.antenas?1:0)+(o.cachecol||'')+(o.oculos?1:0)+(o.avental||'')+(o.capa?1:0)+(o.boina?1:0)+(fech?'z':'')+'r'; return sprite(k,BOX.cat,()=>gatoSVG(o,1,fech,true)); }
 function sprDeitado(o){ return sprite('L'+o.cor,BOX.catLie,()=>gatoDeitadoSVG(o)); }
 const boxDe=id=>(id==='balao'||id==='casinha')?BOX.bal:BOX.bld;
-function sprConstrucao(id,f,n){ return sprite(`b${id}${f}${n?'n':''}`,boxDe(id),()=>CONSTRUCAO[id](f,n)); }
+const A3=window.Arte3;
+/* arte nova: null enquanto baixa, desenho antigo só se a imagem falhar */
+const CX3=[-104,-130,208,180], CX3A=[-104,-190,208,232], CXC=[-150,-236,300,306], CXD=[-48,-84,96,102], CXF=[-104,-80,208,130], CXT=[-30,-76,60,86];
+function a3(n,b){ const s=A3.img(n); if(s.ok){ if(!s.x3){ s.x3={img:s.img,x:b[0],y:b[1],w:b[2],h:b[3]}; } return s.x3; } return s.erro?undefined:null; }
+function ou(r,velho){ return r===undefined?velho():r; }
+function sprConstrucao(id,f,n){ return ou(a3('b_'+id+f,(id==='balao'||id==='casinha')?CX3A:CX3),()=>sprConstrucaoV(CONSTRUCAO[id]?id:'biblioteca',f,n)); }
+function sprConstrucaoV(id,f,n){ return sprite(`b${id}${f}${n?'n':''}`,boxDe(id),()=>CONSTRUCAO[id](f,n)); }
 function sprHeroi(q,disf,fech){ return sprite(`h${q}${disf?1:0}${fech?'z':''}r`,ALIEN_BOX,()=>alienSVG(q,disf,fech,true)); }
-function sprMural(){ return sprite('mural',BOX.decor,()=>`<ellipse cx="0" cy="2" rx="26" ry="6" fill="rgba(60,50,30,.22)"/><path d="M-24 0 V-44 M24 0 V-44" stroke="#a07a55" stroke-width="4"/><rect x="-28" y="-50" width="56" height="34" rx="3" fill="#c99a6b" ${S}/><rect x="-23" y="-46" width="16" height="11" fill="#d3ecf2" stroke="${INK}" stroke-width="1" transform="rotate(-6 -15 -40)"/><rect x="-4" y="-46" width="14" height="12" fill="#fbe3ea" stroke="${INK}" stroke-width="1"/><rect x="12" y="-44" width="12" height="10" fill="#fffaf0" stroke="${INK}" stroke-width="1" transform="rotate(8 18 -39)"/><rect x="-14" y="-31" width="16" height="11" fill="#f8e6c4" stroke="${INK}" stroke-width="1" transform="rotate(4 -6 -26)"/><path d="M-30 -50 L0 -60 L30 -50" fill="#9b4a58" ${S}/>`); }
-function sprAcamp(acesa,f){ return sprite(`camp${acesa?1:0}${f}`,BOX.camp,()=>bAcampamento(acesa,f)); }
-function sprCastelo(st,n){ return sprite(`cas${st}${n?'n':''}`,BOX.castle,()=>casteloSVG(st,n)); }
-function sprDecor(id,n){ return sprite(`d${id}${n&&id==='lampiao'?'n':''}`,BOX.decor,()=>decorSVG(id,n)); }
+function sprMural(){ return ou(a3('d_mural',CXD),sprMuralV); }
+function sprMuralV(){ return sprite('mural',BOX.decor,()=>`<ellipse cx="0" cy="2" rx="26" ry="6" fill="rgba(60,50,30,.22)"/><path d="M-24 0 V-44 M24 0 V-44" stroke="#a07a55" stroke-width="4"/><rect x="-28" y="-50" width="56" height="34" rx="3" fill="#c99a6b" ${S}/><rect x="-23" y="-46" width="16" height="11" fill="#d3ecf2" stroke="${INK}" stroke-width="1" transform="rotate(-6 -15 -40)"/><rect x="-4" y="-46" width="14" height="12" fill="#fbe3ea" stroke="${INK}" stroke-width="1"/><rect x="12" y="-44" width="12" height="10" fill="#fffaf0" stroke="${INK}" stroke-width="1" transform="rotate(8 18 -39)"/><rect x="-14" y="-31" width="16" height="11" fill="#f8e6c4" stroke="${INK}" stroke-width="1" transform="rotate(4 -6 -26)"/><path d="M-30 -50 L0 -60 L30 -50" fill="#9b4a58" ${S}/>`); }
+function sprAcamp(acesa,f){ return ou(a3('camp'+(acesa?f+1:0),CXF),()=>sprAcampV(acesa,f)); }
+function sprAcampV(acesa,f){ return sprite(`camp${acesa?1:0}${f}`,BOX.camp,()=>bAcampamento(acesa,f)); }
+function sprCastelo(st,n){ return ou(a3('cas'+st,CXC),()=>sprCasteloV(st,n)); }
+function sprCasteloV(st,n){ return sprite(`cas${st}${n?'n':''}`,BOX.castle,()=>casteloSVG(st,n)); }
+function sprDecor(id,n){ return id==='cerejeira'?ou(sprArvAtlas('primavera',0,2),()=>sprDecorV(id,n)):ou(a3('d_'+id,CXD),()=>sprDecorV(id,n)); }
+function sprDecorV(id,n){ return sprite(`d${id}${n&&id==='lampiao'?'n':''}`,BOX.decor,()=>decorSVG(id,n)); }
 
 /* sprites feitos direto no canvas (brilho, névoa) */
 function blob(cor,r){ const c=document.createElement('canvas'); c.width=c.height=r*2; const x=c.getContext('2d'); const g=x.createRadialGradient(r,r,0,r,r,r); g.addColorStop(0,cor); g.addColorStop(1,cor.replace(/[\d.]+\)$/,'0)')); x.fillStyle=g; x.fillRect(0,0,r*2,r*2); return c; }
@@ -765,11 +824,12 @@ function montarDOM(){
    <div class="vl-nav">
      <button onclick="vlPainel('rainha')">${ic('book')}história<span class="vl-dot" id="vl-dot-rainha"></span></button>
      <button onclick="vlPainel('gatos')">${ic('paw')}gatinhos</button>
+     <button onclick="vlJogos()">${ic('play')}jogos</button>
      <button onclick="vlPainel('mimos')">${ic('heart')}mimos</button>
      <button onclick="vlConquistas()">${ic('trophy')}troféus<span class="vl-dot" id="vl-dot-conq"></span></button>
      <button onclick="vlCentro()">${ic('home')}centro</button>
    </div>
-   <div class="vl-sheet-bg" id="vl-sheet-bg" onclick="vlFecharSheet()"></div>
+   <div class="vl-sheet-bg" id="vl-sheet-bg" onclick="vlFundo()"></div>
    <div class="vl-sheet" id="vl-sheet"></div>
    <div class="vl-modal" id="vl-modal"><div class="box" id="vl-modal-box"></div></div>`;
   cv=$('vl-cv'); ctx=cv.getContext('2d',{alpha:false});
@@ -796,13 +856,17 @@ function gerarArvores(){
     }
   }
 }
+/* o castelo é alto: árvores atrás dele ficam na camada de trás, e nenhuma nasce na frente */
+const pertoCastelo=t=>Math.abs(t.x-CASTELO_POS.x)<158&&t.y>CASTELO_POS.y-64&&t.y<CASTELO_POS.y+84;
 function ocultaPorOutros(t){
+  if(Math.abs(t.x-CASTELO_POS.x)<190&&t.y<=CASTELO_POS.y-64) return true;
   if(Math.hypot(t.x-CASTELO_POS.x,(t.y-CASTELO_POS.y)/K*.95)<150) return true;
   if(vila.castelo>=1 && Math.abs(t.x-CX)<40 && t.y>CASTELO_POS.y && t.y<CY) return true;
   const p=proximaEstacao(); if(p && Math.hypot(t.x-p.x,(t.y-p.y)/K)<58) return true;
   return false;
 }
 function arvoreEscondida(t){
+  if(pertoCastelo(t)) return true;
   if(t.d<R+20) return true;
   if(Math.hypot(t.x-CASTELO_POS.x,(t.y-CASTELO_POS.y)/K*.95)<150) return true;
   if(vila.castelo>=1 && Math.abs(t.x-CX)<40 && t.y>CASTELO_POS.y && t.y<CY) return true;
@@ -812,11 +876,11 @@ function arvoreEscondida(t){
 function atualizarArvores(){ const lim=Math.max(R,Ralvo)+55; trees.forEach(t=>{ t.h=arvoreEscondida(t); t.dyn=t.d<lim && !ocultaPorOutros(t); }); }
 
 /* floresta pré-desenhada em duas camadas (atrás e na frente da vila) */
-let camT=null, camF=null, camKey='';
+let camT=null, camF=null, camKey='', camFaltou=false, camT0=-9;
 const CAM={x0:-230,x1:1230,tY0:-190,tY1:CY+12,fY0:CY-112,fY1:1185};
 function refazerCamadas(){
-  const k=[Math.round(Math.max(R,Ralvo)),vila.castelo,NOITE>.5?1:0,(proximaEstacao()||{}).id,RES,ESTACAO].join('|');
-  if(k===camKey) return; 
+  const k=[Math.round(Math.max(R,Ralvo)),vila.castelo,NOITE>.5?1:0,(proximaEstacao()||{}).id,RES,ESTACAO,NATAL?1:0].join('|');
+  if(k===camKey) return; if(camFaltou&&camT&&tempo-camT0<.35) return; camT0=tempo;
   const FR=Math.min(1.5,RES);
   const mk=(cv,y0,y1)=>{ cv=cv||document.createElement('canvas'); cv.width=Math.ceil((CAM.x1-CAM.x0)*FR); cv.height=Math.ceil((y1-y0)*FR); cv.y0=y0; cv.hh=y1-y0; const c=cv.getContext('2d'); c.setTransform(FR,0,0,FR,-CAM.x0*FR,-y0*FR); c.clearRect(CAM.x0,y0,CAM.x1-CAM.x0,y1-y0); cv.c=c; return cv; };
   camT=mk(camT,CAM.tY0,CAM.tY1); camF=mk(camF,CAM.fY0,CAM.fY1);
@@ -825,43 +889,55 @@ function refazerCamadas(){
   itens.push({castelo:1,y:CASTELO_POS.y-60});
   itens.sort((a,b)=>a.y-b.y);
   for(const it of itens){
-    if(it.castelo){ const sp=sprCastelo(vila.castelo,NOITE>.5); if(!sp){ faltou=true; continue; } camT.c.drawImage(sp.img,CASTELO_POS.x+sp.x,CASTELO_POS.y+sp.y,sp.w,sp.h); continue; }
+    if(it.castelo){ const sp=sprCastelo(vila.castelo,NOITE>.5); if(!sp){ faltou=true; continue; } dS(camT.c,sp,CASTELO_POS.x+sp.x,CASTELO_POS.y+sp.y); const nv=NATAL&&a3('s_cas'+vila.castelo,CXC); if(nv) dS(camT.c,nv,CASTELO_POS.x+nv.x,CASTELO_POS.y+nv.y); continue; }
     const t=it.t, sp=sprArvore(t); if(!sp){ faltou=true; continue; }
     const c=t.y<CY?camT.c:camF.c;
-    c.save(); c.translate(t.x,t.y); c.scale(t.s,t.s); c.drawImage(sp.img,sp.x,sp.y,sp.w,sp.h); c.restore();
+    c.save(); c.translate(t.x,t.y); c.scale(t.s*1.12,t.s*1.12); dS(c,sp,sp.x,sp.y); c.restore();
   }
-  camKey=faltou?'':k;
+  camKey=faltou?'':k; camFaltou=faltou;
 }
 
 /* chão da ilha: pré-renderizado num canvas próprio (refeito só quando muda) */
-function chaveChao(){ return Math.round(R)+'|'+ESTACOES.map(e=>estAberta(e.id)?1:0).join('')+'|'+vila.castelo; }
+function chaveChao(){ return Math.round(R)+'|'+ESTACOES.map(e=>estAberta(e.id)?1:0).join('')+'|'+vila.castelo+(NATAL?'n':'')+ESTACAO; }
+/* chão pintado: barranco, manchas de grama, trilhas de pedrinhas, praça de paralelepípedo e florzinhas */
 function refazerChao(){
   const ch=chaveChao(); if(ch===chaoChave&&chao) return; chaoChave=ch;
-  const pad=30, rx=R+pad, ry=R*K+pad+20, GR=Math.min(2.2,RES);
+  const pad=34, rx=R+pad, ry=R*K+pad+24, GR=Math.min(2,RES,1700/(rx*2));
   if(!chao) chao=document.createElement('canvas');
   chao.width=Math.ceil(rx*2*GR); chao.height=Math.ceil(ry*2*GR); chao.ox=CX-rx; chao.oy=CY-ry; chao.ww=rx*2; chao.hh=ry*2;
   const c=chao.getContext('2d'); c.setTransform(GR,0,0,GR,-chao.ox*GR,-chao.oy*GR);
   c.clearRect(chao.ox,chao.oy,chao.ww,chao.hh);
-  c.lineWidth=2.6; c.strokeStyle=INK;
-  c.beginPath(); c.ellipse(CX,CY+14,R,R*K,0,0,Math.PI*2); c.fillStyle='#d6b48a'; c.fill(); c.stroke();
-  const g=c.createRadialGradient(CX,CY-R*K*.2,10,CX,CY,R); g.addColorStop(0,'#cfe0a8'); g.addColorStop(.75,'#bdd496'); g.addColorStop(1,'#a9c784');
-  c.beginPath(); c.ellipse(CX,CY,R,R*K,0,0,Math.PI*2); c.fillStyle=g; c.fill(); c.strokeStyle='#6b8f52'; c.lineWidth=3; c.stroke();
-  // tufinhos e florzinhas
-  const r=seeded(77); c.lineCap='round';
-  for(let i=0;i<Math.round(R*1.1);i++){
-    const a=r()*6.283, d=Math.sqrt(r())*(R-14), x=CX+Math.cos(a)*d, y=CY+Math.sin(a)*d*K;
-    if(r()<.82){ c.strokeStyle='#9fbd7c'; c.lineWidth=1.6; c.beginPath(); c.moveTo(x-2,y); c.lineTo(x,y-5); c.lineTo(x+2,y); c.stroke(); }
-    else { c.fillStyle=['#f7f0d8','#f7c6d0','#fff'][Math.floor(r()*3)]; c.beginPath(); c.arc(x,y,1.6,0,6.283); c.fill(); }
+  const P=NATAL?{g:['#f7fafb','#eaf2f1','#dbe8e6'],b:'#c5d6d4',m:['#ffffff','#e3eeee','#d3e2e0'],t:'#a9bdb4',tr:['#d9ccb4','#efe6d3','#cdbd9f'],bar:['#c7a57c','#a98660']}
+    :ESTACAO==='inverno'?{g:['#d9dda4','#cbd092','#b7be7f'],b:'#8f9a5c',m:['#e3e6b4','#c2c987','#b3ba78'],t:'#a3ab6c',tr:['#cfae7a','#ead3a5','#c39f6a'],bar:['#d6b48a','#b8936a']}
+    :{g:['#d6e8b0','#c3da9b','#aacb86'],b:'#6b8f52',m:['#dcedb9','#b7d18f','#a5c67f'],t:'#93b56f',tr:['#cfae7a','#ecd8ae','#d0b283'],bar:['#d6b48a','#b8936a']};
+  const r=seeded(77);
+  // borda ondulada da ilha
+  const borda=(dy,k)=>{ c.beginPath(); for(let i=0;i<=96;i++){ const a=i/96*6.2832, w=1+.012*Math.sin(a*9)+.009*Math.sin(a*17+1), x=CX+Math.cos(a)*(R*w+k), y=CY+dy+Math.sin(a)*(R*K*w+k*.7); i?c.lineTo(x,y):c.moveTo(x,y); } c.closePath(); };
+  c.fillStyle='rgba(50,70,40,.22)'; borda(26,6); c.fill();
+  borda(16,0); c.fillStyle=P.bar[1]; c.fill(); c.lineWidth=2.6; c.strokeStyle=INK; c.stroke(); borda(9,0); c.fillStyle=P.bar[0]; c.fill();
+  c.save(); borda(16,0); c.clip(); c.strokeStyle='rgba(107,84,64,.28)'; c.lineWidth=1.6; for(let i=0;i<R/5;i++){ const a=.12+r()*2.9, x=CX+Math.cos(a)*R, y=CY+Math.sin(a)*R*K; c.beginPath(); c.moveTo(x,y+4); c.lineTo(x+(r()-.5)*3,y+9+r()*7); c.stroke(); } c.restore();
+  const g=c.createRadialGradient(CX,CY-R*K*.2,10,CX,CY,R); g.addColorStop(0,P.g[0]); g.addColorStop(.7,P.g[1]); g.addColorStop(1,P.g[2]);
+  borda(0,0); c.fillStyle=g; c.fill(); c.save(); c.clip();
+  for(let i=0;i<R*.34;i++){ const a=r()*6.283, d=Math.sqrt(r())*R, x=CX+Math.cos(a)*d, y=CY+Math.sin(a)*d*K, w=14+r()*34; c.globalAlpha=.32+r()*.2; c.fillStyle=P.m[Math.floor(r()*3)]; c.beginPath(); c.ellipse(x,y,w,w*.42,0,0,6.283); c.fill(); } c.globalAlpha=1;
+  // trilhas
+  const trilhas=ESTACOES.filter(e=>estAberta(e.id)&&e.id!=='fogueira').map(e=>[(CX+e.x)/2+(e.y-CY)*.25,(CY+e.y)/2-(e.x-CX)*.12,e.x,e.y+14]);
+  if(vila.castelo>=1) trilhas.push([CX,(CY+CASTELO_POS.y)/2,CX,CASTELO_POS.y+60]);
+  c.lineCap='round'; [[P.tr[0],25],[P.tr[1],19]].forEach(([cor,lw])=>{ c.strokeStyle=cor; c.lineWidth=lw; trilhas.forEach(t=>{ c.beginPath(); c.moveTo(CX,CY+4); c.quadraticCurveTo(t[0],t[1],t[2],t[3]); c.stroke(); }); });
+  trilhas.forEach(t=>{ const n=Math.floor(Math.hypot(t[2]-CX,t[3]-CY)/9); for(let k=2;k<n;k++){ const u=k/n, px=(1-u)*(1-u)*CX+2*(1-u)*u*t[0]+u*u*t[2]+(r()-.5)*13, py=(1-u)*(1-u)*(CY+4)+2*(1-u)*u*t[1]+u*u*t[3]+(r()-.5)*7; c.fillStyle=r()<.5?P.tr[2]:'rgba(255,250,236,.75)'; c.beginPath(); c.ellipse(px,py,2+r()*2.6,1.4+r()*1.5,0,0,6.283); c.fill(); } });
+  // praça de paralelepípedos
+  c.beginPath(); c.ellipse(CX,CY+4,78,44,0,0,6.283); c.fillStyle=P.tr[1]; c.fill(); c.strokeStyle=P.tr[0]; c.lineWidth=4; c.stroke();
+  [[66,36,30],[52,28,24],[38,20,17]].forEach(([a,b,n],j)=>{ for(let i=0;i<n;i++){ const q=(i+(j%2)*.5)/n*6.283; c.fillStyle=['#e2cb9c','#f3e4c3','#dcc08d'][(i+j)%3]; c.strokeStyle='rgba(150,118,78,.45)'; c.lineWidth=1; c.beginPath(); c.ellipse(CX+Math.cos(q)*a,CY+4+Math.sin(q)*b,6.2,3.8,0,0,6.283); c.fill(); c.stroke(); } });
+  // capim, flores e pedrinhas (fora das trilhas)
+  const naTrilha=(x,y)=>Math.hypot(x-CX,(y-CY)/.56)<86||trilhas.some(t=>{ for(let u=.1;u<=1;u+=.09){ const px=(1-u)*(1-u)*CX+2*(1-u)*u*t[0]+u*u*t[2], py=(1-u)*(1-u)*CY+2*(1-u)*u*t[1]+u*u*t[3]; if(Math.hypot(px-x,(py-y)*1.4)<19) return true; } return false; });
+  for(let i=0;i<Math.round(R*2.1);i++){
+    const a=r()*6.283, d=Math.sqrt(r())*(R-10), x=CX+Math.cos(a)*d, y=CY+Math.sin(a)*d*K, z=r(); if(naTrilha(x,y)) continue;
+    if(z<.62){ c.strokeStyle=P.t; c.lineWidth=1.5; c.beginPath(); c.moveTo(x-3,y-4); c.quadraticCurveTo(x-1.4,y-2,x,y); c.quadraticCurveTo(x+.2,y-4,x+.4,y-7); c.moveTo(x,y); c.quadraticCurveTo(x+2,y-2,x+3.4,y-4.4); c.stroke(); }
+    else if(z<.92&&!NATAL){ const cor=['#fffaf0','#f7b3c4','#f5d774','#cdb0e4','#f7b3c4'][Math.floor(r()*5)]; for(let j=0;j<1+Math.floor(r()*3);j++){ const fx=x+(r()-.5)*12, fy=y+(r()-.5)*7; c.strokeStyle=P.t; c.lineWidth=1.1; c.beginPath(); c.moveTo(fx,fy); c.lineTo(fx,fy-4); c.stroke(); c.fillStyle=cor; for(let q=0;q<5;q++){ c.beginPath(); c.arc(fx+Math.cos(q*1.2566)*1.7,fy-5+Math.sin(q*1.2566)*1.5,1.25,0,6.283); c.fill(); } c.fillStyle='#e9a83f'; c.beginPath(); c.arc(fx,fy-5,.9,0,6.283); c.fill(); } }
+    else { c.fillStyle=NATAL?'#fff':'#d8d0c2'; c.strokeStyle=NATAL?'rgba(150,175,175,.5)':'rgba(107,84,64,.45)'; c.lineWidth=1; c.beginPath(); c.ellipse(x,y,3+r()*3,2+r()*1.6,0,0,6.283); c.fill(); c.stroke(); }
   }
-  // praça
-  c.beginPath(); c.ellipse(CX,CY+4,72,40,0,0,Math.PI*2); c.fillStyle='#ead6ad'; c.fill(); c.strokeStyle='#d4b98a'; c.lineWidth=3; c.stroke();
-  // caminhos
-  ESTACOES.forEach(e=>{
-    if(!estAberta(e.id)||e.id==='fogueira') return;
-    const mx=(CX+e.x)/2+(e.y-CY)*.25, my=(CY+e.y)/2-(e.x-CX)*.12;
-    [['#d4b98a',22],['#ead6ad',16]].forEach(([cor,lw])=>{ c.strokeStyle=cor; c.lineWidth=lw; c.beginPath(); c.moveTo(CX,CY+4); c.quadraticCurveTo(mx,my,e.x,e.y+6); c.stroke(); });
-    c.fillStyle='#d9c294'; for(let k=0;k<4;k++){ const t=.25+k*.18, px=(1-t)*(1-t)*CX+2*(1-t)*t*mx+t*t*e.x, py=(1-t)*(1-t)*(CY+4)+2*(1-t)*t*my+t*t*(e.y+6); c.beginPath(); c.ellipse(px,py,3,1.8,0,0,6.283); c.fill(); }
-  });
+  c.restore(); borda(0,0); c.strokeStyle=P.b; c.lineWidth=3; c.stroke();
+  // capim caindo na beirada
+  c.lineWidth=2; for(let i=0;i<R*.5;i++){ const a=r()*3.1416, x=CX+Math.cos(a)*(R-1), y=CY+Math.sin(a)*(R*K-1); c.strokeStyle=NATAL?'#fff':P.b; c.beginPath(); c.moveTo(x,y); c.lineTo(x+(r()-.5)*4,y+3+r()*5); c.stroke(); }
 }
 
 /* entidades fixas (construções, enfeites, castelo) — refeitas quando o estado muda */
@@ -885,7 +961,9 @@ function montarMundo(){
     } else ents.push({tipo:'bld',id:e.id,x:e.x,y:e.y,ax:e.x,ay:e.y,act:'est:'+e.id,box:[-70,-110,140,130],pop:0});
   });
   DECORS.forEach((d,i)=>{ if(i<vila.decor && d.d<R-10) ents.push({tipo:'decor',id:d.id,x:d.x,y:d.y,ax:d.x,ay:d.y,box:BOX.decor}); });
-  if(perfil && (vila.cap.includes(1)||capDisponivel(2))) ents.push({tipo:'mural',x:542,y:584,ax:542,ay:584,act:'mural',box:[-30,-62,60,66]});
+  if(perfil && (vila.cap.includes(1)||capDisponivel(2))) ents.push({tipo:'mural',x:560,y:606,ax:560,ay:606,act:'mural',box:[-30,-62,60,66]});
+  if(NATAL&&!visitando) ents.push({tipo:'natal',x:NATAL_POS.x,y:NATAL_POS.y,ax:NATAL_POS.x,ay:NATAL_POS.y,act:'natal',box:[-46,-140,92,150]});
+  if(NATAL) [['boneco',424,512],['boneco',800,590],['presentes',622,500]].forEach(([id,x,y])=>{ if(dEl(x,y)<Ralvo-20) ents.push({tipo:'decor',id,x,y,ax:x,ay:y,box:BOX.decor}); });
   // gatinhos: mantém posições dos que já existem
   const antigos=new Map(cats.map(c=>[c.chave,c]));
   cats.length=0;
@@ -913,7 +991,7 @@ function pontoLivre(){
   return {x:CX,y:CY+30};
 }
 /* pequenas ações de quem está à toa: sentar, espreguiçar, lamber a pata, olhar em volta, pular de alegria, rolar */
-const ANIMS_IDLE=[['sentar',3.2],['espreguicar',1.6],['lamber',2.4],['olhar',2.2],['pulinho',1],['rolar',1.3],['sentar',2.6]];
+const ANIMS_IDLE=[['sentar',5],['espreguicar',1.6],['lamber',2.4],['olhar',2.2],['pulinho',1],['rolar',1.3],['sentar',2.6]];
 const EMOS=['coracao','nota','peixe','estrela','pontos','risada','flor'];
 function emo(c,tipo,t){ c.emo={tipo,t:t||1.8}; }
 function iniciarAnim(c){
@@ -922,6 +1000,7 @@ function iniciarAnim(c){
   if(/dorminhoco|preguiçoso/.test(pers)) pool=[['sentar',4],['espreguicar',2],['bocejo',2]];
   if(/brincalhão|animad|filhot/.test(pers)) pool=[['pulinho',1],['rolar',1.3],['pulinho',1],['olhar',1.6],['correr',0]];
   if(/tímido/.test(pers)) pool=[['sentar',3],['olhar',2.4],['lamber',2.4]];
+  if(NOITE>.5&&!c.o.heroi&&Math.random()<.5){ c.anim={tipo:'dormir',t:0,d:9+Math.random()*14}; return; }
   const [tipo,d]=pool[Math.floor(Math.random()*pool.length)];
   if(tipo==='correr'){ c.corre=true; c.alvo=pontoLivre(); c.estado='walk'; return; }
   c.anim={tipo,t:0,d};
@@ -988,6 +1067,8 @@ function rabo(c,cor,ang,alien){
 function corDe(o){ return o.heroi?window.peloAlien(o.heroi,o.disf):o.cor; }
 /* desenha um gatinho parado em qualquer lugar (com rabo balançando) */
 function gatoEm(c,o,x,y,esc,t){
+  if(o.capacete&&A3.trabalho(c,'obra',t/3,x-6,y+8,{esc:1})) return;
+  if(A3.gato(c,A3.idDe(o),A3.quadro('senta',t),x,y,{esc:esc*1.08})) return;
   const sp=o.heroi?sprHeroi(o.heroi,o.disf,false):sprGato(o,false); if(!sp) return;
   c.save(); c.translate(x,y); c.scale(esc,esc); rabo(c,corDe(o),Math.sin(t)*.22,!!o.heroi); c.drawImage(sp.img,sp.x,sp.y,sp.w,sp.h); c.restore();
 }
@@ -1013,14 +1094,14 @@ function desenharEmo(c,x,y,tipo,a){
 let tempo=0;
 const flutuantes=[]; const fumacas=[]; const parts=[];
 function ftxt(x,y,txt,cls){ flutuantes.push({x,y,txt,cor:cls==='h'?'#c25a6c':'#a0711f',t:0}); }
-function noite(){ const d=new Date(), h=d.getHours()+d.getMinutes()/60; return h<6||h>=19?1:h<7?1-(h-6):h>=18?h-18:0; }
+function noite(){ if(window.__noite!=null) return window.__noite; const d=new Date(), h=d.getHours()+d.getMinutes()/60; return h<6||h>=19?1:h<7?1-(h-6):h>=18?h-18:0; }
 let NOITE=0;
 
 function desenhar(){
   const c=ctx, s=view.s;
   const n=NOITE>.5;
   c.setTransform(DPR,0,0,DPR,0,0);
-  c.fillStyle='#7c9a63'; c.fillRect(0,0,W,H);
+  c.fillStyle=NATAL?'#c3d3cf':'#7c9a63'; c.fillRect(0,0,W,H);
   c.setTransform(DPR*s,0,0,DPR*s,DPR*view.tx,DPR*view.ty);
   // área visível no mundo (pra culling)
   const vx0=-view.tx/s-90, vy0=-view.ty/s-120, vx1=vx0+W/s+180, vy1=vy0+H/s+240;
@@ -1029,7 +1110,7 @@ function desenhar(){
   c.drawImage(chao,chao.ox,chao.oy,chao.ww,chao.hh);
   refazerCamadas();
   c.drawImage(camT,CAM.x0,camT.y0,CAM.x1-CAM.x0,camT.hh);
-  desenharCasteloVivo(c);
+  if(!A3.img('cas'+vila.castelo).ok) desenharCasteloVivo(c);
   // ponte
   if(vila.castelo>=1){ const y0=CASTELO_POS.y+44, y1=CY-R*K+8; if(y1>y0){ c.fillStyle='rgba(163,122,85,.35)'; c.fillRect(CX-26,y0,52,y1-y0); for(let y=y0;y<y1;y+=9){ c.fillStyle='#c99a6b'; c.fillRect(CX-22,y,44,7); c.strokeStyle=INK; c.lineWidth=1.2; c.strokeRect(CX-22,y,44,7); } } }
   // lista ordenada por profundidade
@@ -1049,7 +1130,7 @@ function desenhar(){
       const sp=sprArvore(o); if(!sp) continue;
       c.globalAlpha=o.a;
       const ang=Math.sin(tempo*1.1+o.fase)*.018;
-      c.save(); c.translate(o.x,o.y); c.rotate(ang); c.scale(o.s*(2-o.a),o.s*(2-o.a)); c.drawImage(sp.img,sp.x,sp.y,sp.w,sp.h); c.restore();
+      c.save(); c.translate(o.x,o.y); c.rotate(ang); c.scale(o.s*1.12*(2-o.a),o.s*1.12*(2-o.a)); dS(c,sp,sp.x,sp.y); c.restore();
       c.globalAlpha=1; continue;
     }
     if(o.chave){ desenharGato(c,o); continue; }
@@ -1069,8 +1150,8 @@ function desenhar(){
     c.globalCompositeOperation='lighter'; c.globalAlpha=Math.min(1,NOITE);
     const brilho=(x,y,r)=>c.drawImage(GLOW,x-r,y-r,r*2,r*2);
     if(estAberta('fogueira')){ c.globalAlpha=.75*Math.min(1,NOITE); brilho(CX,CY-10,62+Math.sin(tempo*9)*4); c.globalAlpha=Math.min(1,NOITE); }
-    c.globalAlpha=.42*Math.min(1,NOITE); ents.forEach(e=>{ if(e.tipo==='bld') brilho(e.x,e.y-34,24); if(e.tipo==='decor'&&e.id==='lampiao') brilho(e.x,e.y-46,22); }); c.globalAlpha=Math.min(1,NOITE);
-    if(vila.castelo>=5) brilho(CASTELO_POS.x,CASTELO_POS.y-80,110);
+    c.globalAlpha=.42*Math.min(1,NOITE); ents.forEach(e=>{ if(e.tipo==='bld'){ const l=a3('n_'+e.id+faseDe(estLvl(e.id)),(e.id==='balao'||e.id==='casinha')?CX3A:CX3); if(l){ c.globalAlpha=Math.min(1,NOITE)*(.86+.06*Math.sin(tempo*2+e.x)); dS(c,l,e.x+l.x,e.y+l.y); c.globalAlpha=.42*Math.min(1,NOITE); } } if(e.tipo==='decor'&&e.id==='lampiao') brilho(e.x,e.y-52,30); if(e.tipo==='natal'){ c.globalAlpha=.55*NOITE; brilho(e.x,e.y-60,74); c.globalAlpha=.42*NOITE; } }); c.globalAlpha=Math.min(1,NOITE);
+    if(vila.castelo>=3){ const l=a3('cas'+vila.castelo+'_n',CXC); if(l) dS(c,l,CASTELO_POS.x+l.x,CASTELO_POS.y+l.y); }
     for(const p of parts) if(p.tipo==='vaga'){ const a=.5+.5*Math.sin(tempo*3+p.f); c.globalAlpha=a*NOITE; brilho(p.x,p.y,6); }
     c.globalCompositeOperation='source-over'; c.globalAlpha=1;
   }
@@ -1088,24 +1169,25 @@ function desenhar(){
 function desenharEnt(c,e,n){
   switch(e.tipo){
     case 'castelo': break; // já está na camada da floresta
-    case 'rainha': { const sp=sprGato({cor:'#fffdf8',det:'#efe2d4',coroa:1,capa:1},false); if(sp){ c.save(); c.translate(e.ax,e.ay); const b=1+Math.sin(tempo*2)*.02; c.scale(1.15,1.15*b); c.drawImage(sp.img,sp.x,sp.y,sp.w,sp.h); c.restore(); }
+    case 'rainha': { const sp=null; if(sp){ c.save(); c.translate(e.ax,e.ay); const b=1+Math.sin(tempo*2)*.02; c.scale(1.15,1.15*b); c.drawImage(sp.img,sp.x,sp.y,sp.w,sp.h); c.restore(); }
       if(cartasNovas().length){ const y=e.ay-80+Math.sin(tempo*4)*3; c.fillStyle='#fbf7ef'; c.strokeStyle=INK; c.lineWidth=2; c.beginPath(); c.arc(e.ax,y,14,0,6.283); c.fill(); c.stroke(); c.fillStyle='#fffaf0'; c.fillRect(e.ax-8,y-5,16,11); c.strokeRect(e.ax-8,y-5,16,11); c.fillStyle='#e3798a'; c.beginPath(); c.arc(e.ax,y+1,3,0,6.283); c.fill(); } break; }
     case 'bld': {
       const f=faseDe(estLvl(e.id)); const sp=sprConstrucao(e.id,f,n);
       if(e.pop>0){ e.pop=Math.max(0,e.pop-.03); const k=1-e.pop; const sc=k<1?.3+.7*k+Math.sin(k*3.14)*.15:1; desenharSprite(c,sp,e.ax,e.ay,sc,sc); }
       else if(e.squish>0){ e.squish=Math.max(0,e.squish-.06); const q=Math.sin(e.squish*3.14)*.06; desenharSprite(c,sp,e.ax,e.ay,1+q,1-q); }
       else desenharSprite(c,sp,e.ax,e.id==='balao'?e.ay+Math.sin(tempo*1.2)*3:e.ay);
+      if(NATAL){ const nv=a3('s_'+e.id+f,(e.id==='balao'||e.id==='casinha')?CX3A:CX3); if(nv&&!(e.pop>0)) dS(c,nv,e.ax+nv.x,(e.id==='balao'?e.ay+Math.sin(tempo*1.2)*3:e.ay)+nv.y); }
       desenharExtras(c,e); break; }
     case 'camp': {
       const ac=estAberta('fogueira'), f=faseDe(estLvl('fogueira'));
       desenharSprite(c,sprAcamp(ac,ac?f:0),e.ax,e.ay);
       if(ac) chama(c,e.ax,e.ay-2); break; }
-    case 'placa': { const b=Math.sin(tempo*3)*2.5; desenharSprite(c,sprite('placa',BOX.sign,placaSVG),e.ax,e.ay+b-2); break; }
-    case 'obra': { desenharSprite(c,sprite('andaime',BOX.scaf,andaimeSVG),e.ax,e.ay);
-      gatoEm(c,{cor:'#f2c78f',det:'#c9a072',listras:1,capacete:1},e.ax+16,e.ay-1,.8,tempo*3);
-      c.save(); c.translate(e.ax+24,e.ay-22); c.rotate(Math.sin(tempo*14)*.5-.2); c.fillStyle='#b98a5e'; c.fillRect(-1.5,-14,3,14); c.fillStyle='#9aa3ad'; c.fillRect(-6,-18,12,6); c.restore();
+    case 'placa': { const b=Math.sin(tempo*3)*2.5; desenharSprite(c,ou(a3('d_sinal',CXD),()=>sprite('placa',BOX.sign,placaSVG)),e.ax,e.ay+b-2); break; }
+    case 'obra': { desenharSprite(c,ou(a3('d_obra',CXD),()=>sprite('andaime',BOX.scaf,andaimeSVG)),e.ax,e.ay,1.15,1.15);
+      gatoEm(c,{cor:'#f2c78f',det:'#c9a072',listras:1,capacete:1},e.ax+22,e.ay+12,.8,tempo*3);
       if(Math.random()<.05) ftxt(e.ax+30,e.ay-40,'toc!',''); break; }
     case 'decor': desenharSprite(c,sprDecor(e.id,n),e.ax,e.ay); break;
+    case 'natal': { const sp=a3('natal_arv',[-60,-160,120,186]); if(sp) desenharSprite(c,sp,e.ax,e.ay,.92,.92); for(let i=0;i<9;i++){ const k=.5+.5*Math.sin(tempo*3+i*1.7); if(k>.55){ const h=20+i*12, w=(1-h/150)*34; c.globalAlpha=(k-.5)*1.7; c.fillStyle='#fff6c8'; const px=e.ax+Math.sin(i*2.4)*w, py=e.ay-h; c.beginPath(); c.moveTo(px,py-4); c.lineTo(px+1.2,py-1.2); c.lineTo(px+4,py); c.lineTo(px+1.2,py+1.2); c.lineTo(px,py+4); c.lineTo(px-1.2,py+1.2); c.lineTo(px-4,py); c.lineTo(px-1.2,py-1.2); c.fill(); c.globalAlpha=1; } } break; }
     case 'mural': desenharSprite(c,sprMural(),e.ax,e.ay); break;
   }
 }
@@ -1122,15 +1204,57 @@ function desenharExtras(c,e){
     c.strokeStyle='rgba(255,255,255,.8)'; c.lineWidth=1.6; const o=Math.sin(tempo*1.5)*4;
     c.beginPath(); c.moveTo(e.x-70+o,e.y+14); c.quadraticCurveTo(e.x-64+o,e.y+11,e.x-58+o,e.y+14); c.stroke();
   }
-  if(e.id==='cinema'){ const f=faseDe(estLvl('cinema')); c.save(); c.beginPath(); c.rect(e.x-46,e.y-96,92,46); c.clip();
-    const k=Math.floor(tempo*1.2)%4, cores=[['#ff6fa8','#6fd6ff'],['#ffd36b','#ff6fa8'],['#6fd6ff','#b9dc4c'],['#f2a7b8','#ffd36b']][k];
-    c.globalAlpha=.85; c.fillStyle=cores[0]; c.fillRect(e.x-46+((tempo*20)%40),e.y-90,22,30); c.fillStyle=cores[1]; c.fillRect(e.x-10,e.y-84+Math.sin(tempo*2)*4,30,24);
-    c.fillStyle='#fff'; c.globalAlpha=.25+Math.random()*.1; c.fillRect(e.x-46,e.y-96,92,46); c.restore(); c.globalAlpha=1; }
+  if(e.id==='cinema'){ // filminho no telão: os dois olhando a lua, correndo na chuva e a valsa
+    const x=e.x-45, y=e.y-81, w=90, h=42; c.save(); c.beginPath(); c.rect(x,y,w,h); c.clip();
+    const q=Math.floor(tempo/6)%3, k=(tempo%6)/6, g=c.createLinearGradient(0,y,0,y+h);
+    [['#3e3068','#f296a8'],['#1f3b57','#4d7f9a'],['#6b3150','#f2b56b']][q].forEach((cor,i)=>g.addColorStop(i,cor)); c.fillStyle=g; c.fillRect(x,y,w,h);
+    if(q===0){ c.fillStyle='#ffeec4'; c.beginPath(); c.arc(e.x,y+15,11,0,6.283); c.fill(); c.fillStyle='#3a2a54'; c.beginPath(); c.ellipse(e.x,y+h+8,60,18,0,0,6.283); c.fill(); }
+    if(q===1){ c.fillStyle='#ff6fa8'; c.fillRect(x+8,y+6,16,5); c.fillStyle='#6fd6ff'; c.fillRect(x+62,y+10,5,16); c.fillStyle='#22303f'; c.fillRect(x,y+h-7,w,7); }
+    if(q===2){ c.fillStyle='rgba(255,236,170,.35)'; [18,45,72].forEach(d=>{ c.beginPath(); c.arc(x+d,y+6,7,0,6.283); c.fill(); }); c.fillStyle='#8a3f58'; c.fillRect(x,y+h-7,w,7); }
+    const dx=q===1?-30+k*60:0, an=q===1?'anda':q===2?'pula':'senta', gi=q===2?Math.cos(tempo*2)*10:9;
+    A3.gato(c,'g',A3.quadro(an,tempo),e.x-gi+dx,y+h-3,{esc:.5,dir:q===2&&gi<0?-1:1}); A3.gato(c,'n',A3.quadro(an,tempo+.3),e.x+gi+dx+(q===1?10:0),y+h-3,{esc:.5,dir:q===1?1:gi<0?1:-1});
+    if(q===1){ c.strokeStyle='rgba(220,235,255,.6)'; c.lineWidth=.8; c.beginPath(); for(let i=0;i<14;i++){ const rx=x+((i*23+tempo*30)%w), ry=y+((i*17+tempo*90)%h); c.moveTo(rx,ry); c.lineTo(rx-1.4,ry+5); } c.stroke(); }
+    c.fillStyle='#fff'; c.globalAlpha=.04+Math.random()*.05; c.fillRect(x,y,w,h); c.restore(); c.globalAlpha=1; }
   if(e.id==='observatorio'&&NOITE>.3){ c.globalAlpha=.25+.2*Math.sin(tempo*2); c.fillStyle='#fff6c8'; c.beginPath(); c.moveTo(e.x+6,e.y-90); c.lineTo(e.x+90,e.y-210); c.lineTo(e.x+120,e.y-190); c.closePath(); c.fill(); c.globalAlpha=1; }
   if(e.id==='casinha'){ const k=((tempo*.3)%1); c.globalAlpha=k<.2?k*5:1-k; c.fillStyle='#e3798a'; const hx=e.x+20+k*14, hy=e.y-120-k*30; c.beginPath(); c.moveTo(hx,hy+3); c.bezierCurveTo(hx-6,hy-2,hx-3,hy-7,hx,hy-3); c.bezierCurveTo(hx+3,hy-7,hx+6,hy-2,hx,hy+3); c.fill(); c.globalAlpha=1; }
   if(e.id==='violao'){ for(let i=0;i<2;i++){ const k=((tempo*.4+i*.5)%1); c.globalAlpha=k<.2?k*5:1-k; c.fillStyle=INK; const nx=e.x-26+i*50+k*10, ny=e.y-60-k*30; c.beginPath(); c.arc(nx,ny,2.4,0,6.283); c.fill(); c.fillRect(nx+1.4,ny-9,1.4,9); c.fillRect(nx+1.4,ny-9,5,1.6); } c.globalAlpha=1; }
 }
+/* gatinho novo: escolhe a animação pelo que ele está fazendo */
 function desenharGato(c,g){
+  const o=g.o, id=A3.idDe(o); if(!id||A3.img('g_'+id).erro){ desenharGatoV(c,g); return; }
+  const andando=!!g.alvo, trab=g.estado==='work'&&!andando&&!g.papo, an=g.anim, esc=(o.escala||(o.visit?.86:o.heroi?1:.94));
+  const op={esc,dir:g.dir,gorro:NATAL};
+  let ok=false, y=g.y;
+  if(trab&&g.pulo<=0&&g.alegria<.8){ op.trab=1; op.dir=1; ok=A3.trabalho(c,id,g.fase,g.x,y,op); op.trab=0;
+    if(ok&&o.acao==='dormir'){ const k=(g.fase*.5)%1; c.globalAlpha=1-k; c.fillStyle=INK; c.font='700 11px Fredoka, sans-serif'; c.textAlign='center'; c.fillText('z',g.x-14+k*10,g.y-40-k*18); c.fillText('z',g.x-8+k*12,g.y-48-k*22); c.globalAlpha=1; }
+    if(ok&&o.acao==='mexer'&&Math.random()<.05) fumacas.push({x:g.x-2,y:g.y-14,r:3,vida:2,t:0,vx:Math.random()-.5});
+    if(ok&&o.acao==='banho'&&Math.random()<.05) fumacas.push({x:g.x+(Math.random()-.5)*26,y:g.y-26,r:3,vida:2,t:0,vx:Math.random()-.5});
+  }
+  if(!ok){
+    let q, rot=0, sx=1, sy=1;
+    if(g.pulo>0){ const k=1-g.pulo; q=27+Math.min(4,Math.floor(k*5)); y-=Math.sin(k*Math.PI)*16; }
+    else if(andando){ const v=(g.vel||o.vel||24)*(g.corre?2.4:1); q=A3.quadro('anda',g.fase,v/27/1.125); }
+    else if(an&&an.tipo==='lamber') q=A3.quadro('lambe',an.t);
+    else if(an&&an.tipo==='espreguicar') q=22+Math.min(4,Math.floor(an.t/an.d*5));
+    else if(an&&an.tipo==='dormir'){ q=A3.quadro('dorme',an.t); const k=(g.fase*.5)%1; c.globalAlpha=1-k; c.fillStyle=INK; c.font='700 10px Fredoka, sans-serif'; c.textAlign='center'; c.fillText('z',g.x-12*g.dir+k*8,g.y-28-k*16); c.globalAlpha=1; }
+    else if(an&&an.tipo==='rolar'){ q=27; rot=an.t/an.d*6.283*g.dir; y-=14+Math.sin(an.t/an.d*Math.PI)*8; }
+    else if(an&&an.tipo==='aceno') q=A3.quadro('pula',an.t,.5);
+    else if(g.alegria>.2) q=A3.quadro('pula',g.fase,.7);
+    else if(g.blink<0||(an&&an.tipo==='bocejo')) q=A3.quadro('fecha',g.fase);
+    else q=A3.quadro('senta',g.fase);
+    if(an&&an.tipo==='olhar'&&an.t/an.d>.5&&!an.virou){ an.virou=1; g.dir*=-1; }
+    if(g.papo&&Math.floor(g.papo.t/1.1)%2===g.papo.vez){ y-=Math.abs(Math.sin(g.papo.t*9))*1.6; rot=Math.sin(g.papo.t*3)*.04; }
+    if(g.squash>0){ sy=1-.12*g.squash; sx=1+.1*g.squash; }
+    if(rot&&an&&an.tipo==='rolar'){ op.rot=rot; }
+    else op.rot=rot;
+    op.sx=sx; op.sy=sy; ok=A3.gato(c,id,q,g.x,y,op); if(!ok) return;
+  }
+  if(g.emo){ const e=g.emo; desenharEmo(c,g.x+g.dir*8,g.y-64-(1-Math.min(1,e.t))*4,e.tipo,Math.min(1,e.t*3)); }
+  if(o.parceiro && parceiroOnline()){ c.fillStyle='#86a86b'; c.beginPath(); c.arc(g.x+16,g.y-54,4,0,6.283); c.fill(); c.strokeStyle='#fbf7ef'; c.lineWidth=1.6; c.stroke(); }
+  if(o.visit){ const yy=g.y-64+Math.sin(tempo*4)*3; c.fillStyle='#fbf7ef'; c.strokeStyle=INK; c.lineWidth=2; c.beginPath(); c.arc(g.x,yy,13,0,6.283); c.fill(); c.stroke(); c.fillStyle='#86afcf'; c.fillRect(g.x-7,yy-3,14,10); c.strokeRect(g.x-7,yy-3,14,10); c.fillStyle='#e3798a'; c.fillRect(g.x-1.5,yy-3,3,10); }
+}
+
+function desenharGatoV(c,g){
   const o=g.o;
   // gatinho dormindo na rede
   if(g.estado==='work' && o.acao==='dormir' && !g.alvo && sprDeitado(o)){
@@ -1254,10 +1378,12 @@ function animarFoco(x,y,s){
   requestAnimationFrame(step);
 }
 function ligarPanZoom(){
-  const v=$('vl-view'); const pts=new Map(); let moved=0, pinch=null, last=null, downPos=null;
+  const v=$('vl-view'); const pts=new Map(); let moved=0, folga=16, pinch=null, last=null, downPos=null;
   v.addEventListener('pointerdown',e=>{
-    v.setPointerCapture(e.pointerId); pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
-    if(pts.size===1){ moved=0; last={x:e.clientX,y:e.clientY}; downPos={x:e.clientX,y:e.clientY}; }
+    if(e.isPrimary) pts.clear(); // dedo "fantasma" que o Android esqueceu de soltar
+    try{ v.setPointerCapture(e.pointerId); }catch(_){}
+    pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(pts.size===1){ moved=0; folga=e.pointerType==='mouse'?6:16; last={x:e.clientX,y:e.clientY}; downPos={x:e.clientX,y:e.clientY}; }
     if(pts.size===2){ const [a,b]=[...pts.values()]; pinch={d:Math.hypot(a.x-b.x,a.y-b.y),s:view.s}; }
     esconderDica();
   });
@@ -1265,16 +1391,18 @@ function ligarPanZoom(){
     if(!pts.has(e.pointerId)) return;
     pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
     if(pts.size===2&&pinch){ const [a,b]=[...pts.values()], d=Math.hypot(a.x-b.x,a.y-b.y); zoomEm((a.x+b.x)/2,(a.y+b.y)/2,pinch.s*d/pinch.d); moved=99; return; }
-    if(pts.size===1&&last){ const dx=e.clientX-last.x, dy=e.clientY-last.y; moved+=Math.abs(dx)+Math.abs(dy); if(moved>12){ v.classList.add('drag'); view.tx+=dx; view.ty+=dy; aplicarView(); } last={x:e.clientX,y:e.clientY}; }
+    if(pts.size===1&&last){ const dx=e.clientX-last.x, dy=e.clientY-last.y; if(downPos) moved=Math.max(moved,Math.hypot(e.clientX-downPos.x,e.clientY-downPos.y)); if(moved>folga){ v.classList.add('drag'); view.tx+=dx; view.ty+=dy; aplicarView(); } last={x:e.clientX,y:e.clientY}; }
   });
   const up=e=>{
     if(!pts.has(e.pointerId)) return;
     pts.delete(e.pointerId); if(pts.size<2) pinch=null;
-    if(pts.size===0){ v.classList.remove('drag'); if(moved<=12&&downPos) tocar(downPos.x,downPos.y); downPos=null; last=null; }
+    if(pts.size===0){ v.classList.remove('drag'); if(moved<=folga&&downPos) tocar(downPos.x,downPos.y); downPos=null; last=null; }
     else { const p=[...pts.values()][0]; last={x:p.x,y:p.y}; }
   };
   v.addEventListener('pointerup',up);
-  v.addEventListener('pointercancel',e=>{ pts.delete(e.pointerId); pinch=null; v.classList.remove('drag'); });
+  // Android: depois do toque o Chrome ainda manda um "clique", que caía no fundo do painel recém-aberto e fechava ele na hora
+  v.addEventListener('touchend',e=>{ if(e.cancelable) e.preventDefault(); },{passive:false});
+  v.addEventListener('pointercancel',e=>{ pts.delete(e.pointerId); pinch=null; if(!pts.size){ downPos=null; last=null; } v.classList.remove('drag'); });
   v.addEventListener('wheel',e=>{ e.preventDefault(); zoomEm(e.clientX,e.clientY,view.s*Math.exp(-e.deltaY*.0015)); },{passive:false});
 }
 function zoomEm(cx,cy,ns){
@@ -1309,6 +1437,7 @@ function acao(e){
   else if(tipo==='castelo') sheetCastelo();
   else if(tipo==='rainha') vlPainel('rainha');
   else if(tipo==='mural') sheetMural();
+  else if(tipo==='natal') sheetNatal();
   else if(tipo==='praca') toast('a fogueira da praça ainda está apagada... abram mais construções');
 }
 function carinhoGato(g){
@@ -1340,7 +1469,7 @@ window.abrirCozy=function(){
   vila.lastTs=Date.now();
   NOITE=noite(); atualizarClima();
   if(CLIMA.tipo==='chuva') vila.stats.chuva++; if(NOITE>.5) vila.stats.noite++; if(FESTA) vila.stats.festa++;
-  R=0; montarMundo(); atualizarHud();
+  R=0; montarMundo(); R=Ralvo*.9; atualizarArvores(); trees.forEach(t=>{ t.a=t.h?0:1; }); atualizarHud();
   focar(CX,CY-30,zoomInicial());
   if(FESTA) setTimeout(()=>{ toast(`${FESTA.nome} a vila está em festa: produção ×2`); burstHearts(innerWidth/2,innerHeight/3,20); },1200);
   atualizarPasso(true);
@@ -1396,7 +1525,7 @@ function loop(ts){
   if(++conqN%120===0&&!visitando) checarConquistas();
   if(hudN%20===0) atualizarPasso();
   // partículas
-  if(Math.random()<dt*1.6) ents.forEach(e=>{ if(e.tipo!=='bld') return; const d=estDef(e.id); d.fumaca.forEach(([fx,fy])=>{ if(Math.random()<.5) fumacas.push({x:e.x+fx*[.82,1,1.1][faseDe(estLvl(e.id))],y:e.y+fy,r:3,vida:2.6,t:0,vx:.4}); }); });
+  if(Math.random()<dt*1.6) ents.forEach(e=>{ if(e.tipo!=='bld') return; const d=estDef(e.id); ((window.ARTE_CABECAS&&ARTE_CABECAS.fum[e.id]||[])[faseDe(estLvl(e.id))]||[]).forEach(([fx,fy])=>{ if(Math.random()<.5) fumacas.push({x:e.x+fx,y:e.y+fy-4,r:3,vida:2.6,t:0,vx:.4}); }); });
   for(let i=fumacas.length-1;i>=0;i--){ const f=fumacas[i]; f.t+=dt; f.y-=dt*(f.poeira?5:14); f.x+=f.vx*dt*8; f.r+=dt*3; if(f.t>=f.vida) fumacas.splice(i,1); }
   for(let i=flutuantes.length-1;i>=0;i--){ flutuantes[i].t+=dt; if(flutuantes[i].t>1.3) flutuantes.splice(i,1); }
   atualizarParticulas(dt);
@@ -1420,7 +1549,7 @@ function atualizarParticulas(dt){
   }
   // folhinhas caindo (camada HTML leve, poucas)
   const taxa=ESTACAO==='outono'?.7:ESTACAO==='inverno'?.5:.35;
-  if(!n && CLIMA.tipo!=='chuva' && Math.random()<dt*taxa){ const fx=$('vl-fx'); if(fx && fx.childElementCount<8){ const l=document.createElement('div'); l.className='vl-leaf'; l.style.left=(Math.random()*110)+'%'; l.style.animationDuration=(7+Math.random()*6)+'s';
+  if(!n && !NATAL && CLIMA.tipo!=='chuva' && Math.random()<dt*taxa){ const fx=$('vl-fx'); if(fx && fx.childElementCount<8){ const l=document.createElement('div'); l.className='vl-leaf'; l.style.left=(Math.random()*110)+'%'; l.style.animationDuration=(7+Math.random()*6)+'s';
     const cores={verao:['#b2cf8f','#9cc27c'],outono:['#e0a85a','#d98c4a','#c9b46a'],inverno:['#f2c94c','#e89ab8','#f2c94c'],primavera:['#f6c3cf','#f6c3cf','#b2cf8f']}[ESTACAO];
     const cor=cores[Math.floor(Math.random()*cores.length)];
     l.innerHTML=ESTACAO==='inverno'||ESTACAO==='primavera'?`<svg viewBox="0 0 20 20"><path d="M10 2 C14 6 14 10 10 18 C6 10 6 6 10 2 Z" fill="${cor}" stroke="${shade(cor,-.25)}" stroke-width="1.2"/></svg>`:`<svg viewBox="0 0 20 20"><path d="M2 18 C2 6 10 2 18 2 C18 10 14 18 2 18Z" fill="${cor}" stroke="${shade(cor,-.3)}" stroke-width="1.2"/></svg>`;
@@ -1445,10 +1574,12 @@ function atualizarHud(){
 
 let sheetAtual=null;
 function abrirSheet(html,tipo){
-  const s=$('vl-sheet'); s.innerHTML='<div class="vl-grab"></div>'+html; s.classList.add('on'); $('vl-sheet-bg').classList.add('on'); sheetAtual=tipo||null; s.scrollTop=0;
+  const s=$('vl-sheet'); s.innerHTML='<div class="vl-grab"></div>'+html; if(!s.classList.contains('on')) abriuEm=performance.now(); s.classList.add('on'); $('vl-sheet-bg').classList.add('on'); sheetAtual=tipo||null; s.scrollTop=0;
   const v=s.querySelector('video'); if(v) v.play().catch(()=>{});
   atualizarBotoesSheet();
 }
+let abriuEm=0;
+window.vlFundo=function(){ if(performance.now()-abriuEm>350) fecharSheet(); };
 function fecharSheet(){ const s=$('vl-sheet'); if(!s) return; s.classList.remove('on'); $('vl-sheet-bg').classList.remove('on'); const v=s.querySelector('video'); if(v) v.pause(); sheetAtual=null; }
 window.vlFecharSheet=fecharSheet;
 function modal(html){ $('vl-modal-box').innerHTML=html; $('vl-modal').classList.add('on'); }
@@ -1460,6 +1591,7 @@ const COM_VIDEO=['sopa','padaria','horta','lenha','pesca','fogueira','violao','s
 function midia(id,anim){
   if(COM_VIDEO.includes(id)) return anim?`<video src="gatos/${id}.mp4" poster="gatos/${id}.webp" muted loop playsinline autoplay></video>`:`<img src="gatos/${id}.webp" alt="" style="filter:saturate(.85)">`;
   const e=estDef(id), f=faseDe(Math.max(1,estLvl(id))), b=boxDe(id);
+  if(!A3.img('t_'+id).erro) return `<div class="cena3 c-${id}">${A3.fig('b_'+id+f,'')}<span class="t3" style="background-image:url(arte/h_${id}.webp?v=${A3.V}),url(arte/t_${id}.webp?v=${A3.V})"></span></div>`;
   return `<svg viewBox="${b[0]-10} ${b[1]} ${b[2]+20} ${b[3]+6}" style="width:100%;height:100%;background:radial-gradient(ellipse at 50% 85%,#dfeac4 0,#f5efe3 70%)">${CONSTRUCAO[id](f,false)}<g transform="translate(${e.work.dx},${e.work.dy})">${gatoSVG(e.gato,1)}</g></svg>`;
 }
 /* --- estação --- */
@@ -1470,6 +1602,7 @@ function abrirEstacaoSheet(id){
   abrirSheet(`
     <div class="vl-video">${midia(id,true)}<span class="tag"><span class="vl-ic">${PROD[id]}</span>${e.gato.nome} trabalhando</span></div>
     <h2>${e.nome}</h2><div class="vl-sub">${e.gato.nome}, ${e.pers} · construção ${FASES[fase]} · nível <b id="vl-s-lvl">${l}</b>${marcoMult(l)>1?` · produção +${Math.round((marcoMult(l)-1)*100)}%`:''}${bonusEst(id)>1?` · <b style="color:var(--rose-dark)">bônus agora ×${String(+bonusEst(id).toFixed(2)).replace('.',',')}</b>`:''}</div>
+    ${extraSite(id)}
     <div class="vl-row"><div class="vl-stat"><b>${ic('coin')}<span id="vl-s-val">${fmt(estValor(id))}</span></b>por item</div><div class="vl-stat"><b>${estCiclo(id).toFixed(1).replace('.',',')}s</b>por item</div><div class="vl-stat"><b>${l}/${nivelMax()}</b>${l>=nivelMax()?'teto do castelo':pm?`nível ${pm}: +50%`:'nível'}</div></div>
     <div class="vl-bar"><i id="vl-sheet-bar" data-id="${id}"></i></div>
     ${e.extra?`<p class="vl-small" style="margin-top:0">${e.extra}</p>`:''}
@@ -1481,8 +1614,11 @@ window.vlBuyX=function(x,id){ buyMode=x==='max'?'max':Number(x); abrirEstacaoShe
 function atualizarBotoesSheet(){
   const b=$('vl-up');
   if(b){ const c=custoUpN(b.dataset.up,buyMode);
-    if(c.teto){ b.innerHTML=vila.castelo<CASTELO.length?`nível máximo · restaure o castelo pra passar de ${nivelMax()}`:'nível máximo'; b.classList.add('no'); }
-    else { b.innerHTML=`melhorar ${c.n>1?'+'+c.n+' ':''}· ${ic('coin')} ${fmt(c.custo)}`; b.classList.toggle('no',vila.moedas<c.custo); } }
+    // só troca o conteúdo quando muda: recriar o botão com o dedo em cima fazia o Android perder o toque
+    const txt=c.teto?(vila.castelo<CASTELO.length?`nível máximo · restaure o castelo pra passar de ${nivelMax()}`:`nível máximo · construa uma ala nova no castelo`):`melhorar ${c.n>1?'+'+c.n+' ':''}· ${ic('coin')} ${fmt(c.custo)}`;
+    if(b._t!==txt){ b.innerHTML=txt; b._t=txt; }
+    if(c.teto) b.classList.add('no');
+    else { b.classList.toggle('no',vila.moedas<c.custo); } }
   document.querySelectorAll('#vl-sheet [data-cost]').forEach(x=>x.classList.toggle('no',vila.moedas<Number(x.dataset.cost)));
   document.querySelectorAll('#vl-sheet [data-hcost]').forEach(x=>x.classList.toggle('no',vila.coracoes<Number(x.dataset.hcost)));
 }
@@ -1500,6 +1636,18 @@ window.vlMelhorar=function(id){
   const vm=VILA_MARCOS.find(x=>nA<x.n&&vilaNivel()>=x.n); if(vm) setTimeout(()=>toast(vm.txt),1200);
   ftxt(e.x,e.y-110,'nível '+depois,'');
   abrirEstacaoSheet(id); atualizarHud();
+};
+/* o ateliê mostra o álbum de vocês e o correio manda recado de verdade (os mesmos do site) */
+function extraSite(id){
+  if(id==='arte'){ const f=((typeof DB!=='undefined'&&DB.album)||[]).filter(x=>safeUrl(x.url)).slice(-6).reverse();
+    return f.length?`<div class="vl-galeria">${f.map(x=>`<figure><img src="${safeUrl(x.url)}" alt="" loading="lazy">${x.label?`<figcaption>${esc(x.label)}</figcaption>`:''}</figure>`).join('')}</div>`:'<p class="vl-small">quando vocês colocarem fotos no álbum do site, elas aparecem penduradas aqui</p>'; }
+  if(id==='carta') return `<div class="vl-item" style="align-items:stretch;flex-direction:column"><textarea id="vl-recado" class="vl-txt" maxlength="600" placeholder="um recado pra aparecer no site..."></textarea><button class="vl-btn rose" onclick="vlRecado()">deixar no mural de recados</button></div>`;
+  return '';
+}
+window.vlRecado=async function(){
+  const t=($('vl-recado').value||'').trim(); if(!t){ toast('escreve alguma coisinha antes'); return; }
+  const q=$('recadoQuem'), x=$('recadoTexto'); if(!q||!x||typeof enviarRecado!=='function') return;
+  if(!q.value.trim()) q.value=HEROIS[perfil].real; x.value=t; await enviarRecado(); if(!x.value) $('vl-recado').value='';
 };
 /* --- construir nova estação --- */
 function sheetConstruir(id){
@@ -1527,7 +1675,7 @@ function concluirObra(id){
     montarMundo(); Som.fanfarra();
     const c=CASTELO[vila.castelo-1];
     burstHearts(innerWidth/2,innerHeight/2,26);
-    modal(`<svg viewBox="-150 -222 300 290" style="width:220px;height:190px">${casteloSVG(vila.castelo,false,true)}</svg><h2>${c.nome} restaurado!</h2><p class="vl-small" style="font-size:14px">a Rainha Mimosa mandou uma carta</p><button class="vl-btn rose" onclick="fecharModal();abrirCartaRainha(${vila.castelo-1})">ler carta</button>`);
+    modal(`${A3.fig('cas'+vila.castelo,'width:250px')}<h2>${c.nome} restaurado!</h2><p class="vl-small" style="font-size:14px">a Rainha Mimosa mandou uma carta</p><button class="vl-btn rose" onclick="fecharModal();abrirCartaRainha(${vila.castelo-1})">ler carta</button>`);
     atualizarPasso(true);
     return;
   }
@@ -1569,7 +1717,7 @@ window.vlAtiv=function(id){
   if(ativFeita(id)){ toast('já fez hoje! volta amanhã'); return; }
   vila.castAtiv=vila.castAtiv||{}; vila.castAtiv[id]=hojeStr(); vila.stats.castelo=(vila.stats.castelo||0)+1; csDirty=true;
   if(id==='cha'){ const i=(vila.castAtiv.chaN||0)%LORE.length; vila.castAtiv.chaN=i+1; vila.coracoes+=1;
-    modal(`<svg viewBox="-30 -62 60 68" style="width:96px;height:110px">${gatoSVG({cor:'#fffdf8',det:'#efe2d4',coroa:leu('rainha')?0:1,antenas:leu('rainha')?1:0,capa:1},1)}</svg><h2>chá com a Rainha</h2><div class="vl-letter"><p>${esc(LORE[i])}</p><div class="sig">— Mimosa</div></div><p class="vl-small">${ic('heart')} +1 coração · história ${i+1} de ${LORE.length}</p><button class="vl-btn" onclick="fecharModal()">obrigado, Rainha</button>`); }
+    modal(`${A3.html({cor:'#fffdf8',det:'#efe2d4',coroa:leu('rainha')?0:1,antenas:leu('rainha')?1:0,capa:1},130)}<h2>chá com a Rainha</h2><div class="vl-letter"><p>${esc(LORE[i])}</p><div class="sig">— Mimosa</div></div><p class="vl-small">${ic('heart')} +1 coração · história ${i+1} de ${LORE.length}</p><button class="vl-btn" onclick="fecharModal()">obrigado, Rainha</button>`); }
   else if(id==='jardim'){ vila.coracoes+=3; burstHearts(innerWidth/2,innerHeight/2,16); toast('um buquê do jardim da Rainha: +3 corações'); Som.chime(); sheetCastelo(); }
   else if(id==='torre'){ const v=Math.round(Math.max(40,vilaRate()*240)); vila.moedas+=v; vila.stats.ganhos+=v; toast(`lá de cima deu pra ver um saquinho de moedas: +${fmt(v)}`); Som.chime(); if(!visitante) spawnVisitante(); sheetCastelo(); }
   escrever(); csDirty=false; atualizarHud(); atualizarDots();
@@ -1583,13 +1731,17 @@ function sheetCastelo(){
     const ok=nAbertas()>=prox.req;
     botao=ok?`<button class="vl-btn rose" data-cost="${prox.custo}" onclick="vlRestaurar()">restaurar ${prox.nome} · ${ic('coin')} ${fmt(prox.custo)}</button>`
       :`<button class="vl-btn" disabled>abra ${prox.req-nAbertas()} construção(ões) a mais</button>`;
-  } else botao='<button class="vl-btn honey" onclick="vlPainel(\'rainha\',\'rainha\')">castelo completo · ler cartas</button>';
+  } else botao=`<div class="vl-item" style="border-color:var(--honey)"><div class="ic">${ICON.crown}</div><div class="tx"><b>ala nova do castelo · nº ${(vila.ala||0)+1}</b><small>+10 no teto de nível de tudo e +5% de produção, pra sempre</small></div><button class="bt honey" data-cost="${custoAla()}" onclick="vlAla()">${ic('coin')} ${fmt(custoAla())}</button></div>`;
   const ativ=`<div class="vl-ativ">${ATIV.map(a=>{ const ok=a.req(), feito=!a.jogo&&ativFeita(a.id);
     return `<button class="${ok?(feito?'':'pronto'):'lock'}" onclick="vlAtiv('${a.id}')"><span class="vl-ic">${a.ic==='crown'?ICON.crown:a.ic==='sparkle'?ICON.sparkle:PROD[a.ic]||ICON.sparkle}</span>${a.nome}<small>${!ok?a.trava:feito?'feito hoje':a.desc}</small></button>`; }).join('')}</div>`;
-  abrirSheet(`<svg viewBox="-150 -222 300 292" style="width:100%;max-height:240px;display:block">${casteloSVG(st,NOITE>.5,true)}</svg>
-    <h2>castelo da Rainha Mimosa</h2><div class="vl-sub">${st===0?'em ruínas, coberto de névoa':st<5?`${st} de 5 partes restauradas · +${st*5}% em tudo · nível máximo ${nivelMax()}`:'todo aceso! +25% em tudo · nível máximo 35'}</div>
+  abrirSheet(`<div class="castelo3">${A3.fig('cas'+st,'height:250px')}</div>
+    <h2>castelo da Rainha Mimosa</h2><div class="vl-sub">${st===0?'em ruínas, coberto de névoa':st<5?`${st} de 5 partes restauradas · +${st*5}% em tudo · nível máximo ${nivelMax()}`:`todo aceso! +25% em tudo · ${vila.ala||0} ala${vila.ala===1?'':'s'} nova${vila.ala===1?'':'s'} · nível máximo ${nivelMax()}`}</div>
     ${botao}${ativ}<div style="height:4px"></div>${lista}`,'castelo');
 }
+window.vlAla=function(){
+  if(vila.castelo<CASTELO.length||visitando) return; const c=custoAla(); if(vila.moedas<c){ toast('faltam moedinhas'); return; }
+  vila.moedas-=c; vila.ala=(vila.ala||0)+1; csDirty=true; escrever(); csDirty=false; Som.fanfarra(); burstHearts(innerWidth/2,innerHeight/2,20); toast(`ala ${vila.ala} pronta! agora tudo vai até o nível ${nivelMax()}`); atualizarHud(); atualizarPasso(true); sheetCastelo();
+};
 window.vlRestaurar=function(){
   const p=CASTELO[vila.castelo]; if(!p||obras.castelo) return;
   if(nAbertas()<p.req){ toast('abram mais estações primeiro'); return; }
@@ -1910,17 +2062,201 @@ tem filme toda sexta, briga pelo cobertor, "mozi, cadê minha boina?" e "meu bem
 
 eu não quero mais fugir pra lugar nenhum. todo lugar que eu quero ir, eu quero ir com você.
 
-e de cada viagem a gente volta pra cá. pra casa. pra gente.`}}
+e de cada viagem a gente volta pra cá. pra casa. pra gente.`}},
+ /* ==================== PARTE 2: depois da casa ==================== */
+ {id:'convite', t:'parte 2 · 1. a ala vazia', premio:15, meta:{ala:1}, parte:2, txt:{
+  g:`a Rainha chamou a gente pra ver a ala nova do castelo. era um corredor enorme, com cinco portas e nenhuma placa.
+
+"o que vai ter aqui?", eu perguntei.
+
+"não sei", ela disse. "por isso chamei vocês. eu passei a vida guardando coisas. vocês dois passam a vida começando."
+
+a Natalix já estava medindo a parede com o rabo.
+
+achei que a nossa história tinha terminado quando a casa ficou pronta. mas casa pronta é só o lugar de onde a gente sai de manhã.`,
+  n:`cinco portas vazias. eu fiquei com aquela coceirinha de querer arrumar tudo de uma vez.
+
+o Gabrix queria uma sala só de cochilo. eu queria uma lista. a Rainha queria chá.
+
+no fim a gente combinou: uma porta de cada vez, um negócio de cada vez, e quem reclamar do cabelo do outro perde a vez.
+
+ele perdeu a vez em quatro minutos.`}},
+ {id:'calor', t:'parte 2 · 2. o dia mais quente do ano', premio:12, meta:{est:'sorvete'}, mini:'sorvete', parte:2, txt:{
+  g:`fez tanto calor que a fogueira do Carvão pediu folga.
+
+a Casquinha abriu a sorveteria e a fila deu a volta no lago. eu pedi maracujá. a Natalix pediu morango, provou o meu, e pediu maracujá também.
+
+"então agora a gente tem dois iguais", eu falei.
+
+"não. agora eu tenho dois", ela respondeu, com as duas casquinhas na pata.
+
+eu fiquei com o guardanapo.`,
+  n:`eu nunca peço o sabor certo de primeira. é um dom.
+
+o Gabrix sabe disso, então ele sempre pede o que eu vou querer roubar. descobri hoje. perguntei há quanto tempo ele faz isso.
+
+"desde a cafeteria", ele disse, como se não fosse nada.
+
+desde a cafeteria!
+
+dividi o meu com ele. a última mordida, inclusive. ele sabe o que isso significa.`}},
+ {id:'semente', t:'parte 2 · 3. a semente que não nascia', premio:12, meta:{est:'flor'}, parte:2, txt:{
+  g:`a Violeta me deu uma semente sem nome. "planta e espera", ela disse.
+
+eu plantei. esperei um dia. cavei pra ver se tava tudo bem. plantei de novo. esperei meio dia. cavei.
+
+"você tá desenterrando a coitada", a Natalix falou.
+
+ela sentou do lado do vaso comigo e proibiu minhas patas de encostarem na terra. ficamos uma semana assim, conversando com um vaso vazio.
+
+nasceu uma florzinha verde. da cor da gente.`,
+  n:`o Gabrix não sabe esperar. ele acha que, se não está vendo, é porque deu errado.
+
+eu também sou assim, só que por dentro. eu não cavo o vaso. eu fico acordada pensando no vaso.
+
+então a gente fez um trato: ele não cava, eu durmo. e de manhã a gente olha junto.
+
+teve dia que não tinha nada. a gente olhou junto do mesmo jeito.`}},
+ {id:'cartas', t:'parte 2 · 4. dezessete cartas', premio:14, meta:{est:'carta'}, mini:'memoria', parte:2, txt:{
+  g:`o Selo reabriu o correio e achou um saco perdido atrás do balcão. dentro tinha um envelope com a minha letra torta.
+
+era de antes da feira. eu tinha escrito "pra quem assina com uma boina" e nunca soube se tinha chegado.
+
+não chegou.
+
+entreguei hoje, com muito atraso e muita vergonha. ela leu em voz alta na frente da vila inteira. dizia só: "sua piada também foi boa. aparece de novo?"
+
+ela apareceu. nem precisou da carta.`,
+  n:`lembra das minhas dezessete cartas? o Selo organizou todas num álbum. com data, selo e um laço.
+
+a que diz "volta logo, besta" ficou na capa.
+
+hoje eu escrevi a de número dezoito. é curtinha. deixei embaixo do travesseiro dele, porque o correio é ótimo, mas tem coisa que eu prefiro entregar com a pata.`}},
+ {id:'retrato', t:'parte 2 · 5. o retrato torto', premio:12, meta:{est:'arte'}, parte:2, txt:{
+  g:`a Aquarela quis pintar um retrato nosso. "fiquem parados", ela pediu.
+
+a gente durou onze segundos.
+
+no quadro eu saí de olho fechado, a Natalix saiu rindo de alguma coisa que eu falei, e tem uma mancha no canto que é o Dengo passando correndo.
+
+a Aquarela pediu desculpa e se ofereceu pra refazer.
+
+"nem pensar", a gente disse junto. está pendurado em cima da lareira. torto também, porque fui eu que preguei.`,
+  n:`eu tinha arrumado o cabelo uma hora inteira pra esse retrato.
+
+no segundo onze o Gabrix cochichou "a sua antena tá com sono" e acabou.
+
+quando eu vi o quadro, pensei em quantas fotos bonitas a gente faz com cara de foto. nessa não. nessa eu estou com a cara que eu faço quando estou feliz e ninguém avisou.
+
+eu não sabia que eu tinha essa cara. ele disse que sabia.`}},
+ {id:'cansaco', t:'parte 2 · 6. água quente', premio:14, meta:{est:'termas'}, parte:2, txt:{
+  g:`tinha dias que eu não parava. pedido, obra, pedido, obra. eu dizia "já vou" e não ia.
+
+a Natalix não brigou. ela pegou minha pata, me levou nas termas do Vapor e colocou uma toalha na minha cabeça.
+
+"dez minutos sem ser útil", ela falou. "você consegue?"
+
+no terceiro minuto eu quase levantei. no quinto eu contei que estava cansado. no oitavo eu dormi.
+
+ela ficou segurando meu óculos pra não molhar.`,
+  n:`eu conheço o "já vou" dele. tem o que quer dizer "já vou" e tem o que quer dizer "não sei parar".
+
+não adianta falar "descansa" pra quem está cansado. tem que ir junto.
+
+ele dormiu com a boca aberta. eu fiquei na água olhando o vapor subir, sem fazer nada também. acho que eu precisava disso mais do que ele.
+
+não conta. ele vai ficar se achando.`}},
+ {id:'queda2', t:'parte 2 · 7. outra luz verde', premio:18, meta:{ala:2,ped:35}, parte:2, txt:{
+  g:`de madrugada a Cometa bateu na nossa porta: "caiu mais um."
+
+era uma nave pequenininha, no mesmo lugar onde a minha caiu. dentro tinha um filhote de Veluma tremendo, com as antenas enroladas num pano.
+
+"eu sou normal", ele falou, antes de qualquer pergunta. "eu sou um gato normal."
+
+eu conhecia aquela frase. eu ensaiei aquela frase na frente do espelho.
+
+tirei o meu gorro velho do baú, mostrei pra ele e disse: "eu também tentei. coça muito, né?"
+
+ele riu. o nome dele é Bip.`,
+  n:`o Bip não deixou ninguém ver as antenas. comeu a sopa da Nuvem olhando pra porta, contando os passos até a saída.
+
+eu sentei do lado dele, no chão mesmo, e não falei nada por um tempão. depois desenrolei a minha boina e deixei as minhas antenas aparecerem.
+
+ele olhou, olhou, e perguntou bem baixinho: "e eles gostam de você assim?"
+
+olhei pro Gabrix, que estava tentando equilibrar uma colher no nariz pra fazer o menino rir.
+
+"gostam", eu disse. "principalmente assim."`}},
+ {id:'festival', t:'parte 2 · 8. o festival das três luas', premio:18, meta:{ped:50,juntoCap:'queda2'}, parte:2, txt:{
+  g:`o Bip contou que sentia falta das três luas de Veluma. aqui só tem uma.
+
+então a vila inteira fez as outras duas. o Toco cortou a madeira, a Aquarela pintou, a Lumi acendeu por dentro. penduramos uma no balão e uma na torre do castelo.
+
+às oito da noite tinha três luas no céu. a menor era verde.
+
+"em Veluma a gente faz um pedido pra ela", o Bip explicou.
+
+eu olhei em volta e não consegui pensar em nada pra pedir.`,
+  n:`o Bip tirou o pano das antenas sozinho, no meio da festa, e ninguém fez cena. a Paçoca só disse "tá torto, deixa eu arrumar" e ajeitou uma delas.
+
+eu chorei atrás da barraquinha. o Gabrix me achou, claro. ele sempre me acha.
+
+"pediu o quê pra lua?", ele perguntou.
+
+"não pedi nada", eu falei. "agradeci."`}},
+ {id:'pagina', t:'parte 2 · 9. a página em branco', premio:30, meta:{ala:3,mini:30,juntoCap:'festival'}, parte:2, diario:1, txt:{
+  g:`lembra do diário da Rainha, aquele com a última página em branco? ela me deu hoje.
+
+"achei que essa página era pra eu contar o fim de vocês", ela disse. "mas vocês não param de acontecer."
+
+sentei com a Natalix na varanda da casa da árvore. a gente tentou escrever. ela corrigiu minha letra. eu desenhei um óculos no canto. o Dengo e o Bip deixaram duas patinhas de tinta sem querer.
+
+no fim, a página ficou uma bagunça e não cabia mais nada.
+
+a gente virou a folha. tinha outra.`,
+  n:`a gente ficou com a caneta na mão um tempão, pensando numa frase bonita pra terminar.
+
+aí o Gabrix falou: "e se a gente não terminar?"
+
+então eu escrevi só a data de hoje. e embaixo: "fomos tomar sorvete. ele pediu o que eu queria. choveu na volta. foi um dia bom."
+
+é isso. é essa a história.
+
+amanhã eu escrevo a de amanhã.`}}
 ];
+/* capítulo especial de Natal (fora da ordem: aparece em dezembro) */
+const CAP_NATAL={t:'especial · o primeiro Natal',premio:15,txt:{
+  g:`em Veluma não tem Natal. quando a Nuvem me explicou, eu entendi assim: "é o dia em que todo mundo finge que não sabe o que tem dentro da caixa".
+
+passei a semana inteira procurando um presente pra Natalix. pensei em estrela, em nave, em castelo. aí perguntei pra ela, como quem não quer nada, o que ela mais queria.
+
+"acordar tarde, comer rabanada e você sem pressa", ela disse.
+
+embrulhei um relógio parado.
+
+ela abriu, olhou os ponteiros, olhou pra mim, e guardou no lugar mais bonito da casa.`,
+  n:`nevou na vila. a Rainha jurou que não foi ela. (foi ela.)
+
+eu fiz um cachecol pro Gabrix. ficou comprido demais, tão comprido que dava duas voltas nele e ainda sobrava.
+
+"acho que errei a conta", eu falei.
+
+ele enrolou a ponta que sobrava em mim e ficamos os dois amarrados, tentando andar até a árvore, caindo na neve a cada três passos.
+
+"não errou não", ele disse.`}};
 const capIdx=id=>HIST.findIndex(h=>h.id===id);
 /* joguinhos: cada um é liberado por um capítulo */
 const MINIS={
   fornada:{nome:'fornada da Paçoca',onde:'na barraquinha da feira',est:'padaria',cap:'fornada',ic:'padaria'},
   pesca:{nome:'pescaria do Laranjinha',onde:'na cabana do lago',est:'pesca',cap:'saudade',ic:'pesca'},
-  baile:{nome:'baile da Rainha',onde:'no castelo',cap:'baile',ic:'violao'}
+  baile:{nome:'baile da Rainha',onde:'no castelo',cap:'baile',ic:'violao'},
+  voo:{nome:'voo do balão',onde:'no balão dos viajantes',est:'balao',cap:'mundo',ic:'balao'},
+  sorvete:{nome:'torre de sorvete',onde:'na sorveteria',est:'sorvete',cap:'calor',ic:'sorvete'},
+  memoria:{nome:'cartas perdidas',onde:'no correio',est:'carta',cap:'cartas',ic:'carta'},
+  natal:{nome:'trenó de Natal',onde:'na árvore de Natal',cap:'queda',ic:'pomar',so:()=>NATAL}
 };
-const MINI_CHEIAS=5; // partidas por dia que valem a recompensa cheia
-const miniLiberado=id=>{ const m=MINIS[id]; return !!m && leu(m.cap) && (!m.est||estAberta(m.est)); };
+const MINI_CHEIAS=12; // partidas por dia que valem a recompensa cheia
+const miniLiberado=id=>{ const m=MINIS[id]; return !!m && (!m.so||m.so()) && leu(m.cap) && (!m.est||estAberta(m.est)); };
 function miniHoje(id){ const x=vila.mini[id]; return x&&x.dia===hojeStr()?x.n:0; }
 window.vlJogar=function(id){
   if(visitando){ toast('joguinho só na sua vila'); return; }
@@ -1945,6 +2281,7 @@ function resultadoMini(id,res){
   escrever(); csDirty=false; atualizarHud(); atualizarPasso(true); atualizarDots();
   const est=[0,1,2].map(i=>`<svg viewBox="0 0 24 24"><path d="M12 2 L14.9 8.6 L22 9.3 L16.6 14 L18.2 21 L12 17.3 L5.8 21 L7.4 14 L2 9.3 L9.1 8.6 Z" fill="${i<res.estrelas?'#f2c14e':'#e9dfcf'}" stroke="${INK}" stroke-width="1.4" stroke-linejoin="round"/></svg>`).join('');
   const frase=res.saiu?'saiu no meio, mas valeu!':res.estrelas>=3?'perfeito!':res.estrelas===2?'muito bem!':res.estrelas===1?'tá pegando o jeito!':'na próxima vai!';
+  if(id==='natal') vila.stats.treno=(vila.stats.treno||0)+1;
   modal(`<h2>${MINIS[id].nome}</h2><div class="vl-estrelas">${est}</div><p class="vl-small" style="font-size:15px;margin:0">${frase}${recorde?' <b>novo recorde!</b>':''}</p>
     <div class="big">${res.pontos} pontos</div>
     <p class="vl-small" style="font-size:14px">${ic('coin')} +${fmt(m)}${h?` · ${ic('heart')} +${h}`:''}${cheio?'':' (prêmio menor: já jogou bastante hoje)'}</p>
@@ -1959,6 +2296,12 @@ function blocoJogo(estId){
   const n=miniHoje(id);
   return `<div class="vl-jogo"><span class="vl-ic" style="width:36px;height:36px">${PROD[m.ic]||ICON.sparkle}</span><div class="tx"><b>${m.nome}</b><small>${n<MINI_CHEIAS?`${MINI_CHEIAS-n} partidas com prêmio cheio hoje`:'prêmio menor até amanhã'}${vila.mini[id]&&vila.mini[id].rec?` · recorde ${vila.mini[id].rec}`:''}</small></div><button class="vl-btn rose" onclick="vlJogar('${id}')">${ic('play')} jogar</button></div>`;
 }
+window.vlJogos=function(){
+  if(visitando){ toast('joguinho só na sua vila'); return; }
+  const l=Object.keys(MINIS).filter(k=>!MINIS[k].so||MINIS[k].so()).map(k=>{ const m=MINIS[k], ok=miniLiberado(k), n=miniHoje(k), rec=vila.mini[k]&&vila.mini[k].rec;
+    return `<div class="vl-item ${ok?'':'lock'}"><div class="ic">${k==='natal'?A3.fig('d_presentes','width:46px'):PROD[m.ic]||ICON.sparkle}</div><div class="tx"><b>${m.nome}</b><small>${ok?`${n<MINI_CHEIAS?`${MINI_CHEIAS-n} partidas com prêmio cheio hoje`:'prêmio menor até amanhã'}${rec?` · recorde ${rec}`:''}`:!leu(m.cap)?`libera no capítulo "${HIST[capIdx(m.cap)].t}"`:`construa: ${estDef(m.est).nome}`}</small></div>${ok?`<button class="bt" onclick="vlJogar('${k}')">jogar</button>`:'<span class="bt no">trancado</span>'}</div>`; }).join('');
+  abrirSheet(`<h2>joguinhos</h2><div class="vl-sub">dão moedas, corações e ajudam a história a andar</div>${l}`,'jogos');
+};
 /* ordem antiga (até a v5): os índices salvos em cap mudaram quando entraram capítulos novos */
 const HIST_V5=['queda','disfarce','mural','feira','lua','pegou','sombras','chuva','pedido','mundo','veluma','rainha','cozinha','atraso','casa'];
 function capDeVersao(cap,v){ if(!Array.isArray(cap)) return []; if((Number(v)||0)>=6) return cap.filter(n=>Number.isInteger(n)); return cap.map(n=>capIdx(HIST_V5[n])).filter(n=>n>=0); }
@@ -2186,6 +2529,7 @@ function sheetVisita(id){
 function metaOk(m){
   if(m.ab && nAbertas()<m.ab) return false;
   if(m.cas && vila.castelo<m.cas) return false;
+  if(m.ala && (vila.ala||0)<m.ala) return false;
   if(m.est && !estAberta(m.est)) return false;
   if(m.ped && (vila.stats.pedidos||0)<m.ped) return false;
   if(m.mini && (vila.stats.mini||0)<m.mini) return false;
@@ -2203,6 +2547,7 @@ function textoMeta(m){
   const p=[];
   if(m.ab && nAbertas()<m.ab) p.push(`abra ${m.ab} construções (${nAbertas()}/${m.ab})`);
   if(m.cas && vila.castelo<m.cas) p.push(`restaure ${CASTELO[m.cas-1].art} ${CASTELO[m.cas-1].nome} do castelo`);
+  if(m.ala && (vila.ala||0)<m.ala) p.push(`construa ${m.ala===1?'uma ala nova':m.ala+' alas novas'} no castelo (${vila.ala||0}/${m.ala})`);
   if(m.est && !estAberta(m.est)) p.push(`construa: ${estDef(m.est).nome}`);
   if(m.ped && (vila.stats.pedidos||0)<m.ped) p.push(`atenda ${m.ped} pedidos do cardápio (${vila.stats.pedidos||0}/${m.ped})`);
   if(m.mini && (vila.stats.mini||0)<m.mini) p.push(`jogue ${m.mini} partidas dos joguinhos (${vila.stats.mini||0}/${m.mini})`);
@@ -2227,7 +2572,7 @@ window.vlPainel=function(p,aba){
   else if(p==='gatos'){ if(aba) abaGatos=aba; painelGatos(); }
   else painelMimos();
 };
-function retrato(q,disf,w){ return `<svg viewBox="${ALIEN_BOX.join(' ')}" style="width:${w||70}px;height:${(w||70)*1.2}px">${alienSVG(q,disf,false)}</svg>`; }
+function retrato(q,disf,w){ if(!A3.img('g_'+q).erro) return A3.html({heroi:q,disf},Math.round((w||70)*1.25)); return `<svg viewBox="${ALIEN_BOX.join(' ')}" style="width:${w||70}px;height:${(w||70)*1.2}px">${alienSVG(q,disf,false)}</svg>`; }
 function painelRainha(){
   garantirMissoes();
   const eu=HEROIS[perfil], ot=HEROIS[outroDe(perfil)];
@@ -2244,7 +2589,7 @@ function painelRainha(){
         ${x.ok?'<span class="bt leaf" style="background:none;box-shadow:none;color:var(--leaf-dark)">feito</span>':x.prog>=x.meta?`<button class="bt leaf" onclick="vlResgatar(${i})">+3 ${ic('heart')}</button>`:`<span class="bt no">+3 ${ic('heart')}</span>`}</div>`; }).join('')
       +`<div class="vl-item" style="justify-content:center;flex-direction:column;text-align:center;border-style:dashed;border-color:var(--honey)"><span class="vl-ic" style="width:44px;height:44px">${ICON.gift}</span>${m.bau?'<b>presente de hoje aberto! volta amanhã</b>':m.lista.every(x=>x.ok)?'<button class="vl-btn honey" onclick="vlBau()">abrir presente da rainha</button>':'<small style="font-weight:800;color:var(--ink-soft)">cumpra os 3 pedidos pra ganhar o presente do dia</small>'}</div>`;
   } else if(abaRainha==='rainha'){
-    corpo=`<div style="text-align:center"><svg viewBox="-30 -62 60 68" class="vl-queen" style="height:100px">${rainhaSVG(1)}</svg></div><p class="vl-small" style="margin:0 0 10px">a cada parte do castelo restaurada, a Rainha Mimosa manda uma carta</p>`+CARTAS.map((c,i)=>{ const ok=i<vila.castelo, lido=vila.cartas.includes(i);
+    corpo=`<div style="text-align:center"><div style='text-align:center'>${A3.html(leu('rainha')?'rainha2':'rainha',130)}</div></div><p class="vl-small" style="margin:0 0 10px">a cada parte do castelo restaurada, a Rainha Mimosa manda uma carta</p>`+CARTAS.map((c,i)=>{ const ok=i<vila.castelo, lido=vila.cartas.includes(i);
       return `<button class="vl-chap ${ok?'':'lock'}" ${ok?`onclick="abrirCartaRainha(${i})"`:''}><span class="vl-ic" style="width:30px;height:30px">${ok?ICON.crown:ICON.hammer}</span><span><b>${ok?c.t:'carta selada'}</b><small>${lido?'lida':ok?'nova! +'+c.premio+' corações':'restaure '+CASTELO[i].nome}</small></span>${ok&&!lido?'<span class="new">nova</span>':''}</button>`; }).join('');
   } else {
     const n=vila.postais.length;
@@ -2277,7 +2622,9 @@ window.abrirCarta=function(i,semCena){
     ${liberaTxt(h)}
     ${window.VilaCena&&VilaCena.tem(h.id)?`<button class="vl-btn honey" onclick="vlVerCena(${i})">${ic('play')} ver a cena de novo</button><div style="height:10px"></div>`:''}
     <button class="vl-btn rose" onclick="vlPainel('rainha','cap')">voltar aos capítulos</button>
-    ${h.id==='casa'?`<div style="height:14px"></div><div class="vl-fim"><b>fim da história de vocês dois (por enquanto)</b><small>dá pra continuar cuidando da vila, ou começar tudo de novo desde a queda</small><button class="vl-btn" onclick="vlReiniciar()">recomeçar do zero</button></div>`:''}`,'carta');
+    ${h.id==='casa'?`<p class="vl-small">a parte 2 começa quando o castelo ganhar uma ala nova</p>`:''}
+    ${h.diario?`<div style="height:12px"></div><button class="vl-btn honey" onclick="fecharJogo();setTimeout(()=>document.getElementById('sec-timeline').scrollIntoView({behavior:'smooth'}),300)">escrever a próxima página na nossa linha do tempo</button>`:''}
+    ${h.id==='pagina'?`<div style="height:14px"></div><div class="vl-fim"><b>fim da parte 2</b><small>dá pra continuar cuidando da vila, ou começar tudo de novo desde a queda</small><button class="vl-btn" onclick="vlReiniciar()">recomeçar do zero</button></div>`:''}`,'carta');
   atualizarDots(); atualizarPasso(true); if(nova) montarMundo();
   if(nova&&h.meta.juntoCap===undefined&&HIST.some(x=>x.meta.juntoCap===h.id)) avisar(`${HEROIS[perfil].nome} leu: ${h.t}`,`agora falta pouco pro epílogo de vocês dois na vila!`,'cap_'+h.id);
 };
@@ -2295,10 +2642,12 @@ window.vlConfig=function(){
   abrirSheet(`<h2>configurações</h2><div class="vl-sub">só do jogo da vila · o resto do site não é afetado</div>
     <div class="vl-config">
       <button onclick="vlSom();vlConfig()"><b>${ic('music')}música</b><small>${Som.on?'ligada · toque pra desligar':'desligada · toque pra ligar'}</small></button>
+      ${epocaNatal()?`<button onclick="vlNeve()"><b>${ic('festa')}neve e Natal</b><small>${NATAL?'ligados · toque pra desligar':'desligados · toque pra ligar'}</small></button>`:''}
       <button onclick="vlFecharSheet();vlTrocarPerfil()"><b>${ic('paw')}trocar jogador</b><small>você está jogando como ${eu.nome}</small></button>
       <button class="perigo" onclick="vlReiniciar()"><b>${ic('close')}recomeçar o jogo do zero</b><small>apaga só a vila de ${eu.nome} · a de ${HEROIS[outroDe(perfil)].nome} não muda</small></button>
     </div>`,'config');
 };
+window.vlNeve=function(){ LS.set('vilaNeve',!NATAL); atualizarClima(); vlConfig(); };
 /* recomeçar: zera só a vila de quem está jogando (a do outro continua igual) */
 window.vlReiniciar=function(){
   if(visitando) return;
@@ -2326,19 +2675,19 @@ function painelGatos(){
   const tabs=`<div class="vl-tabs"><button class="${abaGatos==='album'?'on':''}" onclick="vlPainel('gatos','album')">álbum</button><button class="${abaGatos==='adotar'?'on':''}" onclick="vlPainel('gatos','adotar')">abrigo</button></div>`;
   let corpo='';
   if(abaGatos==='album'){
-    const todos=ESTACOES.map(e=>({nome:e.gato.nome,o:e.gato,sub:e.pers,ok:estAberta(e.id)})).concat(vila.adotados.map(a=>{ const c=CORES_GATOS[a.c]; return {nome:a.nome,o:{cor:c[0],det:c[1],listras:c[2]},sub:JEITOS[a.j||0].p,ok:true}; }));
+    const todos=ESTACOES.map(e=>({nome:e.gato.nome,o:{...e.gato,estacao:e.id},sub:e.pers,ok:estAberta(e.id)})).concat(vila.adotados.map(a=>{ const c=CORES_GATOS[a.c]; return {nome:a.nome,o:{cor:c[0],det:c[1],listras:c[2]},sub:JEITOS[a.j||0].p,ok:true}; }));
     todos.unshift({nome:'Mimosa',o:{cor:'#fffdf8',det:'#efe2d4',coroa:1,capa:1},sub:'rainha',ok:vila.castelo>=1});
-    corpo=`<p class="vl-small" style="margin:0 0 10px">${todos.filter(t=>t.ok).length} gatinhos na floresta</p><div class="vl-album">${todos.map(t=>`<div class="${t.ok?'':'lock'}"><svg viewBox="-24 -58 48 62">${gatoSVG(t.o,1)}</svg><b>${t.ok?esc(t.nome):'???'}</b>${t.ok?esc(t.sub):'escondido'}</div>`).join('')}</div>`;
+    corpo=`<p class="vl-small" style="margin:0 0 10px">${todos.filter(t=>t.ok).length} gatinhos na floresta</p><div class="vl-album">${todos.map(t=>`<div class="${t.ok?'':'lock'}">${A3.html(t.o,86)}<b>${t.ok?esc(t.nome):'???'}</b>${t.ok?esc(t.sub):'escondido'}</div>`).join('')}</div>`;
   } else {
-    const cheio=vila.adotados.length>=20, c=custoAdocao();
-    corpo=`<div class="vl-item"><div class="ic"><svg viewBox="-24 -58 48 62">${gatoSVG({cor:'#f6e7d6',det:'#e3a568',listras:1},1)}</svg></div><div class="tx"><b>adotar um gatinho</b><small>${vila.adotados.length}/20 adotados · cada um passeia pela vila e dá +5% em tudo</small></div>
+    const cheio=vila.adotados.length>=40, c=custoAdocao();
+    corpo=`<div class="vl-item"><div class="ic">${A3.html('a7',50)}</div><div class="tx"><b>adotar um gatinho</b><small>${vila.adotados.length}/40 adotados · cada um passeia pela vila e dá +5% em tudo</small></div>
       ${cheio?'<span class="bt no">cheio</span>':`<button class="bt honey" data-cost="${c}" onclick="vlAdotar()">${ic('coin')} ${fmt(c)}</button>`}</div>
       <p class="vl-small">dica: toque nos gatinhos passeando pra fazer carinho — a cada 10 carinhos ganha 1 coração</p>`;
   }
   abrirSheet(`<h2>gatinhos</h2>${tabs}${corpo}`,'gatos');
 }
 window.vlAdotar=function(){
-  if(vila.adotados.length>=20) return;
+  if(vila.adotados.length>=40) return;
   const c=custoAdocao(); if(vila.moedas<c){ toast('faltam moedinhas'); return; }
   const usados=new Set(vila.adotados.map(a=>a.nome)); const livres=NOMES_GATOS.filter(n=>!usados.has(n));
   const nome=livres[Math.floor(Math.random()*livres.length)]||'Gatinho';
@@ -2351,7 +2700,7 @@ function painelMimos(){
     ${max?'<span class="bt no">máx</span>':`<button class="bt" data-hcost="${c}" onclick="vlPerk('${p.id}')">${ic('heart')} ${c}</button>`}</div>`; }).join('');
   const prox=DECORS[vila.decor], cd=custoDecor();
   const cabe=prox&&prox.d<R-10;
-  const dec=prox?`<div class="vl-item"><div class="ic"><svg viewBox="-34 -60 68 68">${decorSVG(prox.id)}</svg></div><div class="tx"><b>${prox.nome}</b><small>enfeite ${vila.decor+1}/${DECORS.length} · +3% em tudo cada${cabe?'':' · a vila precisa crescer mais pra caber'}</small></div>
+  const dec=prox?`<div class="vl-item"><div class="ic">${prox.id==='cerejeira'?`<svg viewBox="-34 -60 68 68">${decorSVG(prox.id)}</svg>`:A3.fig('d_'+prox.id,'width:48px')}</div><div class="tx"><b>${prox.nome}</b><small>enfeite ${vila.decor+1}/${DECORS.length} · +3% em tudo cada${cabe?'':' · a vila precisa crescer mais pra caber'}</small></div>
     ${cabe?`<button class="bt honey" data-cost="${cd}" onclick="vlEnfeitar()">${ic('coin')} ${fmt(cd)}</button>`:'<span class="bt no">em breve</span>'}</div>`:'<p class="vl-small">a vila está toda enfeitada!</p>';
   abrirSheet(`<h2>mimos e enfeites</h2><div class="vl-sub">corações vêm dos carinhos, visitantes, pedidos e cartas</div>${perks}<div style="height:6px"></div>${dec}`,'mimos');
 }
@@ -2432,6 +2781,7 @@ function proximoPasso(){
   if(nv.length) return {txt:`capítulo novo: ${HIST[nv[0]].t}`,ic:'letter',pode:true,acao:()=>abrirCarta(nv[0])};
   if(correio.length) return {txt:`${correio.length===1?'chegou um presente':'chegaram '+correio.length+' presentes'} de ${HEROIS[outroDe(perfil)].nome}!`,ic:'mail',pode:true,acao:()=>abrirCorreio()};
   const cr=cartasRainhaNovas(); if(cr.length) return {txt:`carta da Rainha: ${CARTAS[cr[0]].t}`,ic:'crown',pode:true,acao:()=>abrirCartaRainha(cr[0])};
+  if(NATAL&&vila.tut>=TUT.length&&presenteHoje()) return {txt:'tem presente pra você na árvore de Natal!',ic:'gift',pode:true,alvo:NATAL_POS,acao:()=>{ animarFoco(NATAL_POS.x,NATAL_POS.y-50,Math.max(view.s,1.1)); sheetNatal(); }};
   const m=vila.missoes; if(m&&m.lista.some(x=>x.prog>=x.meta&&!x.ok)) return {txt:'pedido da Rainha cumprido! resgate os corações',ic:'gift',pode:true,acao:()=>vlPainel('rainha','pedidos')};
   if(conqProntas().length) return {txt:`conquista nova: ${conqProntas()[0].nome}`,ic:'trophy',pode:true,acao:()=>painelConquistas()};
   const i=HIST.findIndex((h,k)=>!vila.cap.includes(k));
@@ -2439,6 +2789,7 @@ function proximoPasso(){
     const h=HIST[i], mm=h.meta;
     if(mm.ab && nAbertas()<mm.ab) return passoConstruir(`pra continuar a história · `);
     if(mm.cas && vila.castelo<mm.cas) return passoCastelo();
+    if(mm.ala && (vila.ala||0)<mm.ala){ if(vila.castelo<CASTELO.length) return passoCastelo(); const c=custoAla(), pode=vila.moedas>=c; return {txt:pode?'construa uma ala nova no castelo':`junte ${fmt(c)} moedas pra ala nova do castelo`,sub:'continua a história e libera +10 níveis em tudo',ic:'crown',prog:pode?null:vila.moedas/c,pode,alvo:{x:CASTELO_POS.x,y:CASTELO_POS.y+40},acao:()=>{ animarFoco(CASTELO_POS.x,CASTELO_POS.y-20,Math.max(view.s,1)); sheetCastelo(); }}; }
     if(mm.est && !estAberta(mm.est)) return passoConstruir(`pra continuar a história · `);
     if(mm.ped && (vila.stats.pedidos||0)<mm.ped) return {txt:`atenda pedidos do cardápio (${vila.stats.pedidos||0}/${mm.ped})`,sub:'toque nos gatinhos com balãozinho de comida',ic:'gift',prog:(vila.stats.pedidos||0)/mm.ped,alvo:(cats.find(c=>c.pedido)||null),pode:!!cats.find(c=>c.pedido)};
     if(mm.mini && (vila.stats.mini||0)<mm.mini){ const ids=Object.keys(MINIS).filter(miniLiberado), id=ids[(vila.stats.mini||0)%Math.max(1,ids.length)];
@@ -2486,6 +2837,7 @@ function calcClima(){
   let tipo='sol';
   if(r<pChuva) tipo='chuva'; else if(r<pChuva+.18) tipo='nublado';
   else if(est==='inverno'&&d.getHours()<9&&r<.8) tipo='nevoa';
+  if(NATAL&&tipo==='chuva'&&!climaForcado) tipo='sol'; // no Natal, em vez de chuva, neva
   if(climaForcado) tipo=climaForcado;
   return {tipo,est};
 }
@@ -2504,6 +2856,7 @@ function calcFesta(){
   return null;
 }
 function atualizarClima(){
+  const nat=epocaNatal()&&LS.get('vilaNeve',true); if(nat!==NATAL){ NATAL=nat; camKey=''; chaoChave=''; if(csAberto) montarMundo(); }
   const c=calcClima(), antes=CLIMA.tipo, estAntes=ESTACAO;
   CLIMA={tipo:c.tipo}; ESTACAO=estForcada||c.est; FESTA=festaForcada||calcFesta();
   if(estAntes!==ESTACAO){ camKey=''; }
@@ -2516,7 +2869,7 @@ window.vlClima=function(){
   toast(`${NOME_EST[ESTACAO]} · ${txt}${n&&estAberta('observatorio')?' · observatório ×2':''}${FESTA?' · '+FESTA.nome+' produção ×2':''}`);
 };
 window.vilaClima=function(t,est){ climaForcado=t||null; atualizarClima(); if(est!==undefined){ estForcada=est||null; atualizarClima(); camKey=''; montarMundo(); } precisaDesenhar=true; };   // pra testar
-const gotas=[];
+const gotas=[], flocos=[];
 function atualizarChuva(dt){
   const alvo=CLIMA.tipo==='chuva'?Math.round(70*(qualidade<1?.6:1)):0;
   while(gotas.length<alvo) gotas.push({x:Math.random()*(W+80)-40,y:Math.random()*H,v:520+Math.random()*260,l:10+Math.random()*10});
@@ -2526,6 +2879,8 @@ function atualizarChuva(dt){
 function desenharClima(c){
   // chamado em coordenadas de tela
   if(CLIMA.tipo==='chuva'||CLIMA.tipo==='nublado'){ c.fillStyle=CLIMA.tipo==='chuva'?'rgba(70,84,110,.2)':'rgba(120,128,140,.12)'; c.fillRect(0,0,W,H); }
+  if(NATAL){ if(!flocos.length) for(let i=0;i<(qualidade<1?38:70);i++) flocos.push({x:Math.random(),y:Math.random(),r:1.1+Math.random()*2.3,v:.03+Math.random()*.05,f:Math.random()*6});
+    c.fillStyle='rgba(255,255,255,.9)'; c.beginPath(); for(const q of flocos){ const x=((q.x+Math.sin(tempo*.6+q.f)*.02-view.tx*.0002)%1+1)%1*W, y=((q.y+tempo*q.v)%1)*H; c.moveTo(x+q.r,y); c.arc(x,y,q.r,0,6.283); } c.fill(); }
   if(CLIMA.tipo==='nevoa'){ c.globalAlpha=.45; for(let i=0;i<5;i++){ const x=((tempo*12+i*W/4)%(W+300))-150, y=H*(.2+i*.15); c.drawImage(NEVOA,x-160,y-60,320,120); } c.globalAlpha=1; }
   if(gotas.length){ c.strokeStyle='rgba(220,232,245,.65)'; c.lineWidth=1.4; c.beginPath(); for(const g of gotas){ c.moveTo(g.x,g.y); c.lineTo(g.x-g.l*.18,g.y+g.l); } c.stroke(); }
   if(FESTA){ // bandeirinhas no topo
@@ -2541,7 +2896,7 @@ function desenharClima(c){
 let pedidoT=20;
 const FAV={g:['maracuja','cafezinho','pizza','cafezinho','pipoca'],n:['morango','cheesecake','pipoca','salada','morango','pizza']};
 const FRASE_PEDIDO={sopa:'uma sopinha bem quentinha, por favor',pao:'tem pão de cenoura saindo?',pizza:'uma fatia de pizza vegetariana!',salada:'uma saladinha fresquinha da estufa',marsh:'um marshmallow dourado, nem cru nem queimado',
-  cafezinho:'um cafezinho, por favor. café é vida',maracuja:'um suco de maracujá bem geladinho',morango:'suco de morango! (e depois eu roubo um gole do maracujá)',cheesecake:'um pedaço de cheesecake de cereja...',pipoca:'pipoca pro filme, por favor'};
+  cafezinho:'um cafezinho, por favor. café é vida',maracuja:'um suco de maracujá bem geladinho',morango:'suco de morango! (e depois eu roubo um gole do maracujá)',cheesecake:'um pedaço de cheesecake de cereja...',pipoca:'pipoca pro filme, por favor',sorvete:'duas bolas! uma de cada, senão eu não decido',flor:'preciso de um buquê. é segredo pra quem é'};
 const menuDisp=()=>MENU.filter(m=>estAberta(m.est));
 function spawnPedido(){
   if(visitando||!csAberto) return;
@@ -2570,7 +2925,7 @@ function desenharPedido(c,g){
 let pedidoGato=null;
 function abrirPedido(g){
   pedidoGato=g; const m=menuDef(g.pedido.id), nome=esc(g.o.nome);
-  const port=g.o.heroi?`<svg viewBox="${ALIEN_BOX.join(' ')}" style="width:76px;height:90px">${alienSVG(g.o.heroi,g.o.disf,false)}</svg>`:`<svg viewBox="-28 -62 56 68" style="width:76px;height:90px">${gatoSVG(g.o,1)}</svg>`;
+  const port=A3.html(g.o,100);
   abrirSheet(`<div class="vl-herois">${port}<div class="vl-letter" style="margin:0;flex:1;padding:12px 14px"><p style="font-size:15px;line-height:22px">${esc(FRASE_PEDIDO[m.id])}</p><div class="sig" style="font-size:13px">— ${nome}</div></div></div>
     <h2 style="font-size:18px;margin-top:8px">o que ${nome} pediu?</h2>
     <div class="vl-menu">${menuDisp().map(x=>`<button onclick="vlServir('${x.id}')"><span class="vl-ic">${x.svg}</span><small>${x.nome}</small></button>`).join('')}</div>
@@ -2633,6 +2988,12 @@ const CONQ=[
   {id:'festa',nome:'festa na vila',desc:'jogar num mêsversário',ok:v=>v.stats.festa>=1,p:5},
   {id:'presente',nome:'presente surpresa',desc:'mandar um presente pro outro',ok:v=>v.stats.presentes>=1,p:3},
   {id:'visita',nome:'visita de surpresa',desc:'visitar a vila do outro',ok:v=>v.stats.visitas>=1,p:3},
+  {id:'natal',nome:'espírito natalino',desc:'abrir 3 presentes da árvore de Natal',ok:v=>v.natal.dias.length>=3,p:8},
+  {id:'treno',nome:'entrega expressa',desc:'5 corridas de trenó',ok:v=>(v.stats.treno||0)>=5,p:6},
+  {id:'ala3',nome:'arquitetos',desc:'3 alas novas no castelo',ok:v=>(v.ala||0)>=3,p:10},
+  {id:'torre3',nome:'sem derrubar',desc:'3 estrelas na torre de sorvete',ok:v=>(v.stats.tres_sorvete||0)>=1,p:5},
+  {id:'voo3',nome:'nas nuvens',desc:'3 estrelas no voo do balão',ok:v=>(v.stats.tres_voo||0)>=1,p:5},
+  {id:'mem3',nome:'boa memória',desc:'3 estrelas nas cartas perdidas',ok:v=>(v.stats.tres_memoria||0)>=1,p:5},
   {id:'cenas',nome:'cinéfilos',desc:'assistir 5 cenas da história',ok:v=>v.stats.cenas>=5,p:3}
 ];
 function conqProntas(){ if(!perfil||visitando) return []; return CONQ.filter(c=>!vila.conq.includes(c.id)&&c.ok(vila)); }
@@ -2659,7 +3020,7 @@ window.abrirCartaRainha=function(i){
   const c=CARTAS[i]; if(!c||i>=vila.castelo) return;
   const nova=!vila.cartas.includes(i);
   if(nova){ vila.cartas.push(i); vila.coracoes+=c.premio; csDirty=true; escrever(); csDirty=false; atualizarHud(); setTimeout(()=>{ toast(`+${c.premio} corações`); Som.chime(); },400); }
-  abrirSheet(`<svg viewBox="-30 -62 60 68" class="vl-queen">${rainhaSVG(1)}</svg><h2>${c.t}</h2><div class="vl-sub">carta da Rainha Mimosa</div>
+  abrirSheet(`<div style='text-align:center'>${A3.html(leu('rainha')?'rainha2':'rainha',130)}</div><h2>${c.t}</h2><div class="vl-sub">carta da Rainha Mimosa</div>
     <div class="vl-letter"><span class="seal">${ICON.crown}</span><p>${esc(c.txt)}</p></div>
     <button class="vl-btn rose" onclick="vlPainel('rainha','rainha')">voltar às cartas</button>`,'carta');
   atualizarDots(); atualizarPasso(true);
@@ -2676,6 +3037,30 @@ function sheetMural(){
     <button class="vl-btn rose" onclick="vlPainel('rainha','cap')">abrir a história</button>`,'mural');
 }
 
+/* --- árvore de Natal: presente do dia, capítulo especial, trenó e presente pro outro --- */
+function presenteHoje(){ return !vila.natal.dias.includes(hojeStr()); }
+function sheetNatal(){
+  const d=new Date(), dias=d.getMonth()===11&&d.getDate()<25?25-d.getDate():0, n=vila.natal.dias.length;
+  abrirSheet(`<div style="text-align:center">${A3.fig('natal_arv','height:210px')}</div><h2>árvore da vila</h2><div class="vl-sub">${dias>1?`faltam ${dias} dias pro Natal`:dias===1?'é amanhã!':d.getMonth()===11&&d.getDate()===25?'feliz Natal, vocês dois!':'a árvore fica até o dia de Reis'} · ${n} presente${n===1?'':'s'} aberto${n===1?'':'s'}</div>
+    <button class="vl-btn ${presenteHoje()?'rose':''}" ${presenteHoje()?'':'disabled'} onclick="vlPresenteNatal()">${presenteHoje()?'abrir o presente de hoje':'presente de hoje já aberto · volta amanhã'}</button><div style="height:10px"></div>
+    <div class="vl-item"><div class="ic">${ICON.letter}</div><div class="tx"><b>${CAP_NATAL.t}</b><small>${vila.natal.lido?'lido':'capítulo novo · +'+CAP_NATAL.premio+' corações'}</small></div><button class="bt" onclick="vlCapNatal()">${vila.natal.lido?'reler':'ler'}</button></div>
+    <div class="vl-item"><div class="ic">${A3.fig('d_presentes','width:46px')}</div><div class="tx"><b>trenó de Natal</b><small>joguinho: acerte as chaminés</small></div><button class="bt honey" onclick="vlJogar('natal')">jogar</button></div>
+    <div class="vl-item"><div class="ic">${ICON.gift}</div><div class="tx"><b>presente pra ${HEROIS[outroDe(perfil)].nome}</b><small>vai pela caixinha de correio da vila</small></div><button class="bt leaf" onclick="abrirCorreio('enviar')">mandar</button></div>`,'natal');
+}
+window.vlPresenteNatal=function(){
+  if(!presenteHoje()||!NATAL) return; const dia=new Date().getDate(), grande=new Date().getMonth()===11&&(dia===24||dia===25);
+  vila.natal.dias.push(hojeStr()); const m=Math.max(200,Math.round(vilaRate()*(grande?3600:900))), h=grande?25:6; vila.moedas+=m; vila.stats.ganhos+=m; vila.coracoes+=h; csDirty=true; escrever(); csDirty=false;
+  const B=['um cachecol que dá pra dois','um relógio parado, pra ninguém ter pressa','rabanada ainda quentinha','uma meia só. a outra tá com o outro','um vagalume que pisca no ritmo da música','um desenho torto de vocês dois','um guizo do trenó da Rainha','chocolate quente com marshmallow'];
+  Som.fanfarra(); burstHearts(innerWidth/2,innerHeight/2,grande?40:22);
+  modal(`${A3.fig('d_presentes','width:130px')}<h2>${grande?'presente grandão de Natal!':'tinha isto na caixa:'}</h2><p class="vl-small" style="font-size:15px">${B[(vila.natal.dias.length-1)%B.length]}</p><div class="big">${ic('coin')} ${fmt(m)} + ${h} ${ic('heart')}</div><button class="vl-btn rose" onclick="fecharModal()">que fofo!</button>`);
+  sheetNatal(); atualizarHud(); atualizarPasso(true);
+};
+window.vlCapNatal=function(sem){
+  if(!sem&&window.VilaCena&&VilaCena.tem('natal')&&!vila.natal.lido){ fecharSheet(); vila.stats.cenas++; VilaCena.tocar('natal',perfil,()=>vlCapNatal(1)); return; }
+  if(!vila.natal.lido){ vila.natal.lido=true; vila.coracoes+=CAP_NATAL.premio; csDirty=true; escrever(); csDirty=false; atualizarHud(); toast(`+${CAP_NATAL.premio} corações`); Som.chime(); }
+  abrirSheet(`<div class="vl-cena">${retrato('g',false,84)}${retrato('n',false,84)}</div><h2>${CAP_NATAL.t}</h2><div class="vl-sub">diário de ${HEROIS[perfil].nome}</div><div class="vl-letter"><span class="seal">${ICON.letter}</span><p>${esc(CAP_NATAL.txt[perfil])}</p><div class="sig">— ${HEROIS[perfil].nome}</div></div><button class="vl-btn rose" onclick="vlNatal()">voltar pra árvore</button>`,'carta');
+};
+window.vlNatal=()=>sheetNatal();
 /* --- visitantes --- */
 function agendarVisitante(){ clearTimeout(visitT); visitT=setTimeout(spawnVisitante,(30+Math.random()*45)*1000); }
 function spawnVisitante(){
@@ -2701,7 +3086,7 @@ let _off=0;
 function mostrarOffline(g,seg){
   _off=g; const h=Math.floor(seg/3600), m=Math.floor((seg%3600)/60);
   const tempo=h?`${h}h${m?` ${m}min`:''}`:`${Math.max(1,m)}min`;
-  modal(`<svg viewBox="-30 -60 60 66" style="width:110px;height:120px">${gatoSVG({cor:'#f2dcc0',det:'#d8b48c',listras:1},1)}</svg><h2>bem-vindos de volta!</h2>
+  modal(`${A3.html('soneca',140)}<h2>bem-vindos de volta!</h2>
     <p class="vl-small" style="font-size:14px">em ${tempo} os gatinhos trabalharam devagarzinho (sem vocês por perto rende menos) e juntaram:</p><div class="big">${ic('coin')} ${fmt(g)}</div>
     <button class="vl-btn" onclick="vlColetar(1)">coletar</button><button class="vl-btn rose" ${vila.coracoes<3?'disabled':''} onclick="vlColetar(2)">coletar ×2 (3 corações)</button>`);
 }
@@ -2720,6 +3105,7 @@ const Som={
   init(){
     if(this.ctx) return;
     const AC=window.AudioContext||window.webkitAudioContext; if(!AC) return;
+    try{ if(navigator.audioSession) navigator.audioSession.type='playback'; }catch(e){} // iPhone: toca mesmo com a chavinha no mudo
     const c=this.ctx=new AC();
     this.master=c.createGain(); this.master.gain.value=0;
     const lp=c.createBiquadFilter(); lp.type='lowpass'; lp.frequency.value=3400;
@@ -2739,13 +3125,24 @@ const Som={
   },
   start(){
     if(!this.on) return; this.init(); if(!this.ctx) return;
-    this.ctx.resume();
+    this.acordar();
     this.master.gain.cancelScheduledValues(this.ctx.currentTime);
     this.master.gain.setTargetAtTime(.55,this.ctx.currentTime,1.2);
     if(!this.timer){ this.atual=this.escolher(); this.step=0; this.next=this.ctx.currentTime+.15; this.timer=setInterval(()=>this.sched(),110); }
     if(!this.ambT) this.amb();
   },
-  stop(){ if(!this.ctx) return; this.master.gain.setTargetAtTime(0,this.ctx.currentTime,.35); clearInterval(this.timer); this.timer=null; clearTimeout(this.ambT); this.ambT=null; },
+  /* iPhone: o som só liga dentro de um toque e "dorme" depois de ligação, bloqueio ou troca de app */
+  mudo:null,
+  acordar(){
+    const c=this.ctx; if(!c||!this.on) return;
+    if(c.state!=='running'){ try{ const p=c.resume(); if(p&&p.catch) p.catch(()=>{}); const s=c.createBufferSource(); s.buffer=c.createBuffer(1,1,22050); s.connect(c.destination); s.start(0); }catch(e){} }
+    if(!navigator.audioSession&&/iP(hone|ad|od)|Mac/.test(navigator.userAgent)&&'ontouchend' in document){ // iPhones antigos: um áudio mudo em loop libera o canal
+      if(!this.mudo){ const n=2205, b=new Uint8Array(44+n), d=new DataView(b.buffer), w=(o,t)=>{ for(let i=0;i<t.length;i++) b[o+i]=t.charCodeAt(i); }; w(0,'RIFF'); d.setUint32(4,36+n,true); w(8,'WAVEfmt '); d.setUint32(16,16,true); d.setUint16(20,1,true); d.setUint16(22,1,true); d.setUint32(24,22050,true); d.setUint32(28,22050,true); d.setUint16(32,1,true); d.setUint16(34,8,true); w(36,'data'); d.setUint32(40,n,true); b.fill(128,44);
+        const a=document.createElement('audio'); a.loop=true; a.setAttribute('playsinline',''); a.setAttribute('x-webkit-airplay','deny'); a.src=URL.createObjectURL(new Blob([b],{type:'audio/wav'})); this.mudo=a; }
+      if(this.mudo.paused){ const p=this.mudo.play(); if(p&&p.catch) p.catch(()=>{}); }
+    }
+  },
+  stop(){ if(this.mudo) this.mudo.pause(); if(!this.ctx) return; this.master.gain.setTargetAtTime(0,this.ctx.currentTime,.35); clearInterval(this.timer); this.timer=null; clearTimeout(this.ambT); this.ambT=null; },
   toggle(){ this.on=!this.on; LS.set('vilaSom',this.on); if(this.on) this.start(); else this.stop(); const b=$('vl-som'); if(b) b.classList.toggle('off',!this.on); },
   hz:m=>440*Math.pow(2,(m-69)/12),
   /* trilhas: cada uma com tempo, acordes, escala e instrumentação próprios */
@@ -2759,10 +3156,11 @@ const Som={
     romance:{bpm:80, passos:12, CH:[[53,57,60,64],[50,53,57,62],[46,50,53,57],[48,52,55,60]], ESC:[65,67,69,72,74,77,79,81], kick:[], hat:[], baixo:[0,6], harpa:1, mel:.34, voz:'sino'},
     tensa:{bpm:58, passos:16, CH:[[45,52,57],[44,51,56],[45,52,57],[41,48,53]], ESC:[69,71,72,76], kick:[0], hat:[], baixo:[0,8], mel:.1, voz:'caixinha'},
     alegre:{bpm:96, passos:16, CH:[[48,52,55,60],[53,57,60,65],[55,59,62,67],[48,52,55,60]], ESC:[72,74,76,79,81,84], kick:[0,8], hat:[4,12], baixo:[0,8,11], mel:.42, voz:'pluck'},
+    natal:{bpm:92, passos:12, CH:[[53,57,60,65],[58,62,65,70],[55,58,62,67],[48,52,55,60]], ESC:[72,74,77,79,81,84,86], kick:[], hat:[0,2,4,6,8,10], baixo:[0,6], harpa:1, mel:.44, voz:'caixinha'},
     valsa:{bpm:96, passos:12, CH:[[53,57,60,65],[48,52,55,60],[50,53,57,62],[46,50,53,58]], ESC:[69,72,74,77,79,81], kick:[], hat:[], baixo:[0,6], harpa:1, mel:.4, voz:'caixinha'}
   },
   forcada:null, atual:'dia',
-  escolher(){ if(this.forcada) return this.forcada; if(FESTA) return 'festa'; if(CLIMA.tipo==='chuva') return 'chuva'; if(NOITE>.5) return 'noite'; return 'dia'; },
+  escolher(){ if(this.forcada) return this.forcada; if(FESTA&&FESTA.tipo!=='natal') return 'festa'; if(NATAL) return 'natal'; if(CLIMA.tipo==='chuva') return 'chuva'; if(NOITE>.5) return 'noite'; return 'dia'; },
   forcar(t){ this.forcada=t||null; },
   sched(){
     const c=this.ctx;
@@ -2826,12 +3224,13 @@ const Som={
   chime(){ if(!this.ctx||!this.on) return; const t=this.ctx.currentTime; [77,81,84,89].forEach((m,i)=>this.nota(m,t+i*.07,.9,'sine',.06,true,.005)); },
   fanfarra(){ if(!this.ctx||!this.on) return; const t=this.ctx.currentTime; [65,69,72,77,81,84].forEach((m,i)=>this.nota(m,t+i*.09,1.4,'triangle',.05,true,.005)); }
 };
+['touchend','pointerup','click','keydown'].forEach(ev=>document.addEventListener(ev,()=>{ if(csAberto&&Som.on){ if(!Som.ctx||!Som.timer) { if(!(window.VilaMini&&VilaMini.ativo())) Som.start(); } else if(Som.ctx.state!=='running') Som.acordar(); } },{capture:true,passive:true}));
 window.vlSom=()=>{ Som.init(); Som.toggle(); };
 /* ganchos pra testes automáticos (não mudam o jogo) */
 window.__vilaDebug={get vila(){ return vila; },get ents(){ return ents; },sheetCastelo:()=>sheetCastelo(),estSheet:id=>abrirEstacaoSheet(id),get cats(){ return cats; },get obras(){ return obras; },proximoPasso:()=>proximoPasso(),spawnPedido:()=>spawnPedido(),
-  festa:f=>{ festaForcada=f||null; atualizarClima(); },get correio(){ return correio; },get parceiro(){ return parceiro; },get visitando(){ return visitando; },get view(){ return view; },focar:(x,y,s)=>focar(x,y,s)};
+  sheetNatal:()=>sheetNatal(),noiteTeste:v=>{ window.__noite=v; },HIST,ESTACOES,festa:f=>{ festaForcada=f||null; atualizarClima(); },get correio(){ return correio; },get parceiro(){ return parceiro; },get visitando(){ return visitando; },get view(){ return view; },focar:(x,y,s)=>focar(x,y,s)};
 /* arte e som pra quem desenha as cenas (vila-cenas.js) */
-window.VilaArte={rabo,desenharEmo,corDe,gatoSVG,rainhaSVG,arvoreSVG,casteloSVG,decorSVG,postalSVG,CONSTRUCAO,INK,POSTAIS,
+window.VilaArte={porNome:Object.fromEntries(ESTACOES.map(e=>[e.gato.nome,e.id])),porCor:Object.fromEntries(ESTACOES.map(e=>[e.gato.cor+e.gato.det,e.id])),rabo,desenharEmo,corDe,gatoSVG,rainhaSVG,arvoreSVG,casteloSVG,decorSVG,postalSVG,CONSTRUCAO,INK,POSTAIS,
   som:{pausar:()=>{ clearInterval(Som.timer); Som.timer=null; },retomar:()=>Som.start(),ctx:()=>Som.ctx,ligado2:()=>Som.on&&!!Som.ctx,nota:(m,t,d,tp,g,fx)=>{ if(Som.ctx&&Som.on) Som.nota(m,t,d,tp,g,fx,.006); },kick:t=>{ if(Som.ctx&&Som.on) Som.kick(t); },hat:t=>{ if(Som.ctx&&Som.on) Som.hat(t); },palma:t=>{ if(Som.ctx&&Som.on) Som.palma(t); },
     init:()=>Som.init(),forcar:t=>{ Som.forcar(t); if(Som.ctx&&Som.on){ Som.atual=Som.escolher(); Som.step=0; } },chime:()=>Som.chime(),fanfarra:()=>Som.fanfarra(),blip:k=>Som.blip(k),ligado:()=>Som.on}};
 

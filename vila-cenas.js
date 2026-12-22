@@ -106,10 +106,11 @@ const FUNDO={
   observ:c=>{ ceuNoite(c,'#141433','#2f2f63'); c.fillStyle='rgba(185,220,76,'+(.4+.4*Math.sin(tempo*6))+')'; c.beginPath(); c.arc(300,40,4+2*Math.sin(tempo*6),0,6.283); c.fill(); chao(c,'#2f4a35',204); },
   tarde:c=>{ const g=c.createLinearGradient(0,0,0,SH); g.addColorStop(0,'#f0a98a'); g.addColorStop(1,'#f8dcb4'); c.fillStyle=g; c.fillRect(-60,-60,SW+120,SH+120); c.fillStyle='rgba(255,220,150,.5)'; c.beginPath(); c.arc(70,150,40,0,6.283); c.fill(); arvores(c,'#6f8a5a',204,7); chao(c,'#8faa6c',204); },
   casa:c=>{ const g=c.createLinearGradient(0,0,0,SH); g.addColorStop(0,'#f6c9a8'); g.addColorStop(1,'#f5efe3'); c.fillStyle=g; c.fillRect(-60,-60,SW+120,SH+120); arvores(c,'#9cc27c',204,6); chao(c,'#b7cf93',204); },
+  neve:c=>{ ceuNoite(c,'#2a2f5e','#8d86b8'); arvores(c,'#6f8f96',206,6); chao(c,'#eef4fb',206); if(window.Arte3){ const s=Arte3.img('natal_arv'); if(s.ok) c.drawImage(s.img,180-66,206-176,132,204); } c.fillStyle='rgba(255,255,255,.9)'; for(let i=0;i<46;i++){ c.beginPath(); c.arc((i*53+Math.sin(tempo+i)*8)%SW,(i*37+tempo*(16+i%5*5))%SH,1+i%3*.6,0,6.283); c.fill(); } },
   preto:c=>{ c.fillStyle='#17142a'; c.fillRect(-60,-60,SW+120,SH+120); }
 };
 const COR_FUNDO={noite:['#1f1d3d','#34513a'],dia:['#cfe6ef','#b7cf93'],colina:['#1b1a36','#2f4a35'],luas:['#1b1a36','#2f4a35'],feira:['#2b2550','#5c6b48'],madrugada:['#2d3160','#5d6b4f'],padaria:['#f3dfc0','#a07a55'],lago:['#18203f','#22385a'],salao:['#3b2744','#c25a6c'],janela:['#2b2433','#5c4a40'],
-  cinema:['#17142a','#3a2444'],cinemaVazio:['#17142a','#3a2444'],rua:['#4f5a72','#6b7a68'],teatro:['#1d1626','#3a2a34'],ceu:['#9fd0ec','#9cc27c'],biblio:['#e9d9bd','#c99a6b'],cozinha:['#f3e6d2','#b98a5e'],observ:['#141433','#2f4a35'],tarde:['#f0a98a','#8faa6c'],casa:['#f6c9a8','#b7cf93'],preto:['#17142a','#17142a']};
+  cinema:['#17142a','#3a2444'],cinemaVazio:['#17142a','#3a2444'],rua:['#4f5a72','#6b7a68'],teatro:['#1d1626','#3a2a34'],ceu:['#9fd0ec','#9cc27c'],biblio:['#e9d9bd','#c99a6b'],cozinha:['#f3e6d2','#b98a5e'],observ:['#141433','#2f4a35'],tarde:['#f0a98a','#8faa6c'],casa:['#f6c9a8','#b7cf93'],neve:['#2a2f5e','#eef4fb'],preto:['#17142a','#17142a']};
 
 /* ---------------- efeitos ---------------- */
 let chuva=[], coracoes=[], puffs=[], flash=0, confete=[], parts=[], lagrimas=[];
@@ -131,6 +132,35 @@ const PARTS={
 function roteiro(id,p){
   const nome=q=>q==='g'?'Gabrix':'Natalix', eu=p, ele=p==='g';
   const R={
+  /* ------------------------------------------------------------ parte 2 e Natal */
+  convite:[
+    {titulo:'parte 2',sub:'a ala vazia',d:2.6},{bg:'biblio'},{musica:'cena'},{fx:'poeira',on:1},{cam:{x:180,y:140,z:1.1}},
+    {add:'rainha',gato:{cor:'#fffdf8',det:'#efe2d4',antenas:1,capa:1},x:250,y:214,s:1.5,dir:-1},{add:'g',heroi:'g',x:-30,y:218,s:1.4},{add:'n',heroi:'n',x:-70,y:218,s:1.4},
+    {junto:[{mov:'g',x:150,y:218,d:2.2},{mov:'n',x:95,y:218,d:2.2}]},
+    {diz:'g',txt:'cinco portas e nenhuma placa... o que vai ter aqui?'},{diz:'rainha',txt:'não sei. por isso chamei vocês.'},{diz:'rainha',txt:'eu passei a vida guardando coisas. vocês passam a vida começando.'},
+    {diz:'n',txt:'eu faço uma lista!'},{diz:'g',txt:'eu faço uma sala de cochilo!'},{emo:'rainha',e:'risada'},{olha:'g',dir:-1},{diz:'n',txt:'uma porta de cada vez. e quem reclamar do cabelo do outro perde a vez.'},
+    {diz:'g',txt:'fechado. mas o seu tá meio...'},{diz:'n',txt:'perdeu.'},{pulo:'g'},{fx:'coracoes',x:125,y:150,n:12},{leg:'casa pronta é só o lugar de onde a gente sai de manhã.',d:3.4}],
+  calor:[
+    {titulo:'o dia mais quente do ano',sub:'parte 2',d:2.4},{bg:'dia'},{musica:'alegre'},{cam:{x:180,y:140,z:1.1}},
+    {add:'cas',gato:{cor:'#fdf0e4',det:'#e7b7c4',listras:1},x:270,y:212,s:1.5,dir:-1},{add:'g',heroi:'g',x:90,y:216,s:1.5},{add:'n',heroi:'n',x:150,y:218,s:1.5},
+    {diz:'g',txt:'um de maracujá, por favor!'},{diz:'n',txt:'morango pra mim.'},{diz:'cas',txt:'saindo!'},{pulo:'cas'},{espera:.6},{olha:'n',dir:-1},{diz:'n',txt:'me dá um pedacinho do seu? pode não?'},{emo:'n',e:'coracao'},
+    {diz:'n',txt:'moça, muda o meu pra maracujá também.'},{diz:'g',txt:'então agora a gente tem dois iguais.'},{diz:'n',txt:'não. agora eu tenho dois.'},{emo:'g',e:'pontos'},{emo:'cas',e:'risada'},{leg:'o Gabrix ficou com o guardanapo.',d:2.6},{fx:'coracoes',x:120,y:150,n:14}],
+  queda2:[
+    {titulo:'outra luz verde',sub:'parte 2',d:2.6},{bg:'noite'},{musica:'tensa'},{fx:'vagalumes',on:1},{cam:{x:180,y:120,z:1.15}},
+    {nave:1,x0:-30,y0:10,x1:210,y1:196,d:2.2},{junto:[{fx:'flash'},{fx:'treme',d:.8}]},{fx:'puff',x:210,y:190,n:16},{add:'bip',heroi:p==='g'?'g':'g',x:210,y:210,s:.85,dir:-1,disf:true,fech:1},{acorda:'bip'},{treme:'bip',d:1},
+    {add:'g',heroi:'g',x:-30,y:218,s:1.5},{add:'n',heroi:'n',x:-60,y:218,s:1.5},{junto:[{mov:'g',x:130,y:218,d:1.6,corre:1},{mov:'n',x:80,y:218,d:1.6,corre:1}]},
+    {diz:'bip',txt:'eu sou normal! eu sou um gato normal!'},{musica:'cena'},{espera:.6},{diz:'g',txt:'eu também ensaiei essa frase no espelho.'},{diz:'g',txt:'esse gorro coça, né?'},{espera:.5},{diz:'bip',txt:'...coça muito.'},
+    {diz:'n',txt:'aqui não precisa dele. olha as nossas.'},{set:'bip',disf:false},{emo:'bip',e:'coracao'},{diz:'bip',txt:'e eles gostam de vocês assim?'},{diz:'n',txt:'principalmente assim.'},{fx:'coracoes',x:160,y:150,n:16},{leg:'o nome dele é Bip. naquela noite, ninguém dormiu sozinho.',d:3.4}],
+  pagina:[
+    {titulo:'a página em branco',sub:'parte 2',d:2.6},{bg:'casa'},{musica:'romance'},{fx:'petalas',on:1},{cam:{x:180,y:140,z:1.1}},
+    {add:'g',heroi:'g',x:150,y:218,s:1.6},{add:'n',heroi:'n',x:210,y:218,s:1.6,dir:-1},{add:'dengo',gato:{cor:'#fbe9d0',det:'#e8bf8f',listras:1},x:60,y:214,s:1.0},
+    {diz:'g',txt:'como a gente termina isso?'},{diz:'n',txt:'uma frase bonita?'},{espera:.8},{diz:'g',txt:'e se a gente não terminar?'},{emo:'n',e:'estrela'},{mov:'dengo',x:180,y:228,d:1.2,corre:1},{pulo:'dengo'},{fx:'puff',x:180,y:226,n:8},
+    {diz:'dengo',txt:'ops... pisei na tinta.'},{emo:'g',e:'risada'},{diz:'n',txt:'agora não cabe mais nada nessa folha.'},{diz:'g',txt:'então vira.'},{gira:['g','n'],d:2.4,voltas:1,r:26},{fx:'confete',x:180,y:120,n:30},{fx:'coracoes',x:180,y:150,n:20},{leg:'a gente virou a folha. tinha outra.',d:3.6}],
+  natal:[
+    {titulo:'o primeiro Natal',sub:'especial',d:2.6},{bg:'neve'},{musica:'natal'},{cam:{x:180,y:140,z:1.1}},
+    {add:'g',heroi:'g',x:90,y:220,s:1.6},{add:'n',heroi:'n',x:300,y:220,s:1.6,dir:-1},{pensa:'g',txt:'estrela? nave? castelo? o que se dá pra alguém que já é tudo?'},{mov:'n',x:200,y:220,d:1.8},
+    {diz:'g',txt:'o que você mais queria de Natal? só curiosidade.'},{diz:'n',txt:'acordar tarde, comer rabanada e você sem pressa.'},{espera:.8},{diz:'g',txt:'abre.'},{diz:'n',txt:'...um relógio parado?'},{espera:.8},{emo:'n',e:'coracao'},{rubor:'n',on:1},
+    {diz:'n',txt:'fiz um cachecol pra você. acho que errei a conta, ficou enorme.'},{mov:'g',x:165,y:220,d:.8},{diz:'g',txt:'não errou não. cabe nós dois.'},{gira:['g','n'],d:2.6,voltas:1,r:22},{fx:'coracoes',x:180,y:150,n:24},{leg:'feliz Natal pra vocês dois, do bosque inteiro.',d:3.6}],
   /* ------------------------------------------------------------ prólogo */
   queda:[
     {titulo:'prólogo',sub:'a queda',d:2.6},
@@ -858,7 +888,8 @@ function desenharAtor(c,a){
   const vivo=!!(a.heroi||a.gato);
   const fech=vivo&&(a.fech||a.blink<0||(a.emo&&a.emo.e==='risada'));
   let s=sprAtor(a,fech); if(!s||!s.ok){ s=sprAtor(a,false); if(!s||!s.ok) return; }
-  const andando=a.mov&&vivo, f=a.corre?16:12;
+  const id3=vivo&&window.Arte3?Arte3.idDe(a.heroi?a:a.gato):null, novo=id3&&Arte3.img('g_'+id3).ok;
+  const andando=a.mov&&vivo&&!novo, f=a.corre?16:12;
   const bob=andando?-Math.abs(Math.sin(tempo*f))*(a.corre?4:3):0, pul=a.pulo>0?-Math.sin(a.pulo*Math.PI)*16:0;
   const resp=vivo?1+Math.sin(tempo*2.6+a.x)*.02:1;
   let sx=1, sy=resp, rot=andando?Math.sin(tempo*f)*.05:0;
@@ -868,11 +899,17 @@ function desenharAtor(c,a){
   if(a.pulo>.85){ sy*=.9; sx*=1.06; } else if(a.pulo>0){ sy*=1+Math.sin(a.pulo*Math.PI)*.07; }
   if(a.fala&&!a.fala.pensa&&vivo) rot+=Math.sin(tempo*7)*.025;
   const tx=a.treme>0?Math.sin(tempo*60)*1.6:0;
+  if(novo){
+    const an=a.mov?'anda':a.pulo>0?'pula':fech&&!(a.emo&&a.emo.e==='risada')?'fecha':a.emo&&a.emo.e==='risada'?'pula':'senta';
+    const q=an==='pula'?27+Math.min(4,Math.floor((a.pulo>0?1-a.pulo:(tempo*1.6)%1)*5)):Arte3.quadro(an,tempo+a.x*.01,a.corre?1.8:1);
+    Arte3.gato(c,id3,q,a.x+tx,a.y+pul,{dir:a.dir,esc:a.s*1.02,rot:a.mov?0:rot,sx,sy:sy/resp});
+    if(a.rubor>.02){ c.globalAlpha=a.rubor*.6; c.fillStyle='#ef6f86'; c.beginPath(); c.ellipse(a.x-6*a.s*a.dir,a.y-27*a.s,3.6*a.s,2*a.s,0,0,6.283); c.ellipse(a.x+11*a.s*a.dir,a.y-27*a.s,3.2*a.s,2*a.s,0,0,6.283); c.fill(); c.globalAlpha=1; }
+  } else {
   c.save(); c.translate(a.x+tx,a.y+bob+pul); c.rotate(rot); c.scale(a.s*a.dir*sx,a.s*sy);
   if(vivo&&window.VilaArte.rabo){ const ang=Math.sin(a.rabo*(a.mov?4:1.6))*(a.mov?.3:.2)+(a.senta*.25); window.VilaArte.rabo(c,corAtor(a),ang,!!a.heroi); }
   c.drawImage(s.img,s.x,s.y,s.w,s.h);
   if(vivo&&a.rubor>.02){ c.globalAlpha=a.rubor*.75; c.fillStyle='#ef6f86'; c.beginPath(); c.ellipse(-9,-23.4,4.2,2.4,0,0,6.283); c.ellipse(9,-23.4,4.2,2.4,0,0,6.283); c.fill(); c.globalAlpha=1; }
-  c.restore();
+  c.restore(); }
   if(a.leva){ const L=IMG.get(a.leva); if(L&&L.ok) c.drawImage(L.img,a.x+a.dir*14*a.s-L.w*.6,a.y-30*a.s+bob,L.w*1.2,L.h*1.2); }
 }
 function desenharFala(c,a){
