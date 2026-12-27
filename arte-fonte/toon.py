@@ -31,7 +31,7 @@ def iniciar():
     w.node_tree.nodes['Background'].inputs[0].default_value=(1,1,1,1); w.node_tree.nodes['Background'].inputs[1].default_value=.55
     l=bpy.data.lights.new('sol','SUN'); l.energy=2.6; l.angle=.12; o=bpy.data.objects.new('sol',l); s.collection.objects.link(o); o.rotation_euler=(Vector((0,0,0))-Vector((-4,-5,8))).to_track_quat('-Z','Y').to_euler()
     c=bpy.data.cameras.new('c'); co=bpy.data.objects.new('c',c); s.collection.objects.link(co); s.camera=co; c.type='ORTHO'
-    v=s.view_layers[0]; v.use_pass_z=True; v.use_pass_object_index=True; v.use_pass_material_index=True; v.use_pass_normal=True
+    v=s.view_layers[0]; v.use_pass_z=True; v.use_pass_object_index=True; v.use_pass_material_index=True; v.use_pass_normal=True; v.use_pass_position=True
     im=s.render.image_settings; im.media_type='MULTI_LAYER_IMAGE'; im.file_format='OPEN_EXR_MULTILAYER'; im.color_depth='16'; im.exr_codec='ZIP'
     return s
 def camera(box,px,elev=24,u=20,amostras=12,az=0):
@@ -49,7 +49,10 @@ def passes():
         for p in f.parts:
             for n,c in p.channels.items():
                 a=c.pixels; k=n.lower()
-                if 'combined' in k: out['rgba']=a
+                if 'position' in k:
+                    if a.ndim==3: out['p']=a[...,:3]
+                    else: out['p'+k[-1]]=a
+                elif 'combined' in k: out['rgba']=a
                 elif 'normal' in k:
                     if a.ndim==3: out['n']=a[...,2]
                     elif k.endswith('z'): out['n']=a
@@ -58,7 +61,8 @@ def passes():
                 elif 'material' in k: out['m']=a
     r=out['rgba']; al=np.clip(r[...,3],0,1); sh=r[...,:3].mean(-1)/np.maximum(al,.05)/.8
     f=lambda a:(a[...,0] if a.ndim==3 else a)
-    return dict(sh=sh.astype('f4'),al=al.astype('f4'),z=f(out['z']).astype('f4'),o=np.rint(f(out['o'])).astype('i4'),m=np.rint(f(out['m'])).astype('i4'),n=out['n'].astype('f4'),px=s['px'],u=s['u'])
+    pos=out['p'] if 'p' in out else np.dstack([out['px'],out['py'],out['pz']])
+    return dict(pos=pos.astype('f4'),sh=sh.astype('f4'),al=al.astype('f4'),z=f(out['z']).astype('f4'),o=np.rint(f(out['o'])).astype('i4'),m=np.rint(f(out['m'])).astype('i4'),n=out['n'].astype('f4'),px=s['px'],u=s['u'])
 def linhas(P,ext=.95,inter=.62,zlim=.16,fino=.34):
     """máscaras de contorno: silhueta/partes (índice) e dobras (profundidade)"""
     o,z,px=P['o'],P['z'].copy(),P['px']; fora=P['al']<.5; o=np.where(fora,0,o); z[fora]=1e3

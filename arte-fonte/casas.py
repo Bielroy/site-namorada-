@@ -16,6 +16,7 @@ def telhado(cx,y0,y1,z0,z1,w,cor,cor2=None,passo=.5,beiral=.18,par=None,linhas_=
             box((x,y-.03,z+.05),(lw*.98,L/n*1.35,.1),cor if (r*7+c*3)%5 else shade(cor,.12),G+1+(r*13+c)%97,par,(a+4,0,0),b=.05)
     tube([(cx-w/2-.02,ym,z1+.07),(cx+w/2+.02,ym,z1+.07)],.12,cor2 or shade(cor,-.12),G+98,par)
 def shade(h,a):
+    if not h.startswith('#'): return 'm2'
     r=hx(h); return '#%02x%02x%02x'%tuple(int(max(0,min(255,(v+(255-v)*a) if a>0 else v*(1+a)))) for v in r)
 def duas_aguas(cx,y0,y1,z0,z1,w,cor,par=None): telhado(cx,y0,y1,z0,z1,w,cor,par=par)
 def empena(cx,y,z0,z1,w,prof,cor,cor_par=PAR,par=None):

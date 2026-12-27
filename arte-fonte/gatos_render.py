@@ -11,8 +11,8 @@ JOB=dict(sopa='mexer',padaria='cortar',horta='regar',lenha='machado',pesca='pesc
 ADO=[['#f4a35c','#d9793a',1],['#fffaf3','#e2cdb9',0],['#57514f','#3a3535',0],['#cfcfcf','#9a9a9a',1],['#f1d6ae','#c9a072',1],['#bccbdc','#8ea3bd',1],['#e8c9a4','#8a6a4e',0],['#f6e7d6','#e3a568',1]]
 V='#b9dc4c'; VC='#e4f2b0'
 ESP={'rainha':dict(cor='#fffdf8',det='#efe2d4',listras=0,ac=('coroa',),capa=1),'rainha2':dict(cor='#fffdf8',det='#efe2d4',listras=0,ac=('antenas',),capa=1,ponta='#fff2b8'),
- 'g':dict(cor=V,det='#9cc63a',claro=VC,listras=0,ac=('antenas','cabelo_g','quadrado'),moletom='#5c7fa8',lenco='#5c7fa8'),'n':dict(cor=V,det='#9cc63a',claro=VC,listras=0,ac=('antenas','cabelo_n'),lenco='#e3798a'),
- 'gd':dict(cor='#a7896b',det='#836a51',claro='#e9dcc8',listras=1,ac=('gorro','quadrado'),moletom='#5c7fa8',lenco='#5c7fa8'),'nd':dict(cor='#e6d2b8',det='#c9ad8c',listras=1,ac=('cabelo_n','boina'),lenco='#e3798a')}
+ 'g':dict(cor=V,det='#9cc63a',claro=V,listras=0,heroi='g'),'n':dict(cor=V,det='#9cc63a',claro=V,listras=0,heroi='n'),
+ 'gd':dict(cor='#a7896b',det='#836a51',claro='#e9dcc8',listras=1,heroi='g',disf=1,moletom='#5c7fa8',lenco='#5c7fa8'),'nd':dict(cor='#e6d2b8',det='#c9ad8c',listras=1,heroi='n',disf=1,lenco='#e3798a')}
 BX=[-40,-62,80,70]; BJ=[-54,-68,108,86]; PX=2.4
 POS=[('senta',i/8,None) for i in range(8)]+[('senta',0,'fecha'),('senta',.5,'fecha')]+[('anda',i/8,None) for i in range(8)]+[('lambe',i/4,None) for i in range(4)]+[('estica',i/4,None) for i in range(5)]+[('pula',i/5,'feliz') for i in range(5)]+[('dorme',i/4,None) for i in range(4)]
 def P1(o): 
@@ -23,13 +23,24 @@ def folha(fr,cols):
     h,w=fr[0].shape[:2]; L=-(-len(fr)//cols); s=np.zeros((h*L,w*cols,4),'u1')
     for i,f in enumerate(fr): s[(i//cols)*h:(i//cols+1)*h,(i%cols)*w:(i%cols+1)*w]=f
     return s
-def chave(o): return json.dumps([o.get('ac',()),bool(o.get('camisa')),bool(o.get('avental')),bool(o.get('moletom')),bool(o.get('capa')),bool(o.get('lenco'))])
+def chave(o): return json.dumps([o.get('heroi'),o.get('disf'),o.get('ac',()),bool(o.get('camisa')),bool(o.get('avental')),bool(o.get('moletom')),bool(o.get('capa')),bool(o.get('lenco'))])
 def base(o,nome):
     out=[];cab=[]
     for p,t,ol in POS:
         limpar(); q=dict(o); q['listras']=1; g,h=gato(q,p,t,olho=ol); bpy.context.view_layer.update(); m=h.matrix_world
         a=proj(m@Vector((0,0,.72))); b=proj(m@Vector((0,0,0))); c=proj(m@Vector((0,-.5,0))); cab.append([round(v,1) for v in(a[0],a[1],a[0]-b[0],b[1]-a[1],c[0]-b[0])]); P=passes(); P['L']=linhas(P); out.append(P)
     return out,cab
+def herois(px=4,amostras=12):
+    camera(BX,px*2,elev=18,u=17,amostras=amostras)
+    for id in('g','n','gd','nd'):
+        o=ESP[id]; ims=[]
+        for p,t,ol in POS:
+            limpar(); q=dict(o); q['listras']=1; gato(q,p,t,olho=ol); P=passes()
+            b=P['al']>.5
+            if b[:2].any() or b[-2:].any() or b[:,:2].any() or b[:,-2:].any(): print('CORTADO',id,len(ims),p,flush=True)
+            im=compor(P,P1(o),linhas(P,ext=.72,inter=.4,fino=.22),ink=(74,58,46))
+            ims.append(reduzir(sombra(im,px*2,BX,[(2,1,18,5) if p!='anda' else (0,1,21,5)])))
+        salvar(folha(ims,9),f'{OUT}/g_{id}.webp',88); print(id,flush=True)
 def main(parte):
     t0=time.time(); iniciar(); meta={}
     if parte=='jobs':
@@ -42,6 +53,7 @@ def main(parte):
         return
     camera(BX,PX*2,elev=18,u=17,amostras=10); grupos={}
     todos={**{k:v for k,v in RES.items()},**{f'a{i}':dict(cor=a,det=b,listras=c) for i,(a,b,c) in enumerate(ADO)},**ESP}; todos.pop('obra'); todos=ESP if parte=='esp' else todos
+    if parte=='herois': return herois()
     for id,o in todos.items(): grupos.setdefault(chave(o),[]).append((id,o))
     for k,l in grupos.items():
         fr,cab=base(l[0][1],k)
