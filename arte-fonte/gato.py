@@ -1,4 +1,7 @@
 from toon import *
+from herois import cabeca_heroi
+from cabeca_nova import cabeca_todos
+ULT={}
 HR=(1.04,.86,.84)
 _CAB=None
 def hp(x,z,off=0):
@@ -12,6 +15,9 @@ def malha_cabeca():
         for z,l in((-.18,.2),(-.36,.16)): ps.append(cone((s*(.96-.06*(z<-.3)),-.06,z),.15,l+.16,'cor',1,rot=(0,s*(100+(18 if z<-.3 else 0)),0),r2=.02,b=0))
     bpy.context.view_layer.update(); f=fundir(ps,.04,'cor',1); dg=bpy.context.evaluated_depsgraph_get(); m=bpy.data.meshes.new_from_object(f.evaluated_get(dg)); m.name='cabeca'; m['fica']=1; m.use_fake_user=True; _CAB=m.name; bpy.data.objects.remove(f,do_unlink=True); return m
 def cabeca(g,o,olho='abre',boca='w',olhar=(0,0)):
+    ULT['h']=g
+    if o.get('heroi'): return cabeca_heroi(g,o,olho,boca,olhar)
+    if o.get('novo',1): return cabeca_todos(g,o,olho,boca,olhar)
     I=2; f=link(bpy.data.objects.new('cab',malha_cabeca())); fin(f,None,I,g)
     for s in(-1,1):
         e=cone((s*.635,-.17,.76),.24,.46,'rosa',I,g,rot=(-5,s*20,0),r2=.03,b=0); e.scale=(1,.35,1)
@@ -72,9 +78,13 @@ def acess(g,o):
 def perna(a,b,c,r): return [tube([a,b,c],r,'cor',1),ball(a,r,'cor',1),ball(c,r*1.05,'cor',1)]
 def corpo(pecas,g): 
     bpy.context.view_layer.update(); f=fundir(pecas,.05,'cor',1,suave=6); f.parent=g; return f
-def pata(p,g,r=.2): ball(p,(r,r*1.18,r*.9),'claro',1,g)
+def pata(p,g,r=.2): ball(p,(r,r*1.18,r*.9),'pata',1,g)
 def rabo(pts,g,o): 
-    t=tube(pts,.17,'cor',3,g,rs=[1,1,1,.95,.8][:len(pts)]); ball(pts[-1],.14,'det' if o.get('listras',1) else 'cor',3,g); return t
+    ULT['rabo']=[tuple(p) for p in pts]
+    if o.get('tipo')=='coelho':
+        a,b=Vector(pts[0]),Vector(pts[1]); p=a+(b-a)*.35; ball(tuple(p),(.27,.25,.25),'rabo',3,g); return
+    k=1.65 if o.get('tipo')=='peludo' else .72 if o.get('tipo')=='pelado' else 1
+    t=tube(pts,.17,'rabo',3,g,rs=[k*q for q in ([1,1,1,.95,.8] if k<1.2 else [.75,1,1.1,1.05,.75])][:len(pts)]); ball(pts[-1],.14*k,'rabo',3,g); return t
 def roupa(g,o,k):
     if o.get('avental'): # avental na frente
         ball((0,-.12,.8),(.62,.6,.72),'avental',30,g) ; tube([(-.52,-.35,1.25),(0,-.62,1.12),(.52,-.35,1.25)],.05,'avental',30,g)
@@ -97,7 +107,7 @@ def gato(o,pose,t=0,yaw=None,loc=(0,0,0),s=1,par=None,maos=None,olho=None,cab=No
             ps+=[ball((q*.44,.0,.4),(.36,.52,.4),'cor',1),ball((q*.5,-.42,.14),(.2,.3,.15),'cor',1)]
             if pose=='lambe' and q>0: ps+=perna((q*.3,-.42,1.15),(.5,-.78,1.0),(.3,-.98,1.42+.09*S),.15)
             else: ps+=perna((q*.26,-.4,1.1),(q*.27,-.56,.6),(q*.24,-.66,.14),.16)
-        corpo(ps,g); ball((0,-.46,1.02+b),(.3,.2,.42),'claro',1,g)
+        corpo(ps,g); ball((0,-.46,1.02+b),(.3,.2,.42),'barriga',1,g)
         for q in(-1,1):
             pata((.3,-1.0,1.44+.09*S) if pose=='lambe' and q>0 else (q*.24,-.7,.13),g,.19)
             if o.get('listras',1):
@@ -112,7 +122,7 @@ def gato(o,pose,t=0,yaw=None,loc=(0,0,0),s=1,par=None,maos=None,olho=None,cab=No
             sw=-.36*math.cos(w+f); li=max(0,math.sin(w+f))*.24; p=(q*.26,y+sw,.15+li); pp.append(p); ps+=perna((q*.27,y,.82+bob),(q*.28,y+sw*.35+(.06 if y>0 else -.03),.48+li*.4),p,.17)
         corpo(ps,g)
         for p in pp: pata((p[0],p[1]-.05,p[2]-.01),g,.19)
-        ball((0,-.72,.92+bob),(.32,.25,.34),'claro',1,g)
+        ball((0,-.72,.92+bob),(.32,.25,.34),'barriga',1,g)
         if o.get('listras',1):
             for y in(.05,.45,.85): tube([(-.34,y,1.24+bob),(0,y,1.44+bob),(.36,y,1.22+bob),(.5,y+.02,.95+bob)],.055,'det',1,g,rs=[.3,1,1,.3])
         rabo([(0,1.35,1.05+bob),(0,1.72,1.2),(.06*S,1.92,1.6),(.14*S,1.86,2.02),(.26*S,1.62,2.3)],g,o); H=((0,-1.0,1.78+bob*1.2),(2,2*S,-28))
@@ -134,19 +144,23 @@ def gato(o,pose,t=0,yaw=None,loc=(0,0,0),s=1,par=None,maos=None,olho=None,cab=No
         ps=[ball((0,.04,.82+z),(.62,.56,.72),'cor',1),ball((0,0,1.25+z),(.46,.42,.42),'cor',1)]
         ma=maos or(((-.95,-.3,1.95+.2*S),(.95,-.3,1.95+.2*S)) if pose=='pula' else ((-.5,-.62,1.0+.05*S),(.5,-.62,1.0-.05*S)))
         for q in(-1,1): ps+=[ball((q*.32,-.1,.3+z),(.28,.32,.3),'cor',1),ball((q*.34,-.3,.13+z*.8),(.2,.3,.14),'cor',1)]
-        corpo(ps,g); ball((0,-.2,.78+z),(.44,.42,.56),'claro',1,g)
-        roupa(g,o,0)
+        corpo(ps,g); ball((0,-.2,.78+z),(.44,.42,.56),'barriga',1,g)
+        ULT['maos']=ma
         for q,m in zip((-1,1),ma):
-            mg=o.get('camisa') and 'camisa' or o.get('moletom') and 'moletom' or 'cor'; a=(q*.42,-.14,1.32+z); e=(q*(abs(a[0]+m[0]*q)/2+.12) if m[0]*q>0 else q*.5,(a[1]+m[1])/2-.02,(a[2]+m[2])/2-.12)
-            j=4+q; tube([a,e,m],.15,mg,j,g); ball(a,.15,mg,j,g); ball((m[0],m[1]-.03,m[2]),.185,'claro',j,g)
-            ball((q*.34,-.36,.13+z*.8),(.19,.27,.14),'claro',1,g)
+            mg='braco'; a=(q*.42,-.14,1.32+z); e=(q*(abs(a[0]+m[0]*q)/2+.12) if m[0]*q>0 else q*.5,(a[1]+m[1])/2-.02,(a[2]+m[2])/2-.12)
+            j=4+q; tube([a,e,m],.15,mg,j,g); ball(a,.15,mg,j,g); ball((m[0],m[1]-.03,m[2]),.185,'pata',j,g)
+            ball((q*.34,-.36,.13+z*.8),(.19,.27,.14),'pata',1,g)
         rabo([(0,.5,.35+z),(.5,.8,.3+z),(.95,.62,.45+z),(1.12+.1*S,.4,.85+z),(.95+.18*S,.35,1.2+z)],g,o); H=((0,-.06,2.02+z+.02*S),(4,3*S,0))
-    if pose!='pe' and pose!='pula' and o.get('capa') and pose=='senta': roupa(g,{'capa':1},0)
-    if o.get('lenco') and pose not in('pe','pula'):
-        y,z_,r_=(-.82,1.32,.42) if pose=='anda' else (-.86,1.05,.42) if pose=='estica' else (-.55,.55,.4) if pose=='dorme' else (-.17,1.5,.47)
-        if pose!='dorme': tube([(math.cos(q*.5236)*r_,y+math.sin(q*.5236)*r_*.9,z_-.05*(q in(8,9,10))) for q in range(12)],.13,'lenco',34,g,fecha=True)
+    if o.get('heroi'): o={**o,'curto':{'dorme':.42,'estica':.55,'anda':.85}.get(pose,1)}
     loc_,rot_=cab or H; h=grp(loc_,rot_,.93,g); cabeca(h,o,olho or 'abre',boca,olhar)
+    trab=maos is not None or cab is not None or yaw is not None
+    h.scale=(1.0 if trab else 1.08,)*3; h.location.z+=.08 if trab else .12
+    dy={'senta':8,'anda':52,'pe':4,'dorme':-12,'lambe':10,'estica':50,'pula':4}.get(pose,dy)
+    if not trab: s=s*.93
+    ULT.update(g=g,pose=pose,t=t,trab=trab)
     g.location=loc; g.rotation_euler=(0,0,math.radians(dy if yaw is None else yaw)); g.scale=(s,)*3; g.parent=par; return g,h
 def pal(o):
     return {'cor':o['cor'],'det':o['det'],'claro':o.get('claro','#fffaf3'),'rosa':'#f4b6b6','bochecha':'#f4a6a6','olho':'#3a2c26','tinta':'#4a3a2e','nariz':'#e3798a','armacao':o.get('armacao','#6b5440'),
-     'avental':o.get('avental') or '#ffffff','camisa':'#c25a6c','camisa2':'#7c3440','moletom':o.get('moletom') or '#ffffff','capa':'#f2a7b8','lenco':o.get('lenco') or '#ffffff','gorro':'#86afcf','gorro2':'#fbf3e3','cabelo':'#2f2826','ponta':o.get('ponta',o['cor'])}
+     'avental':o.get('avental') or '#ffffff','camisa':'#c25a6c','camisa2':'#7c3440','moletom':o.get('moletom') or '#ffffff','capa':'#f2a7b8','lenco':o.get('lenco') or '#ffffff','gorro':'#86afcf','gorro2':'#fbf3e3','cabelo':'#2f2826','ponta':o.get('ponta',o['cor']),
+     **({'cabelo':'#2b2524','cabelo_luz':'#6a605e','olho':'#171316','nariz_alien':'#2b2326','nariz_disf':'#4a3a2e','verde':'#b9dc4c','gorro_g':'#3a475c','gorro_g2':'#4d5d78',
+         'bochecha':'#f49aae' if o['heroi']=='n' else '#d9bd7a'} if o.get('heroi') else {})}

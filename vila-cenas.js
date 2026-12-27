@@ -45,7 +45,7 @@ const OBRA=`<path d="M-4 0 V-120 M4 0 V-120" stroke="#8a6a4e" stroke-width="10"/
 /* ---------------- elenco ---------------- */
 const G={
   nuvem:{cor:'#fffaf3',det:'#ecd6c2'}, toco:{cor:'#f3dcb8',det:'#d3a878',xadrez:1},
-  felco:{cor:'#f4a35c',det:'#d9793a',listras:1,bufao:1}, lumi:{cor:'#ddd5ec',det:'#a99cc9',listras:1,oculos:1},
+  felco:{cor:'#f4a35c',det:'#d9793a',listras:1,bufao:1,raca:0,sexo:'m',v:{ch:'festa',ro:'palhaco',rp:'listrada',co:10}}, lumi:{cor:'#ddd5ec',det:'#a99cc9',listras:1,oculos:1},
   cereja:{cor:'#f7dfe3',det:'#e8a9b6',avental:'#c25a6c'}, cometa:{cor:'#4a4f6e',det:'#33374f',listras:1},
   rainha:{cor:'#fffdf8',det:'#efe2d4',coroa:1,capa:1}, rainhaAnt:{cor:'#fffdf8',det:'#efe2d4',capa:1,antenas:1},
   rainhaBoina:{cor:'#fffdf8',det:'#efe2d4',coroa:1,capa:1},
@@ -902,7 +902,7 @@ function desenharAtor(c,a){
   if(novo){
     const an=a.mov?'anda':a.pulo>0?'pula':fech&&!(a.emo&&a.emo.e==='risada')?'fecha':a.emo&&a.emo.e==='risada'?'pula':'senta';
     const q=an==='pula'?27+Math.min(4,Math.floor((a.pulo>0?1-a.pulo:(tempo*1.6)%1)*5)):Arte3.quadro(an,tempo+a.x*.01,a.corre?1.8:1);
-    Arte3.gato(c,id3,q,a.x+tx,a.y+pul,{dir:a.dir,esc:a.s*1.02,rot:a.mov?0:rot,sx,sy:sy/resp});
+    Arte3.gato(c,id3,q,a.x+tx,a.y+pul,{dir:a.dir,esc:a.s*1.02,rot:a.mov?0:rot,sx,sy:sy/resp,o:a.gato});
     if(a.rubor>.02){ c.globalAlpha=a.rubor*.6; c.fillStyle='#ef6f86'; c.beginPath(); c.ellipse(a.x-6*a.s*a.dir,a.y-27*a.s,3.6*a.s,2*a.s,0,0,6.283); c.ellipse(a.x+11*a.s*a.dir,a.y-27*a.s,3.2*a.s,2*a.s,0,0,6.283); c.fill(); c.globalAlpha=1; }
   } else {
   c.save(); c.translate(a.x+tx,a.y+bob+pul); c.rotate(rot); c.scale(a.s*a.dir*sx,a.s*sy);
